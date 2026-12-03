@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>JD 스튜디오</title>
+<style>
+  :root {
+    --bg: #08090d;
+    --surface: #11131b;
+    --surface-2: #181b26;
+    --border: rgba(255,255,255,0.08);
+    --text: #f5f6f8;
+    --muted: #98a0b3;
+    --gold: #d6b265;
+    --gold-soft: rgba(214,178,101,0.14);
+    --red: #e03e3e;
+    --red-soft: rgba(224,62,62,0.16);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    padding-bottom: calc(48px + env(safe-area-inset-bottom));
+  }
+  .container {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    background: rgba(8,9,13,0.85);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 58px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    font-size: 18px;
+  }
+  .logo-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--gold), #a67c2e);
+    color: #08090d;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    font-weight: 800;
+  }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .nav-cta {
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    border: 1px solid rgba(214,178,101,0.35);
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 54px 0 38px;
+    background: radial-gradient(circle at 18% 0%, rgba(214,178,101,0.13), transparent 55%),
+                radial-gradient(circle at 88% 15%, rgba(224,62,62,0.12), transparent 50%);
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border);
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    margin-bottom: 18px;
+  }
+  .live-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--red);
+    box-shadow: 0 0 8px var(--red);
+  }
+  h1 {
+    font-size: clamp(29px, 5.8vw, 46px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+  }
+  h1 span { color: var(--gold); }
+  .hero-desc {
+    color: var(--muted);
+    font-size: 15.5px;
+    max-width: 640px;
+    margin-bottom: 26px;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn-gold {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--gold), #c29842);
+    color: #08090d;
+    font-weight: 800;
+    font-size: 14.5px;
+    text-decoration: none;
+  }
+  .btn-red {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--red), #a82325);
+    color: #fff;
+    font-weight: 800;
+    font-size: 14.5px;
+    text-decoration: none;
+  }
+
+  /* Metrics */
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin: 28px 0 8px;
+  }
+  @media (min-width: 720px) {
+    .metrics { grid-template-columns: repeat(4, 1fr); }
+  }
+  .metric {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+  }
+  .metric-val {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--gold);
+  }
+  .metric-label {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  /* Sections */
+  section { padding: 38px 0 14px; }
+  .sec-head { margin-bottom: 18px; }
+  .sec-kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11.5px;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+  }
+  h2 {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  /* Channels */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 760px) {
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  }
+  .channel-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .channel-card.ch-1 { border-top: 3px solid var(--gold); }
+  .channel-card.ch-2 { border-top: 3px solid var(--red); }
+  .ch-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .ch-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .ch-1 .ch-tag { background: var(--gold-soft); color: var(--gold); }
+  .ch-2 .ch-tag { background: var(--red-soft); color: #ff7b7d; }
+  .ch-time {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .ch-title { font-size: 21px; font-weight: 800; }
+  .ch-sub { color: var(--muted); font-size: 14px; }
+  .ch-specs {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13.5px;
+    color: #d6dae4;
+  }
+  .ch-specs li::before { content: "▸ "; color: var(--gold); font-weight: 700; }
+  .ch-2 .ch-specs li::before { color: #ff7b7d; }
+  .sub-btn {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px;
+    border-radius: 11px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .ch-1 .sub-btn { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(214,178,101,0.35); }
+  .ch-2 .sub-btn { background: var(--red-soft); color: #ff8e90; border: 1px solid rgba(224,62,62,0.35); }
+
+  /* Schedule */
+  .sched-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 720px) {
+    .sched-list { grid-template-columns: repeat(3, 1fr); }
+  }
+  .sched-item {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 15px;
+  }
+  .sched-clock {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--gold);
+  }
+  .sched-item.red .sched-clock { color: #ff7b7d; }
+  .sched-name { font-size: 15px; font-weight: 700; margin: 4px 0 2px; }
+  .sched-note { font-size: 12.5px; color: var(--muted); }
+
+  /* Standards */
+  .grid-4 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  @media (min-width: 720px) {
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  }
+  .std-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .std-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 700;
+  }
+  .std-title { font-size: 16px; font-weight: 700; margin: 5px 0; }
+  .std-desc { font-size: 13.5px; color: var(--muted); }
+
+  /* Partner / Tip box */
+  .inquiry-box {
+    background: var(--surface);
+    border: 1px solid rgba(214,178,101,0.25);
+    border-radius: 18px;
+    padding: 22px;
+  }
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 14px;
+  }
+  @media (min-width: 720px) {
+    .form-grid { grid-template-columns: 1fr 1fr; }
+    .full { grid-column: 1 / -1; }
+  }
+  label { display: block; font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
+  input, select, textarea {
+    width: 100%;
+    background: #0b0c12;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 12px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+  }
+  textarea { min-height: 82px; resize: vertical; }
+  .form-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .btn-save {
+    padding: 12px 20px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, var(--gold), #c29842);
+    color: #08090d;
+    font-weight: 800;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+  }
+  .saved-msg { font-size: 13px; color: #7ee787; display: none; }
+  .saved-msg.show { display: inline; }
+  footer {
+    margin-top: 44px;
+    padding: 22px 0;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12.5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="logo">
+      <span class="logo-badge">JD</span>
+      <span>JD STUDIO</span>
+    </div>
+    <div class="nav-links">
+      <a class="nav-cta" href="#channels">오리지널 채널</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <div class="eyebrow"><span class="live-dot"></span> ORIGINAL DIGITAL BROADCAST STUDIO</div>
+    <h1>매일 밤 정시에 찾아가는<br><span>JD 스튜디오</span> 오리지널 라인업</h1>
+    <p class="hero-desc">
+      JD 스튜디오는 실계좌 데이터와 글로벌 금융 인사이트, 그리고 치밀하게 검증된 실화 미스터리 다큐를
+      전담 제작 파이프라인으로 매일 송출하는 디지털 콘텐츠 프로덕션입니다.
+    </p>
+    <div class="hero-actions">
+      <a class="btn-gold" href="https://www.youtube.com/@입담터진월가의여신?sub_confirmation=1" target="_blank" rel="noopener">1호 · 월가의 여신 구독하기</a>
+      <a class="btn-red" href="https://www.youtube.com/channel/UCx7Zv9z0XchQikm918exCKw?sub_confirmation=1" target="_blank" rel="noopener">2호 · 뒤집힌 밤 구독하기</a>
+    </div>
+
+    <div class="metrics">
+      <div class="metric">
+        <div class="metric-val">19:30</div>
+        <div class="metric-label">매일 밤 2호 미스터리 본편</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">20:30</div>
+        <div class="metric-label">매일 밤 1호 경제·테마 본편</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">6편/DAY</div>
+        <div class="metric-label">본편 2 + 쇼츠 4 매일 송출</div>
+      </div>
+      <div class="metric">
+        <div class="metric-val">4K·720P</div>
+        <div class="metric-label">방송국급 사운드·모션 믹싱</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="sec-head">
+      <div class="sec-kicker">ORIGINAL CHANNELS</div>
+      <h2>JD 스튜디오가 제작하는 두 개의 메인 채널</h2>
+    </div>
+    <div class="grid-2">
+      <article class="channel-card ch-1">
+        <div class="ch-top">
+          <span class="ch-tag">ECONOMY &amp; INVESTING</span>
+          <span class="ch-time">매일 20:30 ON AIR</span>
+        </div>
+        <div class="ch-title">입담 터진 월가의 여신</div>
+        <p class="ch-sub">
+          1억으로 시작해 7억 원대까지 키워 온 미국 3배 레버리지 실계좌 공개와
+          스타·게임·영화·만화로 돈의 흐름을 읽는 경제 인포테인먼트
+        </p>
+        <ul class="ch-specs">
+          <li>화·목: 실전 계좌·거시 지표·월가 뉴스 정통 브리핑</li>
+          <li>월·수·금·토: 스타·게임·영화·만화 속 자본주의 이야기</li>
+          <li>장중 긴급 속보 발생 시 방송국 스타일 속보 쇼츠 즉시 송출</li>
+        </ul>
+        <a class="sub-btn" href="https://www.youtube.com/@입담터진월가의여신" target="_blank" rel="noopener">입담 터진 월가의 여신 보러가기 →</a>
+      </article>
+
+      <article class="channel-card ch-2">
+        <div class="ch-top">
+          <span class="ch-tag">MYSTERY DOCUMENTARY</span>
+          <span class="ch-time">매일 19:30 ON AIR</span>
+        </div>
+        <div class="ch-title">뒤집힌 밤 : 지워진 기억</div>
+        <p class="ch-sub">
+          공식 기록과 인터뷰 팩트를 바탕으로 세 번 뒤집히는 꼬리물기 반전 구조를 담은
+          고밀도 실화 미스터리 다큐멘터리
+        </p>
+        <ul class="ch-specs">
+          <li>K-괴담 · 한국사 미스터리 &amp; 미국 실화 다큐 교차 편성</li>
+          <li>14~15분 시네마틱 20컷 구성 · 극한 사운드 임팩트</li>
+          <li>한·영 수동 자막 및 글로벌 영어 자동 더빙 지원</li>
+        </ul>
+        <a class="sub-btn" href="https://www.youtube.com/channel/UCx7Zv9z0XchQikm918exCKw" target="_blank" rel="noopener">뒤집힌 밤 보러가기 →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="sec-head">
+      <div class="sec-kicker">DAILY BROADCAST SCHEDULE</div>
+      <h2>매일 돌아가는 정규 편성표</h2>
+    </div>
+    <div class="sched-list">
+      <div class="sched-item red">
+        <div class="sched-clock">07:45</div>
+        <div class="sched-name">2호 모닝 쇼츠</div>
+        <div class="sched-note">출근길 10초 미스터리 하이라이트</div>
+      </div>
+      <div class="sched-item">
+        <div class="sched-clock">11:45</div>
+        <div class="sched-name">1호 점심 쇼츠</div>
+        <div class="sched-note">간밤 미장 마감 · 실시간 mPOP 브리핑</div>
+      </div>
+      <div class="sched-item red">
+        <div class="sched-clock">19:30 · 19:45</div>
+        <div class="sched-name">2호 본편 &amp; 저녁 쇼츠</div>
+        <div class="sched-note">뒤집힌 밤 정규 에피소드 공개</div>
+      </div>
+      <div class="sched-item">
+        <div class="sched-clock">20:30 · 20:45</div>
+        <div class="sched-name">1호 본편 &amp; 저녁 쇼츠</div>
+        <div class="sched-note">입담 터진 월가의 여신 정규 에피소드</div>
+      </div>
+      <div class="sched-item red">
+        <div class="sched-clock">09:00 · 21:00</div>
+        <div class="sched-name">인스타그램 릴스 동시 송출</div>
+        <div class="sched-note">1호·2호 핵심 클립 멀티 플랫폼 배포</div>
+      </div>
+      <div class="sched-item">
+        <div class="sched-clock">LIVE BREAKING</div>
+        <div class="sched-name">1호 긴급 속보 쇼츠</div>
+        <div class="sched-note">미국 증시·비트코인 급변동 시 즉시 편성</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="sec-head">
+      <div class="sec-kicker">PRODUCTION STANDARD</div>
+      <h2>JD 스튜디오 제작 4대 원칙</h2>
+    </div>
+    <div class="grid-4">
+      <div class="std-card">
+        <div class="std-num">01 / FACT &amp; DATA</div>
+        <div class="std-title">근거 없는 추측 배제</div>
+        <div class="std-desc">1호 실계좌 수치와 2호 실화 사건 기록·인터뷰 팩트를 교차 확인한 뒤 대본을 씁니다.</div>
+      </div>
+      <div class="std-card">
+        <div class="std-num">02 / SOUND DESIGN</div>
+        <div class="std-title">방송국급 사운드 믹싱</div>
+        <div class="std-desc">전문 성우 보이스 톤과 덕킹·임팩트 효과음·음압 정규화까지 전 구간 정밀 믹싱합니다.</div>
+      </div>
+      <div class="std-card">
+        <div class="std-num">03 / VISUAL PACING</div>
+        <div class="std-title">1초도 지루하지 않은 편집</div>
+        <div class="std-desc">대사 1:1 실사 매칭, 10초 내외 화면 변주, 클라이맥스 컷 리듬으로 몰입을 지킵니다.</div>
+      </div>
+      <div class="std-card">
+        <div class="std-num">04 / GLOBAL REACH</div>
+        <div class="std-title">글로벌 동시 시청 지원</div>
+        <div class="std-desc">한국어·영어 정밀 자막과 자동 더빙 세팅으로 전 세계 시청자와 만납니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head">
+      <div class="sec-kicker">PARTNERSHIP &amp; TIP-OFF</div>
+      <h2>채널 협찬 · 제보 문의</h2>
+    </div>
+    <div class="inquiry-box">
+      <p style="font-size:14px; color:var(--muted);">
+        두 채널의 광고·협찬 제안이나 다뤄 주길 바라는 미스터리·경제 주제가 있다면 공식 메일(<strong style="color:var(--gold);">jjjdlove@naver.com</strong>) 또는 아래 양식으로 남겨 주세요.
+      </p>
+      <div class="form-grid">
+        <div>
+          <label for="inq-name">성함 / 소속</label>
+          <input id="inq-name" type="text" placeholder="예: 홍길동 / 시청자 또는 담당자">
+        </div>
+        <div>
+          <label for="inq-type">문의 구분</label>
+          <select id="inq-type">
+            <option value="미스터리·경제 주제 제보">미스터리 · 경제 주제 제보</option>
+            <option value="채널 광고·협찬 문의">채널 광고 · 협찬 문의</option>
+            <option value="기타 협업 제안">기타 협업 제안</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="inq-msg">내용</label>
+          <textarea id="inq-msg" placeholder="제보하실 이야기나 협찬·협업 내용을 적어 주세요."></textarea>
+        </div>
+      </div>
+      <div class="form-footer">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <button class="btn-save" type="button" id="save-btn">임시 저장</button>
+          <span class="saved-msg" id="saved-msg">저장되었습니다 ✓</span>
+        </div>
+        <a style="color:var(--gold); font-size:13.5px; font-weight:600; text-decoration:none;" href="prompt:JD 스튜디오 사이트에 수정하거나 추가하고 싶은 내용이 있어.">채팅으로 사이트 수정하기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 JD STUDIO. Original Digital Production.</span>
+    <span>Contact: jjjdlove@naver.com · 입담 터진 월가의 여신 · 뒤집힌 밤</span>
+  </footer>
+</main>
+
+<script>
+  const nameEl = document.getElementById('inq-name');
+  const typeEl = document.getElementById('inq-type');
+  const msgEl = document.getElementById('inq-msg');
+  const savedEl = document.getElementById('saved-msg');
+
+  nameEl.value = localStorage.getItem('jd_inq_name') || '';
+  typeEl.value = localStorage.getItem('jd_inq_type') || '미스터리·경제 주제 제보';
+  msgEl.value = localStorage.getItem('jd_inq_msg') || '';
+
+  document.getElementById('save-btn').addEventListener('click', () => {
+    localStorage.setItem('jd_inq_name', nameEl.value.trim());
+    localStorage.setItem('jd_inq_type', typeEl.value);
+    localStorage.setItem('jd_inq_msg', msgEl.value.trim());
+    savedEl.classList.add('show');
+    setTimeout(() => savedEl.classList.remove('show'), 2200);
+  });
+</script>
+</body>
+</html>
