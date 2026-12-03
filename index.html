@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>JD 스튜디오</title>
-<meta name="description" content="입담 터진 월가의 여신 · 뒤집힌 밤 | 매일 밤 19:30 · 20:30 정시 편성되는 JD 스튜디오 공식 홈페이지">
+<meta name="description" content="입담 터진 월가의 여신 · 뒤집힌 밤 · JD 10s Lab | 매일 밤 19:30 · 20:30 · 22:00 정시 편성되는 JD 스튜디오 공식 홈페이지">
 <meta name="theme-color" content="#08090d">
 
 <!-- 공유 미리보기 (Open Graph / Twitter) -->
@@ -12,16 +12,16 @@
 <meta property="og:site_name" content="JD 스튜디오">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="JD 스튜디오 | 오리지널 디지털 스튜디오">
-<meta property="og:description" content="입담 터진 월가의 여신(20:30) · 뒤집힌 밤(19:30) 공식 제작 스튜디오 및 정규 편성표">
+<meta property="og:description" content="입담 터진 월가의 여신(20:30) · 뒤집힌 밤(19:30) · JD 10s Lab(22:00) 공식 제작 스튜디오 및 정규 편성표">
 <meta property="og:url" content="https://zzinga4311-cloud.github.io/jd-studio/">
 <meta property="og:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="JD 스튜디오 — 입담 터진 월가의 여신 · 뒤집힌 밤">
+<meta property="og:image:alt" content="JD 스튜디오 — 입담 터진 월가의 여신 · 뒤집힌 밤 · JD 10s Lab">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="JD 스튜디오 | 오리지널 디지털 스튜디오">
-<meta name="twitter:description" content="입담 터진 월가의 여신(20:30) · 뒤집힌 밤(19:30) 공식 제작 스튜디오 및 정규 편성표">
+<meta name="twitter:description" content="입담 터진 월가의 여신(20:30) · 뒤집힌 밤(19:30) · JD 10s Lab(22:00) 공식 제작 스튜디오 및 정규 편성표">
 <meta name="twitter:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 
 <!-- 브라우저 탭 아이콘 -->
@@ -39,6 +39,8 @@
     --gold-soft: rgba(214,178,101,0.14);
     --red: #e03e3e;
     --red-soft: rgba(224,62,62,0.16);
+    --cyan: #4ff0e0;
+    --cyan-soft: rgba(79,240,224,0.14);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body {
@@ -179,6 +181,19 @@
     font-size: 14.5px;
     text-decoration: none;
   }
+  .btn-cyan {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    border-radius: 12px;
+    background: var(--cyan-soft);
+    border: 1px solid rgba(79,240,224,0.4);
+    color: var(--cyan);
+    font-weight: 800;
+    font-size: 14.5px;
+    text-decoration: none;
+  }
 
   /* Metrics */
   .metrics {
@@ -231,8 +246,8 @@
     grid-template-columns: 1fr;
     gap: 16px;
   }
-  @media (min-width: 760px) {
-    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  @media (min-width: 820px) {
+    .grid-2 { grid-template-columns: repeat(3, 1fr); }
   }
   .channel-card {
     background: var(--surface);
@@ -245,6 +260,7 @@
   }
   .channel-card.ch-1 { border-top: 3px solid var(--gold); }
   .channel-card.ch-2 { border-top: 3px solid var(--red); }
+  .channel-card.ch-3 { border-top: 3px solid var(--cyan); }
   .ch-top {
     display: flex;
     align-items: center;
@@ -259,6 +275,7 @@
   }
   .ch-1 .ch-tag { background: var(--gold-soft); color: var(--gold); }
   .ch-2 .ch-tag { background: var(--red-soft); color: #ff7b7d; }
+  .ch-3 .ch-tag { background: var(--cyan-soft); color: var(--cyan); }
   .ch-time {
     font-family: 'JetBrains Mono', monospace;
     font-size: 12px;
@@ -276,6 +293,7 @@
   }
   .ch-specs li::before { content: "▸ "; color: var(--gold); font-weight: 700; }
   .ch-2 .ch-specs li::before { color: #ff7b7d; }
+  .ch-3 .ch-specs li::before { color: var(--cyan); }
   .sub-btn {
     margin-top: auto;
     display: inline-flex;
@@ -289,6 +307,7 @@
   }
   .ch-1 .sub-btn { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(214,178,101,0.35); }
   .ch-2 .sub-btn { background: var(--red-soft); color: #ff8e90; border: 1px solid rgba(224,62,62,0.35); }
+  .ch-3 .sub-btn { background: var(--cyan-soft); color: var(--cyan); border: 1px solid rgba(79,240,224,0.35); }
 
   /* Schedule */
   .sched-list {
@@ -312,6 +331,7 @@
     color: var(--gold);
   }
   .sched-item.red .sched-clock { color: #ff7b7d; }
+  .sched-item.cyan .sched-clock { color: var(--cyan); }
   .sched-name { font-size: 15px; font-weight: 700; margin: 4px 0 2px; }
   .sched-note { font-size: 12.5px; color: var(--muted); }
 
@@ -425,6 +445,7 @@
     <div class="hero-actions">
       <a class="btn-gold" href="https://www.youtube.com/@입담터진월가의여신?sub_confirmation=1" target="_blank" rel="noopener">1호 · 월가의 여신 구독하기</a>
       <a class="btn-red" href="https://www.youtube.com/channel/UCx7Zv9z0XchQikm918exCKw?sub_confirmation=1" target="_blank" rel="noopener">2호 · 뒤집힌 밤 구독하기</a>
+      <a class="btn-cyan" href="https://www.youtube.com/@JD10sLab?sub_confirmation=1" target="_blank" rel="noopener">3호 · JD 10s Lab 구독하기</a>
     </div>
 
     <div class="metrics">
@@ -437,12 +458,12 @@
         <div class="metric-label">매일 밤 1호 경제·테마 본편</div>
       </div>
       <div class="metric">
-        <div class="metric-val">6편/DAY</div>
-        <div class="metric-label">본편 2 + 쇼츠 4 매일 송출</div>
+        <div class="metric-val">22:00</div>
+        <div class="metric-label">매일 밤 3호 10초 글로벌 쇼츠</div>
       </div>
       <div class="metric">
-        <div class="metric-val">4K·720P</div>
-        <div class="metric-label">방송국급 사운드·모션 믹싱</div>
+        <div class="metric-val">3 CHANNELS</div>
+        <div class="metric-label">경제 · 미스터리 · 10초 챌린지</div>
       </div>
     </div>
   </section>
@@ -450,7 +471,7 @@
   <section id="channels">
     <div class="sec-head">
       <div class="sec-kicker">ORIGINAL CHANNELS</div>
-      <h2>JD 스튜디오가 제작하는 두 개의 메인 채널</h2>
+      <h2>JD 스튜디오가 제작하는 세 개의 메인 채널</h2>
     </div>
     <div class="grid-2">
       <article class="channel-card ch-1">
@@ -488,6 +509,23 @@
         </ul>
         <a class="sub-btn" href="https://www.youtube.com/channel/UCx7Zv9z0XchQikm918exCKw" target="_blank" rel="noopener">뒤집힌 밤 보러가기 →</a>
       </article>
+
+      <article class="channel-card ch-3">
+        <div class="ch-top">
+          <span class="ch-tag">GLOBAL 10s CHALLENGE</span>
+          <span class="ch-time">매일 22:00 ON AIR</span>
+        </div>
+        <div class="ch-title">JD 10s Lab</div>
+        <p class="ch-sub">
+          말 없이 10초 만에 눈과 두뇌를 깨우는 전 세계 공용 비주얼 챌린지 쇼츠 채널
+        </p>
+        <ul class="ch-specs">
+          <li>다른 1개 찾기 · 네온 바운싱 링 · 미세 색감 테스트 3종 로테이션</li>
+          <li>언어 장벽 없는 직관형 10초 루프 · 글로벌 피드 동시 공략</li>
+          <li>매일 밤 10시 신규 10초 챌린지 정시 공개</li>
+        </ul>
+        <a class="sub-btn" href="https://www.youtube.com/@JD10sLab" target="_blank" rel="noopener">JD 10s Lab 보러가기 →</a>
+      </article>
     </div>
   </section>
 
@@ -521,6 +559,11 @@
         <div class="sched-clock">09:00 · 21:00</div>
         <div class="sched-name">인스타그램 릴스 동시 송출</div>
         <div class="sched-note">1호·2호 핵심 클립 멀티 플랫폼 배포</div>
+      </div>
+      <div class="sched-item cyan">
+        <div class="sched-clock">22:00</div>
+        <div class="sched-name">3호 JD 10s Lab</div>
+        <div class="sched-note">글로벌 10초 두뇌·시력 챌린지</div>
       </div>
       <div class="sched-item">
         <div class="sched-clock">LIVE BREAKING</div>
@@ -598,7 +641,7 @@
 
   <footer>
     <span>© 2026 JD STUDIO. Original Digital Production.</span>
-    <span>Contact: jjjdlove@naver.com · 입담 터진 월가의 여신 · 뒤집힌 밤</span>
+    <span>Contact: jjjdlove@naver.com · 월가의 여신 · 뒤집힌 밤 · JD 10s Lab</span>
   </footer>
 </main>
 
