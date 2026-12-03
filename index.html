@@ -543,7 +543,7 @@
     </div>
     <div class="inquiry-box">
       <p style="font-size:14px; color:var(--muted);">
-        두 채널의 광고·협찬 제안이나 다뤄 주길 바라는 미스터리·경제 주제가 있다면 공식 메일(<strong style="color:var(--gold);">jjjdlove@naver.com</strong>) 또는 아래 양식으로 남겨 주세요.
+        두 채널의 광고·협찬 제안이나 다뤄 주길 바라는 미스터리·경제 주제가 있다면 아래 양식을 작성해 공식 메일(<strong style="color:var(--gold);">jjjdlove@naver.com</strong>)로 바로 보내 주세요.
       </p>
       <div class="form-grid">
         <div>
@@ -565,10 +565,10 @@
       </div>
       <div class="form-footer">
         <div style="display:flex; align-items:center; gap:12px;">
-          <button class="btn-save" type="button" id="save-btn">임시 저장</button>
-          <span class="saved-msg" id="saved-msg">저장되었습니다 ✓</span>
+          <button class="btn-save" type="button" id="send-btn">메일로 바로 보내기 →</button>
+          <span class="saved-msg" id="saved-msg">메일 앱을 엽니다 ✓</span>
         </div>
-        <a style="color:var(--gold); font-size:13.5px; font-weight:600; text-decoration:none;" href="prompt:JD 스튜디오 사이트에 수정하거나 추가하고 싶은 내용이 있어.">채팅으로 사이트 수정하기 →</a>
+        <span style="color:var(--muted); font-size:13px;">수신: jjjdlove@naver.com</span>
       </div>
     </div>
   </section>
@@ -589,12 +589,18 @@
   typeEl.value = localStorage.getItem('jd_inq_type') || '미스터리·경제 주제 제보';
   msgEl.value = localStorage.getItem('jd_inq_msg') || '';
 
-  document.getElementById('save-btn').addEventListener('click', () => {
+  document.getElementById('send-btn').addEventListener('click', () => {
+    const name = nameEl.value.trim() || '미입력';
+    const type = typeEl.value;
+    const msg = msgEl.value.trim() || '(내용을 입력해 주세요)';
     localStorage.setItem('jd_inq_name', nameEl.value.trim());
-    localStorage.setItem('jd_inq_type', typeEl.value);
+    localStorage.setItem('jd_inq_type', type);
     localStorage.setItem('jd_inq_msg', msgEl.value.trim());
     savedEl.classList.add('show');
-    setTimeout(() => savedEl.classList.remove('show'), 2200);
+    setTimeout(() => savedEl.classList.remove('show'), 2500);
+    const subject = encodeURIComponent(`[JD 스튜디오] ${type} - ${name}`);
+    const body = encodeURIComponent(`성함/소속: ${name}\n문의 구분: ${type}\n\n내용:\n${msg}`);
+    window.location.href = `mailto:jjjdlove@naver.com?subject=${subject}&body=${body}`;
   });
 </script>
 </body>
