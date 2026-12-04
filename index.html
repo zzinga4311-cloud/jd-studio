@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>JD 스튜디오</title>
-<meta name="description" content="입담 터진 월가의 여신 · 뒤집힌 밤 · JD 10s Lab · 화목 스페셜 어른의 서재 · 일요 스페셜 딥 스페이스 · 토요 스페셜 세계의 기록 · JD 10s Race | 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오 · 매일 11:40 · 19:30 · 20:30 · 22:00, 금·토 20:00, 매주 토·일 10:00 정시 편성">
+<meta name="description" content="입담 터진 월가의 여신 · 뒤집힌 밤 : 지워진 기억 · JD 10s Lab · 화목 스페셜 어른의 서재 · 일요 스페셜 딥 스페이스 · 토요 스페셜 세계의 기록 · JD 10s Race | 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오 · 매일 08:00 · 22:00, 평일 19:30 · 20:30, 매주 토·일 10:00 정시 편성 · 초대형 속보 시 긴급 쇼츠">
 <meta name="theme-color" content="#08090d">
 
 <!-- 공유 미리보기 (Open Graph / Twitter) -->
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="JD 스튜디오">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="JD 스튜디오 | 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
-<meta property="og:description" content="입담 터진 월가의 여신(월~금 20:30 · 매일 11:40·20:45 쇼츠) · 뒤집힌 밤(월·수·금 19:30) · JD 10s Lab(매일 22:00) · 화목 스페셜 어른의 서재(화·목 19:30) · 일요 스페셜 딥 스페이스(일 10:00) · 토요 스페셜 세계의 기록(토 10:00) · JD 10s Race(금·토 20:00) — 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
+<meta property="og:description" content="입담 터진 월가의 여신(월~금 20:30 · 20:45 쇼츠 · 초대형 속보) · 뒤집힌 밤 : 지워진 기억(월·수·금 19:30 · 평일 19:45 쇼츠) · JD 10s Lab(매일 22:00) · 화목 스페셜 어른의 서재(화·목 19:30 · 19:45 쇼츠) · 일요 스페셜 딥 스페이스(일 10:00) · 토요 스페셜 세계의 기록(토 10:00) · JD 10s Race(매일 08:00) — 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
 <meta property="og:url" content="https://zzinga4311-cloud.github.io/jd-studio/">
 <meta property="og:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 <meta property="og:image:type" content="image/png">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="JD 스튜디오 7 CHANNELS — 월가의 여신 · 뒤집힌 밤 · JD 10s Lab · 어른의 서재 · 딥 스페이스 · 세계의 기록 · JD 10s Race">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="JD 스튜디오 | 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
-<meta name="twitter:description" content="입담 터진 월가의 여신(월~금 20:30 · 매일 11:40·20:45 쇼츠) · 뒤집힌 밤(월·수·금 19:30) · JD 10s Lab(매일 22:00) · 화목 스페셜 어른의 서재(화·목 19:30) · 일요 스페셜 딥 스페이스(일 10:00) · 토요 스페셜 세계의 기록(토 10:00) · JD 10s Race(금·토 20:00) — 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
+<meta name="twitter:description" content="입담 터진 월가의 여신(월~금 20:30 · 20:45 쇼츠 · 초대형 속보) · 뒤집힌 밤 : 지워진 기억(월·수·금 19:30 · 평일 19:45 쇼츠) · JD 10s Lab(매일 22:00) · 화목 스페셜 어른의 서재(화·목 19:30 · 19:45 쇼츠) · 일요 스페셜 딥 스페이스(일 10:00) · 토요 스페셜 세계의 기록(토 10:00) · JD 10s Race(매일 08:00) — 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
 <meta name="twitter:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 
 <!-- 브라우저 탭 아이콘 -->
@@ -273,6 +273,16 @@
     background: linear-gradient(160deg, rgba(214,178,101,0.10), var(--surface));
   }
   .metric.metric-count .metric-val {
+    font-size: 17px;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+  .metric.metric-alert {
+    border: 1px solid rgba(224,62,62,0.38);
+    background: linear-gradient(160deg, rgba(224,62,62,0.13), var(--surface));
+  }
+  .metric.metric-alert .metric-val {
+    color: #ff7b7d;
     font-size: 17px;
     letter-spacing: -0.02em;
     white-space: nowrap;
@@ -761,7 +771,7 @@
 <main class="container">
   <section class="hero">
     <div class="eyebrow"><span class="live-dot"></span> 07 CHANNELS · ORIGINAL DIGITAL FILM STUDIO</div>
-    <h1>매일 11:40부터 밤 22:00까지,<br>금·토 밤 8시와 주말 아침 10시의 <span>JD 스튜디오</span></h1>
+    <h1>매일 아침 8시와 밤 10시,<br>평일 저녁 7시 30분과 주말 아침 10시의 <span>JD 스튜디오</span></h1>
     <p class="hero-desc">
       JD 스튜디오는 미국주식 분석·예측 프로, 실화 미스터리 다큐멘터리, 성우 없는 10초 챌린지 쇼츠,
       4050을 위한 인생 에세이, 우주·과학 장편 특집, 지도·역사 스페셜, 그리고 글로벌 10초 마블 레이스까지 —
@@ -780,20 +790,16 @@
 
     <div class="metrics">
       <div class="metric">
-        <div class="metric-val">11:40</div>
-        <div class="metric-label">매일 1호 오전 쇼츠 · 내 계좌 변화 추이 · 오늘의 방향</div>
+        <div class="metric-val">08:00</div>
+        <div class="metric-label">매일 7호 글로벌 10초 마블 레이스</div>
       </div>
       <div class="metric">
         <div class="metric-val">19:30</div>
         <div class="metric-label">월·수·금 2호 미스터리 · 화·목 4호 어른의 서재</div>
       </div>
       <div class="metric">
-        <div class="metric-val">20:00</div>
-        <div class="metric-label">금·토 7호 글로벌 10초 마블 레이스</div>
-      </div>
-      <div class="metric">
         <div class="metric-val">20:30</div>
-        <div class="metric-label">월~금 1호 실계좌·미장 본편</div>
+        <div class="metric-label">월~금 1호 실계좌·미장 본편 · 20:45 쇼츠</div>
       </div>
       <div class="metric">
         <div class="metric-val">22:00</div>
@@ -802,6 +808,10 @@
       <div class="metric">
         <div class="metric-val">10:00</div>
         <div class="metric-label">토 6호 세계의 기록 · 일 5호 딥 스페이스</div>
+      </div>
+      <div class="metric metric-alert">
+        <div class="metric-val">🚨 속보</div>
+        <div class="metric-label">초대형 속보 시 1호 긴급 쇼츠 즉시</div>
       </div>
       <div class="metric metric-count">
         <div class="metric-val">07 CHANNELS</div>
@@ -825,7 +835,7 @@
         <div class="principle">
           <div class="principle-num">03 · ON TIME</div>
           <div class="principle-title">매일·매주 정시 방송국 편성</div>
-          <div class="principle-desc">11:40 · 19:30 · 20:00 · 20:30 · 22:00, 토·일 10:00. 예고한 시각에 예고한 채널이 나가는 방송국 편성을 지킵니다.</div>
+          <div class="principle-desc">08:00 · 19:30 · 20:30 · 22:00, 토·일 10:00. 예고한 시각에 예고한 채널이 나가는 방송국 편성을 지키고, 초대형 속보가 터지면 편성과 상관없이 즉시 나갑니다.</div>
         </div>
       </div>
     </div>
@@ -846,7 +856,7 @@
         <div class="poster-body">
           <div class="p-ch">1호 · 월가의 여신</div>
           <div class="p-title">1억이 7.5억이 된 딱 하나의 이유 — 3분 입문편</div>
-          <div class="p-meta">월~금 20:30 본편 · 매일 11:40 쇼츠</div>
+          <div class="p-meta">평일 20:30 본편 · 20:45 쇼츠 · 주말 휴방</div>
         </div>
       </a>
 
@@ -857,9 +867,9 @@
           <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
         </div>
         <div class="poster-body">
-          <div class="p-ch">2호 · 뒤집힌 밤</div>
+          <div class="p-ch">2호 · 뒤집힌 밤 : 지워진 기억</div>
           <div class="p-title">9화 · 곤지암 정신병원 vs 영덕 흉가 — 무서운 건 귀신이 아니었다</div>
-          <div class="p-meta">월·수·금 19:30 본편 · 19:45 쇼츠</div>
+          <div class="p-meta">월·수·금 19:30 본편 · 평일 19:45 쇼츠</div>
         </div>
       </a>
 
@@ -885,7 +895,7 @@
         <div class="poster-body">
           <div class="p-ch">4호 · 어른의 서재</div>
           <div class="p-title">나이 들수록 끊어야 할 인간관계 — 화·목 2부작</div>
-          <div class="p-meta">매주 화·목 19:30 · 4050 심리·인생 에세이</div>
+          <div class="p-meta">매주 화·목 19:30 본편 · 19:45 쇼츠 · 4050 인생 에세이</div>
         </div>
       </a>
 
@@ -898,7 +908,7 @@
         <div class="poster-body">
           <div class="p-ch">5호 · 딥 스페이스</div>
           <div class="p-title">1화 · 태양 소멸 8분 20초</div>
-          <div class="p-meta">매주 일 10:00 · 우주 장편 특집</div>
+          <div class="p-meta">일 10:00 본편 · 토 저녁 예고 · 일 10:15 쇼츠</div>
         </div>
       </a>
 
@@ -911,20 +921,20 @@
         <div class="poster-body">
           <div class="p-ch">6호 · 세계의 기록</div>
           <div class="p-title">1화 · 지도 한 장이 설명하는 나라, 한국</div>
-          <div class="p-meta">매주 토 10:00 · 토요 스페셜 다큐</div>
+          <div class="p-meta">토 10:00 본편 · 금 저녁 예고 · 토 10:15 쇼츠</div>
         </div>
       </a>
 
-      <a class="poster-card" href="https://www.youtube.com/@JD10sRace" target="_blank" rel="noopener" aria-label="7호 JD 10s Race 채널 — 금·토 밤 8시 글로벌 10초 마블 레이스">
+      <a class="poster-card" href="https://www.youtube.com/@JD10sRace" target="_blank" rel="noopener" aria-label="7호 JD 10s Race 채널 — 매일 오전 8시 글로벌 10초 마블 레이스">
         <div class="poster-media">
-          <img src="posters/poster-7ho-race.jpg" alt="7호 JD 10s Race 포스터 — 10초 마블 레이스, 금·토 20:00" width="1280" height="720" loading="lazy" decoding="async">
-          <div class="poster-badges"><span class="p-badge now">NEW</span><span class="p-badge soon">금·토 20:00</span></div>
+          <img src="posters/poster-7ho-race.jpg" alt="7호 JD 10s Race 포스터 — 10초 마블 레이스, 매일 08:00" width="1280" height="720" loading="lazy" decoding="async">
+          <div class="poster-badges"><span class="p-badge now">NEW</span><span class="p-badge soon">매일 08:00</span></div>
           <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
         </div>
         <div class="poster-body">
           <div class="p-ch">7호 · JD 10s Race</div>
           <div class="p-title">1화 · Which Marble Wins? — 10초 네온 레이스</div>
-          <div class="p-meta">매주 금·토 20:00 · 글로벌 10초 쇼츠</div>
+          <div class="p-meta">매일 08:00 KST · 글로벌 10초 쇼츠</div>
         </div>
       </a>
     </div>
@@ -939,17 +949,17 @@
       <article class="channel-card ch-1">
         <div class="ch-top">
           <span class="ch-tag">ECONOMY &amp; INVESTING</span>
-          <span class="ch-time">월~금 20:30 · 쇼츠 11:40·20:45</span>
+          <span class="ch-time">월~금 20:30 · 20:45 쇼츠</span>
         </div>
         <div class="ch-title">입담 터진 월가의 여신</div>
         <p class="ch-sub">
-          1억으로 시작해 7억 원대까지 키워 온 미국 3배 레버리지 실계좌를 매일 공개하며
-          오늘 밤 미장을 분야별로 예측하는 경제 인포테인먼트
+          1억으로 시작해 7억 원대까지 키워 온 미국 3배 레버리지 실계좌를 평일마다 공개하며
+          오늘 밤 미장을 분야별로 예측하는 경제 인포테인먼트 — 평일 방송, 주말 휴방
         </p>
         <ul class="ch-specs">
-          <li>매일 11:40 오전 쇼츠 — 내 계좌 변화 추이 · 오늘 여신의 방향</li>
+          <li>월~금 20:30 본편 14~15분 · 20:45 핵심 예측 하이라이트 쇼츠</li>
+          <li>🚨 초대형 속보 — 미장 급등락·빅이슈 때 긴급 쇼츠 즉시 브리핑</li>
           <li>간밤 미국 증시 마감 · 실계좌 50:50 원칙 브리핑</li>
-          <li>월~금 20:30 본편 10~11분 · 20:45 연결 쇼츠 · 장중 급변동 속보</li>
         </ul>
         <a class="sub-btn" href="https://www.youtube.com/@%EC%9E%85%EB%8B%B4%ED%84%B0%EC%A7%84%EC%9B%94%EA%B0%80%EC%9D%98%EC%97%AC%EC%8B%A0" target="_blank" rel="noopener">입담 터진 월가의 여신 보러가기 →</a>
       </article>
@@ -957,18 +967,18 @@
       <article class="channel-card ch-2">
         <div class="ch-top">
           <span class="ch-tag">MYSTERY DOCUMENTARY</span>
-          <span class="ch-time">월·수·금 19:30 ON AIR</span>
+          <span class="ch-time">월·수·금 19:30 · 평일 19:45 쇼츠</span>
         </div>
-        <div class="ch-title">뒤집힌 밤</div>
+        <div class="ch-title">뒤집힌 밤 : 지워진 기억</div>
         <p class="ch-sub">
           한국·미국 실화 미스터리를 세 번 뒤집히는 꼬리물기 반전 구조로 풀어내는
-          고밀도 미스터리 다큐멘터리 — 12/07(월)부터 월·수·금 주 3회 정규 편성
+          고밀도 미스터리 다큐멘터리 — 월·수·금 본편, 주말 휴방
         </p>
         <ul class="ch-specs">
-          <li>월·수·금 19:30 본편 14~15분 · 19:45 연결 쇼츠</li>
-          <li>이번 주 일 19:30 · 12화 《장산범》 특별 편성</li>
+          <li>월·수·금 19:30 본편 14~15분 · 평일 19:45 연결 쇼츠</li>
+          <li>실제 미제·실종·밀실 실화 70% 이상 · 영화·괴담은 양념으로</li>
           <li>실화 사건 기록·인터뷰 팩트 기반 · 한·미 사건 교차 편성</li>
-          <li>한·영 자막 및 글로벌 자동 더빙 · 매일 쇼츠 1편</li>
+          <li>한·영 자막 및 글로벌 자동 더빙</li>
         </ul>
         <a class="sub-btn" href="https://www.youtube.com/@%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC%EC%A7%80%EC%9B%8C%EC%A7%84%EA%B8%B0%EC%96%B5" target="_blank" rel="noopener">뒤집힌 밤 보러가기 →</a>
       </article>
@@ -985,7 +995,7 @@
         <ul class="ch-specs">
           <li>다른 1개 찾기 · 네온 바운싱 링 · 미세 색감 테스트 3종 로테이션</li>
           <li>언어 장벽 없는 직관형 10초 루프 · 글로벌 피드 동시 공략</li>
-          <li>매일 밤 10시 신규 10초 챌린지 정시 공개</li>
+          <li>매일 밤 10시 신규 10초 챌린지 정시 공개 · 7호(08:00)와 하루 두 타석</li>
         </ul>
         <a class="sub-btn" href="https://www.youtube.com/@JD10sLab" target="_blank" rel="noopener">JD 10s Lab 보러가기 →</a>
       </article>
@@ -993,14 +1003,15 @@
       <article class="channel-card ch-4">
         <div class="ch-top">
           <span class="ch-tag">4050 LIFE ESSAY</span>
-          <span class="ch-time">화·목 19:30 ON AIR</span>
+          <span class="ch-time">화·목 19:30 · 19:45 쇼츠</span>
         </div>
         <div class="ch-title">화목 스페셜 : 어른의 서재</div>
         <p class="ch-sub">
           4050 세대를 위한 심리·인간관계·철학 에세이 — 한 가지 주제를 화·목 2부작으로 깊게 짚는 어른의 이야기
         </p>
         <ul class="ch-specs">
-          <li>매주 화·목 19:30 본편 12~14분 · 19:45 쇼츠</li>
+          <li>매주 화·목 19:30 본편 14~15분 · 19:45 쇼츠</li>
+          <li>매주 화·목 2회 1+1 집중 · 결방 없이 고정 편성</li>
           <li>고전·명저의 문장과 심리학·철학으로 풀어내는 인생·인간관계</li>
           <li>4050 직장인·자영업을 위한 현실 조언 · 단독완결 2부작</li>
         </ul>
@@ -1010,14 +1021,15 @@
       <article class="channel-card ch-5">
         <div class="ch-top">
           <span class="ch-tag">SUNDAY SPECIAL · SPACE</span>
-          <span class="ch-time">일요일 10:00 ON AIR</span>
+          <span class="ch-time">일 10:00 본편 · 토 저녁 예고</span>
         </div>
         <div class="ch-title">일요 스페셜 : 딥 스페이스</div>
         <p class="ch-sub">
           우주의 비밀과 스케일을 푸는 특집 과학 다큐멘터리 — 일요일 아침 장편으로 만나는 우주
         </p>
         <ul class="ch-specs">
-          <li>매주 일요일 오전 10:00 장편 특집 18~20분 · 10:15 쇼츠</li>
+          <li>매주 일요일 오전 10:00 장편 특집 18~20분 · 10:15 본편 유입 쇼츠</li>
+          <li>토 저녁 예고 쇼츠 1편 · 주 2편 쇼츠 정예화</li>
           <li>블랙홀·은하·심해 등 스케일 비교 · NASA 실사 기반</li>
           <li>글로벌 자막·더빙 동시 공략</li>
         </ul>
@@ -1027,14 +1039,15 @@
       <article class="channel-card ch-6">
         <div class="ch-top">
           <span class="ch-tag">SATURDAY SPECIAL · WORLD</span>
-          <span class="ch-time">토요일 10:00 ON AIR</span>
+          <span class="ch-time">토 10:00 본편 · 금 저녁 예고</span>
         </div>
         <div class="ch-title">토요 스페셜 : 세계의 기록</div>
         <p class="ch-sub">
           지도·지정학·메가프로젝트와 잊혀진 역사 대사건을 따라가는 스페셜 다큐멘터리
         </p>
         <ul class="ch-specs">
-          <li>매주 토요일 오전 10:00 스페셜 다큐 15~16분 · 10:15 쇼츠</li>
+          <li>매주 토요일 오전 10:00 스페셜 다큐 15~16분 · 10:15 본편 유입 쇼츠</li>
+          <li>금 저녁 예고 쇼츠 1편 · 주 2편 쇼츠 정예화</li>
           <li>지도·위성·지정학 그래픽 · 잊혀진 역사 대사건 교차 편성</li>
           <li>시네마틱 오케스트라 사운드</li>
         </ul>
@@ -1044,7 +1057,7 @@
       <article class="channel-card ch-7">
         <div class="ch-top">
           <span class="ch-tag">GLOBAL 10s MARBLE RACE</span>
-          <span class="ch-time">금·토 20:00 ON AIR</span>
+          <span class="ch-time">매일 08:00 ON AIR</span>
         </div>
         <div class="ch-title">JD 10s Race</div>
         <p class="ch-sub">
@@ -1052,7 +1065,8 @@
           말이 필요 없는 관전형 10초 스포츠
         </p>
         <ul class="ch-specs">
-          <li>금 20:00 스피드 레이스 · 토 20:00 구슬 서바이벌</li>
+          <li>매일 오전 08:00 KST · 스피드 레이스 &amp; 구슬 서바이벌 하루 1편</li>
+          <li>밤 22:00 3호와 하루 두 타석 · 글로벌 10초 쌍끌이 편성</li>
           <li>10초 60fps 네온 트랙 · 언어 장벽 없는 직관형 루프</li>
           <li>영문 제목·태그 기본 세팅 · 글로벌 피드 동시 공략</li>
         </ul>
@@ -1070,8 +1084,8 @@
       <div class="week-row">
         <div class="week-day">MON</div>
         <div class="week-body">
-          <span class="slot"><b>11:40</b>1호 오전 쇼츠 <i>· 내 계좌 변화 추이 · 오늘의 방향</i></span>
-          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 쇼츠</i></span>
+          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
+          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 연결 쇼츠</i></span>
           <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
           <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
         </div>
@@ -1079,8 +1093,9 @@
       <div class="week-row">
         <div class="week-day">TUE</div>
         <div class="week-body">
-          <span class="slot"><b>11:40</b>1호 오전 쇼츠 <i>· 내 계좌 변화 추이 · 오늘의 방향</i></span>
+          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
           <span class="slot"><b>19:30</b>4호 화목 스페셜 · 어른의 서재 <i>· 19:45 쇼츠</i></span>
+          <span class="slot"><b>19:45</b>2호 뒤집힌 밤 <i>· 최신 본편 연결 쇼츠</i></span>
           <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
           <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
         </div>
@@ -1088,8 +1103,8 @@
       <div class="week-row">
         <div class="week-day">WED</div>
         <div class="week-body">
-          <span class="slot"><b>11:40</b>1호 오전 쇼츠 <i>· 내 계좌 변화 추이 · 오늘의 방향</i></span>
-          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 쇼츠</i></span>
+          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
+          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 연결 쇼츠</i></span>
           <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
           <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
         </div>
@@ -1097,8 +1112,9 @@
       <div class="week-row">
         <div class="week-day">THU</div>
         <div class="week-body">
-          <span class="slot"><b>11:40</b>1호 오전 쇼츠 <i>· 내 계좌 변화 추이 · 오늘의 방향</i></span>
+          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
           <span class="slot"><b>19:30</b>4호 화목 스페셜 · 어른의 서재 <i>· 19:45 쇼츠</i></span>
+          <span class="slot"><b>19:45</b>2호 뒤집힌 밤 <i>· 최신 본편 연결 쇼츠</i></span>
           <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
           <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
         </div>
@@ -1106,9 +1122,9 @@
       <div class="week-row">
         <div class="week-day">FRI</div>
         <div class="week-body">
-          <span class="slot"><b>11:40</b>1호 오전 쇼츠 <i>· 내 계좌 변화 추이 · 오늘의 방향</i></span>
-          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 쇼츠</i></span>
-          <span class="slot"><b>20:00</b>7호 JD 10s Race <i>· 스피드 레이스</i></span>
+          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
+          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 연결 쇼츠</i></span>
+          <span class="slot"><b>저녁</b>6호 세계의 기록 예고 쇼츠 <i>· 토 10:00 본편 예고</i></span>
           <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
           <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
         </div>
@@ -1116,28 +1132,27 @@
       <div class="week-row weekend">
         <div class="week-day">SAT</div>
         <div class="week-body">
+          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
           <span class="slot"><b>10:00</b>6호 토요 스페셜 · 세계의 기록 <i>· 10:15 쇼츠</i></span>
-          <span class="slot"><b>11:40</b>1호 오전 쇼츠 <i>· 주말 주간 핫이슈</i></span>
-          <span class="slot"><b>20:00</b>7호 JD 10s Race <i>· 구슬 서바이벌</i></span>
+          <span class="slot"><b>저녁</b>5호 딥 스페이스 예고 쇼츠 <i>· 일 10:00 본편 예고</i></span>
           <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
         </div>
       </div>
       <div class="week-row weekend">
         <div class="week-day">SUN</div>
         <div class="week-body">
+          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
           <span class="slot"><b>10:00</b>5호 일요 스페셜 · 딥 스페이스 <i>· 10:15 쇼츠</i></span>
-          <span class="slot"><b>11:40</b>1호 오전 쇼츠 <i>· 주말 주간 핫이슈</i></span>
-          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 12화 《장산범》 특별 편성 (이번 주)</i></span>
           <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
         </div>
       </div>
     </div>
     <p class="week-note">
-      · 1호 「입담 터진 월가의 여신」은 매일 11:40 오전 쇼츠(내 계좌 변화 추이 · 오늘 여신의 방향)를 올리고, 월~금 20:30 본편에 20:45 연결 쇼츠를 붙입니다.<br>
-      · 19:30 슬롯은 요일마다 주인이 바뀝니다 — 월·수·금은 2호 「뒤집힌 밤」, 화·목은 4호 「화목 스페셜 : 어른의 서재」.<br>
-      · 7호 「JD 10s Race」는 금 20:00 스피드 레이스 · 토 20:00 구슬 서바이벌, 매주 2회 정규 편성입니다.<br>
-      · 3호는 매일 밤 22:00, 5·6호는 토·일 오전 10:00 본편에 10:15 쇼츠를 붙입니다.<br>
-      · 이번 주는 2호 12화 《장산범》이 12/06(일) 19:30 특별 편성됩니다. 12/07(월)부터는 월·수·금 주 3회 정규 편성입니다.
+      · 1호 「입담 터진 월가의 여신」은 월~금 20:30 본편에 20:45 핵심 예측 쇼츠를 붙이고, 토·일은 휴방합니다. 오전 쇼츠는 폐지했고, 🚨 초대형 속보가 터지면 편성과 상관없이 1호 긴급 쇼츠를 즉시 올립니다.<br>
+      · 19:30 슬롯은 요일마다 주인이 바뀝니다 — 월·수·금은 2호 「뒤집힌 밤 : 지워진 기억」, 화·목은 4호 「화목 스페셜 : 어른의 서재」. 2호는 본편이 나간 평일 19:45에 연결 쇼츠 1편을 올리고, 오전 07:45 쇼츠는 폐지했습니다.<br>
+      · 4호는 화·목 주 2회 1+1 집중으로 결방 없이 같은 자리에 고정 편성합니다.<br>
+      · 08:00과 22:00은 글로벌 10초 타석 — 매일 아침 8시는 7호 「JD 10s Race」, 매일 밤 10시는 3호 「JD 10s Lab」이 하루 두 번 쌍끌이로 나갑니다.<br>
+      · 5·6호는 주 2편 정예화 — 6호는 금 저녁 예고 + 토 10:15 쇼츠, 5호는 토 저녁 예고 + 일 10:15 쇼츠만 올립니다. 2호는 12/07(월) 13화부터 실화 중심으로 정규 편성합니다.
     </p>
   </section>
 
@@ -1150,7 +1165,7 @@
       <div class="week-row">
         <div class="week-day">04:30</div>
         <div class="week-body">
-          <span class="slot"><b>테마 채널 제작 시작</b><i> · 2~7호 당일 편 — 미스터리 · 10초 챌린지 · 에세이 · 우주 · 역사 · 레이스</i></span>
+          <span class="slot"><b>테마·글로벌 채널 제작 시작</b><i> · 2~7호 당일 편 — 미스터리 · 에세이 · 우주 · 역사 + 3·7호 10초 쇼츠</i></span>
         </div>
       </div>
       <div class="week-row">
@@ -1162,13 +1177,13 @@
       <div class="week-row weekend">
         <div class="week-day">정시</div>
         <div class="week-body">
-          <span class="slot"><b>채널별 예약 송출</b><i> · 11:40 · 19:30 · 20:00 · 20:30 · 22:00 · 토·일 10:00</i></span>
+          <span class="slot"><b>채널별 예약 송출</b><i> · 08:00 · 19:30 · 20:30 · 22:00 · 토·일 10:00</i></span>
         </div>
       </div>
     </div>
     <p class="week-note">
-      · 새벽 04:30에 그날 요일의 테마 채널(2~7호)을 먼저 만들어 두고, 06:05 미국 정규장이 마감되면 1호 시황·예측 편을 이어서 만듭니다.<br>
-      · 완성된 편은 채널별 정시 예약으로 나가고, 주말에는 다음 주 여유분을 한 편씩 미리 쌓아 둡니다.
+      · 새벽 04:30에 그날 요일의 테마·글로벌 채널(2~7호)을 먼저 만들어 두고(아침 8시 7호 레이스 포함), 06:05 미국 정규장이 마감되면 1호 시황·예측 편을 이어서 만듭니다.<br>
+      · 완성된 편은 채널별 정시 예약으로 나가고, 주말에는 다음 주 여유분을 한 편씩 미리 쌓아 둡니다. 초대형 속보가 터진 날은 예약 편성을 잠시 미루고 1호 긴급 쇼츠를 먼저 내보냅니다.
     </p>
   </section>
 
