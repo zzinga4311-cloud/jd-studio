@@ -3,1286 +3,464 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>JD 스튜디오</title>
-<meta name="description" content="입담 터진 월가의 여신 · 뒤집힌 밤 : 지워진 기억 · JD 10s Lab · 화목 스페셜 어른의 서재 · 일요 스페셜 딥 스페이스 · 토요 스페셜 세계의 기록 · JD 10s Race | 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오 · 매일 08:00 · 22:00, 평일 19:30 · 20:30, 매주 토·일 10:00 정시 편성 · 초대형 속보 시 긴급 쇼츠">
+<title>JD STUDIO — 18 Channels · 15 Worlds</title>
+<meta name="description" content="JD STUDIO — 18 channels, 15 worlds. Stocks, mystery, action, romance, history, time-slip and sleep cinema. Weekly schedule, EN/KR.">
 <meta name="theme-color" content="#08090d">
 
-<!-- 공유 미리보기 (Open Graph / Twitter) -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="JD 스튜디오">
+<meta property="og:site_name" content="JD STUDIO">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="JD 스튜디오 | 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
-<meta property="og:description" content="입담 터진 월가의 여신(월~금 20:30 · 20:45 쇼츠 · 초대형 속보) · 뒤집힌 밤 : 지워진 기억(월·수·금 19:30 · 평일 19:45 쇼츠) · JD 10s Lab(매일 22:00) · 화목 스페셜 어른의 서재(화·목 19:30 · 19:45 쇼츠) · 일요 스페셜 딥 스페이스(일 10:00) · 토요 스페셜 세계의 기록(토 10:00) · JD 10s Race(매일 08:00) — 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="JD STUDIO — 18 Channels · 15 Worlds · One Studio">
+<meta property="og:description" content="Stocks · Mystery · Action · Romance · History · Time-Slip · Sleep. 15 worlds and 18 channels, on air every day. Full weekly schedule.">
 <meta property="og:url" content="https://zzinga4311-cloud.github.io/jd-studio/">
 <meta property="og:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="JD 스튜디오 7 CHANNELS — 월가의 여신 · 뒤집힌 밤 · JD 10s Lab · 어른의 서재 · 딥 스페이스 · 세계의 기록 · JD 10s Race">
+<meta property="og:image:alt" content="JD STUDIO — 18 channels, 15 worlds">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="JD 스튜디오 | 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
-<meta name="twitter:description" content="입담 터진 월가의 여신(월~금 20:30 · 20:45 쇼츠 · 초대형 속보) · 뒤집힌 밤 : 지워진 기억(월·수·금 19:30 · 평일 19:45 쇼츠) · JD 10s Lab(매일 22:00) · 화목 스페셜 어른의 서재(화·목 19:30 · 19:45 쇼츠) · 일요 스페셜 딥 스페이스(일 10:00) · 토요 스페셜 세계의 기록(토 10:00) · JD 10s Race(매일 08:00) — 7개 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오">
+<meta name="twitter:title" content="JD STUDIO — 18 Channels · 15 Worlds">
+<meta name="twitter:description" content="Stocks · Mystery · Action · Romance · History · Time-Slip · Sleep. 15 worlds, 18 channels, every day.">
 <meta name="twitter:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 
-<!-- 브라우저 탭 아이콘 -->
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <style>
   :root {
-    --bg: #08090d;
-    --surface: #11131b;
-    --surface-2: #181b26;
-    --border: rgba(255,255,255,0.08);
-    --text: #f5f6f8;
-    --muted: #98a0b3;
-    --gold: #d6b265;
-    --gold-soft: rgba(214,178,101,0.14);
-    --red: #e03e3e;
-    --red-soft: rgba(224,62,62,0.16);
-    --cyan: #4ff0e0;
-    --cyan-soft: rgba(79,240,224,0.14);
-    --violet: #a98bff;
-    --violet-soft: rgba(169,139,255,0.14);
-    --cosmic: #6fa8ff;
-    --cosmic-soft: rgba(111,168,255,0.14);
-    --jade: #56d6a0;
-    --jade-soft: rgba(86,214,160,0.14);
-    --neon: #ff5ea8;
-    --neon-soft: rgba(255,94,168,0.14);
+    --bg:#08090d; --surface:#11131b; --surface-2:#181b26;
+    --border:rgba(255,255,255,0.08); --text:#f5f6f8; --muted:#98a0b3;
+    --gold:#d6b265; --gold-hi:#f0cf8e; --gold-soft:rgba(214,178,101,0.14);
+    --red:#e03e3e;
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  body {
-    padding-bottom: calc(48px + env(safe-area-inset-bottom));
-  }
-  .container {
-    width: 100%;
-    max-width: 1040px;
-    margin: 0 auto;
-    padding: 0 20px;
-  }
-  header {
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    background: rgba(8,9,13,0.85);
-    border-bottom: 1px solid var(--border);
-  }
-  .nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 58px;
-  }
-  .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    font-size: 18px;
-  }
-  .logo-badge {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 30px;
-    height: 30px;
-    border-radius: 8px;
-    background: linear-gradient(135deg, var(--gold), #a67c2e);
-    color: #08090d;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 13px;
-    font-weight: 800;
-  }
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .nav-cta {
-    padding: 7px 14px;
-    border-radius: 999px;
-    background: var(--gold-soft);
-    border: 1px solid rgba(214,178,101,0.35);
-    color: var(--gold);
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--text);line-height:1.6;
+    font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  body{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+  a{color:inherit}
+  .container{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
 
-  /* Hero */
-  .hero {
-    padding: 54px 0 38px;
-    background: radial-gradient(circle at 18% 0%, rgba(214,178,101,0.13), transparent 55%),
-                radial-gradient(circle at 88% 15%, rgba(224,62,62,0.12), transparent 50%);
-  }
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: rgba(255,255,255,0.05);
-    border: 1px solid var(--border);
-    color: var(--gold);
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    margin-bottom: 18px;
-  }
-  .live-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: var(--red);
-    box-shadow: 0 0 8px var(--red);
-  }
-  h1 {
-    font-size: clamp(29px, 5.8vw, 46px);
-    font-weight: 800;
-    line-height: 1.2;
-    letter-spacing: -0.03em;
-    margin-bottom: 16px;
-  }
-  h1 span { color: var(--gold); }
-  .hero-desc {
-    color: var(--muted);
-    font-size: 15.5px;
-    max-width: 640px;
-    margin-bottom: 26px;
-  }
-  .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-  .btn-gold {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 13px 20px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, var(--gold), #c29842);
-    color: #08090d;
-    font-weight: 800;
-    font-size: 14.5px;
-    text-decoration: none;
-  }
-  .btn-red {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 13px 20px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, var(--red), #a82325);
-    color: #fff;
-    font-weight: 800;
-    font-size: 14.5px;
-    text-decoration: none;
-  }
-  .btn-cyan {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 13px 20px;
-    border-radius: 12px;
-    background: var(--cyan-soft);
-    border: 1px solid rgba(79,240,224,0.4);
-    color: var(--cyan);
-    font-weight: 800;
-    font-size: 14.5px;
-    text-decoration: none;
-  }
-  .btn-violet {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 13px 20px;
-    border-radius: 12px;
-    background: var(--violet-soft);
-    border: 1px solid rgba(169,139,255,0.4);
-    color: #c3aeff;
-    font-weight: 800;
-    font-size: 14.5px;
-    text-decoration: none;
-  }
-  .btn-cosmic {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 13px 20px;
-    border-radius: 12px;
-    background: var(--cosmic-soft);
-    border: 1px solid rgba(111,168,255,0.4);
-    color: #9cc0ff;
-    font-weight: 800;
-    font-size: 14.5px;
-    text-decoration: none;
-  }
-  .btn-jade {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 13px 20px;
-    border-radius: 12px;
-    background: var(--jade-soft);
-    border: 1px solid rgba(86,214,160,0.4);
-    color: #8ee9c1;
-    font-weight: 800;
-    font-size: 14.5px;
-    text-decoration: none;
-  }
-  .btn-neon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 13px 20px;
-    border-radius: 12px;
-    background: var(--neon-soft);
-    border: 1px solid rgba(255,94,168,0.42);
-    color: #ff9dc8;
-    font-weight: 800;
-    font-size: 14.5px;
-    text-decoration: none;
-  }
+  header{position:sticky;top:0;z-index:30;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+    background:rgba(8,9,13,0.86);border-bottom:1px solid var(--border)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:17px;white-space:nowrap}
+  .logo-badge{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;
+    background:linear-gradient(135deg,var(--gold),#a67c2e);color:#08090d;font-weight:800;font-size:13px;letter-spacing:.02em}
+  .nav-right{display:flex;align-items:center;gap:12px}
+  .nav-links{display:none;gap:16px;font-size:13.5px;color:var(--muted)}
+  .nav-links a{text-decoration:none}
+  .nav-links a:hover{color:var(--gold)}
+  @media(min-width:760px){.nav-links{display:flex}}
+  .lang-toggle{display:inline-flex;border:1px solid rgba(214,178,101,.35);border-radius:999px;
+    background:rgba(214,178,101,.08);padding:3px;gap:2px}
+  .lang-toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:12px;font-weight:700;
+    padding:5px 11px;border-radius:999px;cursor:pointer;letter-spacing:.06em}
+  .lang-toggle button.on{background:var(--gold);color:#08090d}
 
-  /* Metrics */
-  .metrics {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin: 28px 0 8px;
-  }
-  @media (min-width: 720px) {
-    .metrics { grid-template-columns: repeat(4, 1fr); }
-  }
-  @media (min-width: 1020px) {
-    .metrics { grid-template-columns: repeat(7, 1fr); }
-  }
-  .metric.metric-count {
-    border: 1px solid rgba(214,178,101,0.35);
-    background: linear-gradient(160deg, rgba(214,178,101,0.10), var(--surface));
-  }
-  .metric.metric-count .metric-val {
-    font-size: 17px;
-    letter-spacing: -0.02em;
-    white-space: nowrap;
-  }
-  .metric.metric-alert {
-    border: 1px solid rgba(224,62,62,0.38);
-    background: linear-gradient(160deg, rgba(224,62,62,0.13), var(--surface));
-  }
-  .metric.metric-alert .metric-val {
-    color: #ff7b7d;
-    font-size: 17px;
-    letter-spacing: -0.02em;
-    white-space: nowrap;
-  }
-  .metric {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 16px;
-  }
-  .metric-val {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 21px;
-    font-weight: 800;
-    color: var(--gold);
-  }
-  .metric-label {
-    font-size: 12.5px;
-    color: var(--muted);
-    margin-top: 4px;
-  }
+  .hero{padding:52px 0 30px;background:
+    radial-gradient(circle at 16% 0%,rgba(214,178,101,.14),transparent 55%),
+    radial-gradient(circle at 88% 12%,rgba(224,62,62,.12),transparent 50%)}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;
+    background:rgba(255,255,255,.05);border:1px solid var(--border);color:var(--gold);
+    font-size:11.5px;font-weight:700;letter-spacing:.08em;margin-bottom:18px}
+  .live-dot{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
+  h1{font-size:clamp(30px,5.6vw,48px);font-weight:800;line-height:1.18;letter-spacing:-.03em;margin-bottom:16px}
+  h1 span{color:var(--gold)}
+  .hero-desc{color:var(--muted);font-size:15.5px;max-width:680px;margin-bottom:24px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;
+    font-weight:800;font-size:14px;text-decoration:none;border:1px solid transparent}
+  .btn-gold{background:linear-gradient(135deg,var(--gold),#c29842);color:#08090d}
+  .btn-ghost{background:rgba(255,255,255,.04);border-color:var(--border);color:var(--text)}
+  .btn-ghost:hover{border-color:rgba(214,178,101,.45);color:var(--gold)}
 
-  /* Studio principles strip (hero 아래 3대 원칙) */
-  .principles-block { margin-top: 34px; }
-  .principles-label {
-    display: flex;
-    align-items: baseline;
-    gap: 8px;
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-    color: var(--text);
-    margin-bottom: 10px;
-  }
-  .principles-label span {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10.5px;
-    letter-spacing: 0.14em;
-    color: var(--gold);
-    font-weight: 700;
-  }
-  .principles {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1px;
-    background: var(--border);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    overflow: hidden;
-  }
-  @media (min-width: 760px) {
-    .principles { grid-template-columns: repeat(3, 1fr); }
-  }
-  .principle {
-    position: relative;
-    background: linear-gradient(170deg, rgba(255,255,255,0.04), rgba(8,9,13,0.55));
-    padding: 18px 18px 20px;
-  }
-  .principle::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 100%;
-    height: 2px;
-    background: linear-gradient(90deg, var(--gold), transparent 75%);
-    opacity: 0.55;
-  }
-  .principle-num {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    color: var(--gold);
-  }
-  .principle-title {
-    font-size: 15.5px;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-    margin: 7px 0 5px;
-  }
-  .principle-desc {
-    font-size: 13px;
-    color: var(--muted);
-    line-height: 1.62;
-  }
+  .metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:28px 0 6px}
+  @media(min-width:700px){.metrics{grid-template-columns:repeat(4,1fr)}}
+  .metric{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 16px}
+  .metric-val{font-size:20px;font-weight:800;color:var(--gold);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .metric-label{font-size:12px;color:var(--muted);margin-top:2px}
 
-  /* NOW SHOWING 포스터 그리드 */
-  .poster-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
-  @media (min-width: 560px) {
-    .poster-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (min-width: 980px) {
-    .poster-grid { grid-template-columns: repeat(4, 1fr); }
-  }
-  .poster-card {
-    position: relative;
-    display: block;
-    border-radius: 16px;
-    overflow: hidden;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    color: inherit;
-    text-decoration: none;
-    transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
-  }
-  .poster-card:hover,
-  .poster-card:focus-visible {
-    transform: translateY(-4px);
-    border-color: rgba(214,178,101,0.45);
-    box-shadow: 0 18px 34px rgba(0,0,0,0.55), 0 0 0 1px rgba(214,178,101,0.16);
-    outline: none;
-  }
-  .poster-media {
-    position: relative;
-    aspect-ratio: 16 / 9;
-    overflow: hidden;
-    background: #0b0c12;
-  }
-  .poster-media img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.55s ease, filter 0.3s ease;
-  }
-  .poster-card:hover .poster-media img,
-  .poster-card:focus-visible .poster-media img {
-    transform: scale(1.06);
-    filter: brightness(0.8);
-  }
-  .poster-badges {
-    position: absolute;
-    inset: 0;
-    padding: 10px;
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 8px;
-    pointer-events: none;
-  }
-  .p-badge {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 0.04em;
-    padding: 4px 8px;
-    border-radius: 6px;
-    white-space: nowrap;
-    -webkit-backdrop-filter: blur(6px);
-    backdrop-filter: blur(6px);
-  }
-  .p-badge.now { background: rgba(224,62,62,0.92); color: #fff; }
-  .p-badge.soon {
-    background: rgba(8,9,13,0.78);
-    color: var(--gold);
-    border: 1px solid rgba(214,178,101,0.45);
-  }
-  .poster-play {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    width: 52px;
-    height: 52px;
-    margin: -26px 0 0 -26px;
-    border-radius: 50%;
-    background: rgba(8,9,13,0.55);
-    border: 1px solid rgba(255,255,255,0.6);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    transform: scale(0.86);
-    transition: opacity 0.25s ease, transform 0.25s ease;
-  }
-  .poster-play svg { width: 19px; height: 19px; fill: #fff; margin-left: 3px; }
-  .poster-card:hover .poster-play,
-  .poster-card:focus-visible .poster-play { opacity: 1; transform: scale(1); }
-  .poster-body { padding: 12px 13px 14px; }
-  .p-ch {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10.5px;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    color: var(--gold);
-  }
-  .p-title {
-    font-size: 14px;
-    font-weight: 800;
-    line-height: 1.42;
-    letter-spacing: -0.01em;
-    margin: 5px 0 6px;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-  .p-meta { font-size: 12px; color: var(--muted); }
+  section{padding:40px 0 12px}
+  .sec-head{margin-bottom:18px}
+  .sec-kicker{font-size:11.5px;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:5px}
+  h2{font-size:clamp(21px,3.4vw,26px);font-weight:800;letter-spacing:-.02em}
+  .sec-sub{color:var(--muted);font-size:13.5px;margin-top:6px;max-width:720px}
 
-  /* Sections */
-  section { padding: 38px 0 14px; }
-  .sec-head { margin-bottom: 18px; }
-  .sec-kicker {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11.5px;
-    color: var(--gold);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    margin-bottom: 5px;
-  }
-  h2 {
-    font-size: 23px;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-  }
+  /* ── 주간 편성표 (컬러 블록 매트릭스) ── */
+  .timetable-wrap{background:linear-gradient(170deg,rgba(255,255,255,.035),rgba(8,9,13,.6));
+    border:1px solid var(--border);border-radius:20px;padding:14px}
+  .tt-scroll{overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+  .tt{display:grid;grid-template-columns:64px repeat(7,minmax(118px,1fr));gap:6px;min-width:880px}
+  .tt-head{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--muted);text-align:center;padding:6px 2px}
+  .tt-head.today{color:var(--gold-hi)}
+  .tt-time{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;padding:8px 6px 8px 0;
+    font-size:12.5px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1.2}
+  .tt-time small{display:block;font-size:9.5px;color:var(--muted);font-weight:600;letter-spacing:0;margin-top:2px;text-align:right}
+  .tt-cell{min-height:64px;border-radius:11px;border:1px dashed rgba(255,255,255,.07);padding:4px;
+    display:flex;flex-direction:column;gap:3px}
+  .tt-cell.empty{background:rgba(255,255,255,.012)}
+  .tt-slot{display:block;text-decoration:none;border-radius:8px;padding:6px 7px;flex:1;
+    border:1px solid var(--c,var(--gold));background:linear-gradient(150deg,var(--cs,rgba(214,178,101,.16)),rgba(10,11,16,.72));
+    transition:transform .16s ease,box-shadow .16s ease,filter .16s ease}
+  .tt-slot:hover,.tt-slot:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.45);
+    filter:brightness(1.12);outline:none}
+  .tt-no{font-size:9.5px;font-weight:800;letter-spacing:.08em;color:var(--c,var(--gold));opacity:.95}
+  .tt-name{font-size:11.5px;font-weight:800;line-height:1.25;letter-spacing:-.01em;margin-top:1px}
+  .tt-meta{font-size:9.5px;color:var(--muted);margin-top:2px}
+  .tt-legend{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:14px;font-size:11.5px;color:var(--muted)}
+  .tt-legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  .tt-note{margin-top:12px;font-size:12px;color:var(--muted);line-height:1.75}
 
-  /* Channels */
-  .grid-2 {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-  @media (min-width: 820px) {
-    .grid-2 { grid-template-columns: repeat(2, 1fr); }
-  }
-  .channel-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 22px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-  .channel-card.ch-1 { border-top: 3px solid var(--gold); }
-  .channel-card.ch-2 { border-top: 3px solid var(--red); }
-  .channel-card.ch-3 { border-top: 3px solid var(--cyan); }
-  .channel-card.ch-4 { border-top: 3px solid var(--violet); }
-  .channel-card.ch-5 { border-top: 3px solid var(--cosmic); }
-  .channel-card.ch-6 { border-top: 3px solid var(--jade); }
-  .channel-card.ch-7 { border-top: 3px solid var(--neon); }
-  .ch-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-  }
-  .ch-tag {
-    font-size: 11.5px;
-    font-weight: 700;
-    padding: 4px 10px;
-    border-radius: 999px;
-  }
-  .ch-1 .ch-tag { background: var(--gold-soft); color: var(--gold); }
-  .ch-2 .ch-tag { background: var(--red-soft); color: #ff7b7d; }
-  .ch-3 .ch-tag { background: var(--cyan-soft); color: var(--cyan); }
-  .ch-4 .ch-tag { background: var(--violet-soft); color: #c3aeff; }
-  .ch-5 .ch-tag { background: var(--cosmic-soft); color: #9cc0ff; }
-  .ch-6 .ch-tag { background: var(--jade-soft); color: #8ee9c1; }
-  .ch-7 .ch-tag { background: var(--neon-soft); color: #ff9dc8; }
-  .ch-time {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    color: var(--muted);
-  }
-  .ch-title { font-size: 21px; font-weight: 800; }
-  .ch-sub { color: var(--muted); font-size: 14px; }
-  .ch-specs {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    font-size: 13.5px;
-    color: #d6dae4;
-  }
-  .ch-specs li::before { content: "▸ "; color: var(--gold); font-weight: 700; }
-  .ch-2 .ch-specs li::before { color: #ff7b7d; }
-  .ch-3 .ch-specs li::before { color: var(--cyan); }
-  .ch-4 .ch-specs li::before { color: var(--violet); }
-  .ch-5 .ch-specs li::before { color: var(--cosmic); }
-  .ch-6 .ch-specs li::before { color: var(--jade); }
-  .ch-7 .ch-specs li::before { color: var(--neon); }
-  .sub-btn {
-    margin-top: auto;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 16px;
-    border-radius: 11px;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-  }
-  .ch-1 .sub-btn { background: var(--gold-soft); color: var(--gold); border: 1px solid rgba(214,178,101,0.35); }
-  .ch-2 .sub-btn { background: var(--red-soft); color: #ff8e90; border: 1px solid rgba(224,62,62,0.35); }
-  .ch-3 .sub-btn { background: var(--cyan-soft); color: var(--cyan); border: 1px solid rgba(79,240,224,0.35); }
-  .ch-4 .sub-btn { background: var(--violet-soft); color: #c3aeff; border: 1px solid rgba(169,139,255,0.35); }
-  .ch-5 .sub-btn { background: var(--cosmic-soft); color: #9cc0ff; border: 1px solid rgba(111,168,255,0.35); }
-  .ch-6 .sub-btn { background: var(--jade-soft); color: #8ee9c1; border: 1px solid rgba(86,214,160,0.35); }
-  .ch-7 .sub-btn { background: var(--neon-soft); color: #ff9dc8; border: 1px solid rgba(255,94,168,0.35); }
+  /* ── 편성표 포스터 2종 ── */
+  .sched-gallery{display:grid;grid-template-columns:1fr;gap:14px;margin-top:18px}
+  @media(min-width:780px){.sched-gallery{grid-template-columns:1fr 1fr}}
+  .sched-card{position:relative;display:block;border-radius:16px;overflow:hidden;border:1px solid var(--border);
+    background:var(--surface);text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+  .sched-card:hover{transform:translateY(-3px);border-color:rgba(214,178,101,.45);box-shadow:0 16px 30px rgba(0,0,0,.5)}
+  .sched-card img{display:block;width:100%;height:auto}
+  .sched-cap{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;
+    font-size:12.5px;font-weight:700;color:var(--text);border-top:1px solid var(--border)}
+  .sched-cap span{font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--gold)}
 
-  /* Schedule */
-  .sched-list {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-  @media (min-width: 720px) {
-    .sched-list { grid-template-columns: repeat(3, 1fr); }
-  }
-  .sched-item {
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 15px;
-  }
-  .sched-clock {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 14px;
-    font-weight: 800;
-    color: var(--gold);
-  }
-  .sched-item.red .sched-clock { color: #ff7b7d; }
-  .sched-item.cyan .sched-clock { color: var(--cyan); }
-  .sched-item.violet .sched-clock { color: #b9a2ff; }
-  .sched-item.cosmic .sched-clock { color: #9cc0ff; }
-  .sched-name { font-size: 15px; font-weight: 700; margin: 4px 0 2px; }
-  .sched-note { font-size: 12.5px; color: var(--muted); }
+  /* ── 채널 카드 ── */
+  .ch-grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:640px){.ch-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1000px){.ch-grid{grid-template-columns:repeat(3,1fr)}}
+  .ch-card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:16px;
+    padding:18px 18px 16px;display:flex;flex-direction:column;gap:9px;overflow:hidden;
+    transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+  .ch-card::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--c,var(--gold));opacity:.9}
+  .ch-card::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;
+    background:var(--c,var(--gold));opacity:.07;filter:blur(18px);pointer-events:none}
+  .ch-card:hover{transform:translateY(-3px);border-color:rgba(214,178,101,.35);box-shadow:0 16px 30px rgba(0,0,0,.45)}
+  .ch-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .ch-no{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--c,var(--gold))}
+  .ch-time{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+  .ch-title{font-size:17.5px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
+  .ch-genre{display:inline-flex;align-self:flex-start;font-size:10px;font-weight:800;letter-spacing:.09em;
+    padding:3px 8px;border-radius:6px;color:var(--c,var(--gold));
+    background:color-mix(in srgb,var(--c,var(--gold)) 14%,transparent);
+    border:1px solid color-mix(in srgb,var(--c,var(--gold)) 35%,transparent)}
+  .ch-desc{font-size:12.8px;color:var(--muted);line-height:1.6;flex:1}
+  .ch-link{display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-size:12.5px;font-weight:800;
+    color:var(--c,var(--gold));text-decoration:none}
+  .ch-link:hover{text-decoration:underline}
 
-  /* Weekly timetable */
-  .week {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .week-row {
-    display: grid;
-    grid-template-columns: 52px 1fr;
-    gap: 12px;
-    align-items: start;
-    background: var(--surface-2);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 13px 15px;
-  }
-  .week-row.weekend {
-    background: linear-gradient(160deg, rgba(111,168,255,0.07), var(--surface-2));
-    border-color: rgba(111,168,255,0.18);
-  }
-  .week-day {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 14px;
-    font-weight: 800;
-    color: var(--gold);
-    letter-spacing: 0.02em;
-    padding-top: 1px;
-  }
-  .week-row.weekend .week-day { color: #9cc0ff; }
-  .week-body {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 5px 18px;
-    font-size: 13.5px;
-    color: #d6dae4;
-  }
-  .week-body .slot b {
-    font-family: 'JetBrains Mono', monospace;
-    color: var(--text);
-    margin-right: 4px;
-  }
-  .week-body .slot i {
-    font-style: normal;
-    color: var(--muted);
-    font-size: 12.5px;
-  }
-  .week-note {
-    margin-top: 12px;
-    font-size: 12.5px;
-    color: var(--muted);
-    line-height: 1.7;
-  }
+  .principles{display:grid;grid-template-columns:1fr;gap:1px;background:var(--border);border:1px solid var(--border);
+    border-radius:16px;overflow:hidden}
+  @media(min-width:760px){.principles{grid-template-columns:repeat(3,1fr)}}
+  .principle{background:linear-gradient(170deg,rgba(255,255,255,.04),rgba(8,9,13,.55));padding:18px}
+  .principle-num{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
+  .principle-title{font-size:15px;font-weight:800;margin:6px 0 4px}
+  .principle-desc{font-size:12.5px;color:var(--muted)}
 
-  /* Standards */
-  .grid-4 {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-  @media (min-width: 720px) {
-    .grid-4 { grid-template-columns: repeat(2, 1fr); }
-  }
-  .std-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 18px;
-  }
-  .std-num {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    color: var(--gold);
-    font-weight: 700;
-  }
-  .std-title { font-size: 16px; font-weight: 700; margin: 5px 0; }
-  .std-desc { font-size: 13.5px; color: var(--muted); }
+  .contact{background:var(--surface);border:1px solid rgba(214,178,101,.25);border-radius:18px;padding:22px}
+  .contact p{font-size:13.5px;color:var(--muted)}
+  .contact a.mail{color:var(--gold);font-weight:800;text-decoration:none}
 
-  /* Partner / Tip box */
-  .inquiry-box {
-    background: var(--surface);
-    border: 1px solid rgba(214,178,101,0.25);
-    border-radius: 18px;
-    padding: 22px;
-  }
-  .form-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
-    margin-top: 14px;
-  }
-  @media (min-width: 720px) {
-    .form-grid { grid-template-columns: 1fr 1fr; }
-    .full { grid-column: 1 / -1; }
-  }
-  label { display: block; font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
-  input, select, textarea {
-    width: 100%;
-    background: #0b0c12;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 11px 12px;
-    color: var(--text);
-    font-family: inherit;
-    font-size: 14px;
-  }
-  textarea { min-height: 82px; resize: vertical; }
-  .form-footer {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-top: 16px;
-  }
-  .btn-save {
-    padding: 12px 20px;
-    border-radius: 11px;
-    background: linear-gradient(135deg, var(--gold), #c29842);
-    color: #08090d;
-    font-weight: 800;
-    font-size: 14px;
-    border: none;
-    cursor: pointer;
-  }
-  .saved-msg { font-size: 13px; color: #7ee787; display: none; }
-  .saved-msg.show { display: inline; }
-  footer {
-    margin-top: 44px;
-    padding: 22px 0;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 12.5px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 8px;
-  }
+  footer{margin-top:44px;padding:22px 0;border-top:1px solid var(--border);color:var(--muted);
+    font-size:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+  .lang-hide{display:none !important}
 </style>
 </head>
 <body>
 <header>
   <div class="container nav">
-    <div class="logo">
-      <span class="logo-badge">JD</span>
-      <span>JD STUDIO</span>
-    </div>
-    <div class="nav-links">
-      <a class="nav-cta" href="#channels">오리지널 채널</a>
+    <a class="logo" href="#" style="text-decoration:none">
+      <span class="logo-badge">JD</span><span>JD STUDIO</span>
+    </a>
+    <div class="nav-right">
+      <nav class="nav-links">
+        <a href="#schedule" data-kr="편성표" data-en="Schedule">편성표</a>
+        <a href="#channels" data-kr="18개 채널" data-en="18 Channels">18개 채널</a>
+        <a href="#about" data-kr="스튜디오" data-en="Studio">스튜디오</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="kr" class="on">KR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
     </div>
   </div>
 </header>
 
 <main class="container">
   <section class="hero">
-    <div class="eyebrow"><span class="live-dot"></span> 07 CHANNELS · ORIGINAL DIGITAL FILM STUDIO</div>
-    <h1>매일 아침 8시와 밤 10시,<br>평일 저녁 7시 30분과 주말 아침 10시의 <span>JD 스튜디오</span></h1>
-    <p class="hero-desc">
-      JD 스튜디오는 미국주식 분석·예측 프로, 실화 미스터리 다큐멘터리, 성우 없는 10초 챌린지 쇼츠,
-      4050을 위한 인생 에세이, 우주·과학 장편 특집, 지도·역사 스페셜, 그리고 글로벌 10초 마블 레이스까지 —
-      일곱 개의 전문 채널을 제작·운영하는 디지털 영화제작 스튜디오입니다.
-      실계좌 데이터와 팩트 검증, 방송국급 사운드로 매일·매주 정시에 송출합니다.
-    </p>
+    <div class="eyebrow"><span class="live-dot"></span>
+      <span data-kr="18 CHANNELS · 15 WORLDS · JD STUDIO" data-en="18 CHANNELS · 15 WORLDS · JD STUDIO">18 CHANNELS · 15 WORLDS · JD STUDIO</span>
+    </div>
+    <h1>
+      <span data-kr="매일, 새로운 세계." data-en="Every day, a new world.">매일, 새로운 세계.</span><br>
+      <span style="color:var(--text)" data-kr="15개 세계 · 18개 채널, 하나의 스튜디오." data-en="15 worlds. 18 channels. One studio.">15개 세계 · 18개 채널, 하나의 스튜디오.</span>
+    </h1>
+    <p class="hero-desc"
+       data-kr="미국주식 실계좌부터 미스터리·재난 실화, 액션·무협·로맨스·타임슬립 극장, 역사·지정학·우주 다큐, 그리고 잠이 오는 수면 시네마까지. JD 스튜디오가 매일 정시에 내보내는 15개 장르 세계와 18개 채널을 한눈에 확인하세요."
+       data-en="A live US trading account, true-crime and disaster docs, action, wuxia, romance and time-slip theaters, history, geopolitics and space — plus sleep cinema. Fifteen genre worlds and eighteen channels, on air on time, every day.">미국주식 실계좌부터 미스터리·재난 실화, 액션·무협·로맨스·타임슬립 극장, 역사·지정학·우주 다큐, 그리고 잠이 오는 수면 시네마까지. JD 스튜디오가 매일 정시에 내보내는 15개 장르 세계와 18개 채널을 한눈에 확인하세요.</p>
     <div class="hero-actions">
-      <a class="btn-gold" href="https://www.youtube.com/@%EC%9E%85%EB%8B%B4%ED%84%B0%EC%A7%84%EC%9B%94%EA%B0%80%EC%9D%98%EC%97%AC%EC%8B%A0?sub_confirmation=1" target="_blank" rel="noopener">1호 · 월가의 여신 구독하기</a>
-      <a class="btn-red" href="https://www.youtube.com/@%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC%EC%A7%80%EC%9B%8C%EC%A7%84%EA%B8%B0%EC%96%B5?sub_confirmation=1" target="_blank" rel="noopener">2호 · 뒤집힌 밤 구독하기</a>
-      <a class="btn-cyan" href="https://www.youtube.com/@JD10sLab?sub_confirmation=1" target="_blank" rel="noopener">3호 · JD 10s Lab 구독하기</a>
-      <a class="btn-violet" href="https://www.youtube.com/@JD10sPlay?sub_confirmation=1" target="_blank" rel="noopener">4호 · 어른의 서재 구독하기</a>
-      <a class="btn-cosmic" href="https://www.youtube.com/@JD10sScale?sub_confirmation=1" target="_blank" rel="noopener">5호 · 딥 스페이스 구독하기</a>
-      <a class="btn-jade" href="https://www.youtube.com/@toyoSpecial_JD?sub_confirmation=1" target="_blank" rel="noopener">6호 · 세계의 기록 구독하기</a>
-      <a class="btn-neon" href="https://www.youtube.com/@JD10sRace?sub_confirmation=1" target="_blank" rel="noopener">7호 · JD 10s Race 구독하기</a>
+      <a class="btn btn-gold" href="#schedule" data-kr="이번 주 편성표 보기" data-en="See this week's schedule">이번 주 편성표 보기</a>
+      <a class="btn btn-ghost" href="#channels" data-kr="18개 채널 구독하기" data-en="Browse all 18 channels">18개 채널 구독하기</a>
     </div>
 
     <div class="metrics">
-      <div class="metric">
-        <div class="metric-val">08:00</div>
-        <div class="metric-label">매일 7호 글로벌 10초 마블 레이스</div>
-      </div>
-      <div class="metric">
-        <div class="metric-val">19:30</div>
-        <div class="metric-label">월·수·금 2호 미스터리 · 화·목 4호 어른의 서재</div>
-      </div>
-      <div class="metric">
-        <div class="metric-val">20:30</div>
-        <div class="metric-label">월~금 1호 실계좌·미장 본편 · 20:45 쇼츠</div>
-      </div>
-      <div class="metric">
-        <div class="metric-val">22:00</div>
-        <div class="metric-label">매일 밤 3호 글로벌 10초 쇼츠</div>
-      </div>
-      <div class="metric">
-        <div class="metric-val">10:00</div>
-        <div class="metric-label">토 6호 세계의 기록 · 일 5호 딥 스페이스</div>
-      </div>
-      <div class="metric metric-alert">
-        <div class="metric-val">🚨 속보</div>
-        <div class="metric-label">초대형 속보 시 1호 긴급 쇼츠 즉시</div>
-      </div>
-      <div class="metric metric-count">
-        <div class="metric-val">07 CHANNELS</div>
-        <div class="metric-label">경제 · 미스터리 · 챌린지 · 인생 · 우주 · 세계사 · 레이스</div>
-      </div>
-    </div>
-
-    <div class="principles-block">
-      <div class="principles-label"><span>JD STUDIO</span> 3대 제작 원칙</div>
-      <div class="principles">
-        <div class="principle">
-          <div class="principle-num">01 · FACT</div>
-          <div class="principle-title">팩트·숫자 100% 교차 검증</div>
-          <div class="principle-desc">실계좌 잔고·수익률부터 실화 사건 기록과 과학 수치까지, 출처 두 곳 이상을 대조한 값만 화면에 올립니다.</div>
-        </div>
-        <div class="principle">
-          <div class="principle-num">02 · VOICE &amp; CINEMA</div>
-          <div class="principle-title">채널별 전담 성우 · 시네마틱 연출</div>
-          <div class="principle-desc">채널마다 전담 성우를 고정하고, 20컷 안팎의 실사·그래픽과 방송국급 사운드 믹싱으로 영화 같은 화면을 만듭니다. 3·7호는 무성우·화면 자막만으로 승부합니다.</div>
-        </div>
-        <div class="principle">
-          <div class="principle-num">03 · ON TIME</div>
-          <div class="principle-title">매일·매주 정시 방송국 편성</div>
-          <div class="principle-desc">08:00 · 19:30 · 20:30 · 22:00, 토·일 10:00. 예고한 시각에 예고한 채널이 나가는 방송국 편성을 지키고, 초대형 속보가 터지면 편성과 상관없이 즉시 나갑니다.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="now-showing">
-    <div class="sec-head">
-      <div class="sec-kicker">NOW SHOWING · 7채널 대표작 &amp; 이번 주 라인업</div>
-      <h2>일곱 채널의 대표작, 그리고 이번 주 첫 방</h2>
-    </div>
-    <div class="poster-grid">
-      <a class="poster-card" href="https://youtu.be/-nJj6pSi950" target="_blank" rel="noopener" aria-label="1호 월가의 여신 입문편 「1억이 7.5억이 된 딱 하나의 이유」 유튜브에서 보기">
-        <div class="poster-media">
-          <img src="posters/poster-1ho-entry.jpg" alt="1호 입문편 포스터 — 1억이 7.5억이 된 딱 하나의 이유" width="1280" height="720" loading="lazy" decoding="async">
-          <div class="poster-badges"><span class="p-badge now">NOW</span><span class="p-badge soon">3분 입문</span></div>
-          <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        </div>
-        <div class="poster-body">
-          <div class="p-ch">1호 · 월가의 여신</div>
-          <div class="p-title">1억이 7.5억이 된 딱 하나의 이유 — 3분 입문편</div>
-          <div class="p-meta">평일 20:30 본편 · 20:45 쇼츠 · 주말 휴방</div>
-        </div>
-      </a>
-
-      <a class="poster-card" href="https://youtu.be/BnFQV6nOJIk" target="_blank" rel="noopener" aria-label="2호 뒤집힌 밤 9화 곤지암 정신병원 vs 영덕 흉가 유튜브에서 보기">
-        <div class="poster-media">
-          <img src="posters/poster-2ho-gonjiam.jpg" alt="2호 9화 곤지암 정신병원 vs 영덕 흉가 포스터 — 비어서 무서웠다" width="1280" height="720" loading="lazy" decoding="async">
-          <div class="poster-badges"><span class="p-badge now">NOW</span><span class="p-badge soon">실화 미스터리</span></div>
-          <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        </div>
-        <div class="poster-body">
-          <div class="p-ch">2호 · 뒤집힌 밤 : 지워진 기억</div>
-          <div class="p-title">9화 · 곤지암 정신병원 vs 영덕 흉가 — 무서운 건 귀신이 아니었다</div>
-          <div class="p-meta">월·수·금 19:30 본편 · 평일 19:45 쇼츠</div>
-        </div>
-      </a>
-
-      <a class="poster-card" href="https://youtube.com/shorts/N7V243wEPVw" target="_blank" rel="noopener" aria-label="3호 JD 10s Lab EP03 「10초 안에 다른 1개 찾기」 쇼츠 보기">
-        <div class="poster-media">
-          <img src="posters/poster-3ho-lab.jpg" alt="3호 JD 10s Lab 포스터 — 10초 안에 다른 1개 찾기" width="1280" height="720" loading="lazy" decoding="async">
-          <div class="poster-badges"><span class="p-badge now">NOW</span><span class="p-badge soon">EP03 · 199회+</span></div>
-          <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        </div>
-        <div class="poster-body">
-          <div class="p-ch">3호 · JD 10s Lab</div>
-          <div class="p-title">10초 안에 다른 1개 찾기 — 10초 두뇌 챌린지</div>
-          <div class="p-meta">매일 22:00 · 네온 비주얼 쇼츠</div>
-        </div>
-      </a>
-
-      <a class="poster-card" href="https://www.youtube.com/@JD10sPlay" target="_blank" rel="noopener" aria-label="4호 어른의 서재 채널 — 12월 8일 화요일 19시 30분 첫 방">
-        <div class="poster-media">
-          <img src="posters/poster-4ho-library.jpg" alt="4호 어른의 서재 첫 방 포스터 — 나이 들수록 끊어야 할 인간관계" width="1280" height="720" loading="lazy" decoding="async">
-          <div class="poster-badges"><span class="p-badge soon">12/08 (화) 19:30 첫 방</span></div>
-          <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        </div>
-        <div class="poster-body">
-          <div class="p-ch">4호 · 어른의 서재</div>
-          <div class="p-title">나이 들수록 끊어야 할 인간관계 — 화·목 2부작</div>
-          <div class="p-meta">매주 화·목 19:30 본편 · 19:45 쇼츠 · 4050 인생 에세이</div>
-        </div>
-      </a>
-
-      <a class="poster-card" href="https://www.youtube.com/@JD10sScale" target="_blank" rel="noopener" aria-label="5호 딥 스페이스 채널 — 12월 6일 일요일 10시 첫 방">
-        <div class="poster-media">
-          <img src="posters/poster-5ho-deepspace.jpg" alt="5호 딥 스페이스 1화 포스터 — 태양 소멸 8분 20초" width="1280" height="720" loading="lazy" decoding="async">
-          <div class="poster-badges"><span class="p-badge soon">12/06 (일) 10:00 첫 방</span></div>
-          <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        </div>
-        <div class="poster-body">
-          <div class="p-ch">5호 · 딥 스페이스</div>
-          <div class="p-title">1화 · 태양 소멸 8분 20초</div>
-          <div class="p-meta">일 10:00 본편 · 토 저녁 예고 · 일 10:15 쇼츠</div>
-        </div>
-      </a>
-
-      <a class="poster-card" href="https://www.youtube.com/@toyoSpecial_JD" target="_blank" rel="noopener" aria-label="6호 세계의 기록 채널 — 12월 5일 토요일 10시 첫 방">
-        <div class="poster-media">
-          <img src="posters/poster-6ho-world.jpg" alt="6호 세계의 기록 1화 포스터 — 지도 한 장이 설명하는 나라, 한국" width="1280" height="720" loading="lazy" decoding="async">
-          <div class="poster-badges"><span class="p-badge soon">12/05 (토) 10:00 첫 방</span></div>
-          <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        </div>
-        <div class="poster-body">
-          <div class="p-ch">6호 · 세계의 기록</div>
-          <div class="p-title">1화 · 지도 한 장이 설명하는 나라, 한국</div>
-          <div class="p-meta">토 10:00 본편 · 금 저녁 예고 · 토 10:15 쇼츠</div>
-        </div>
-      </a>
-
-      <a class="poster-card" href="https://www.youtube.com/@JD10sRace" target="_blank" rel="noopener" aria-label="7호 JD 10s Race 채널 — 매일 오전 8시 글로벌 10초 마블 레이스">
-        <div class="poster-media">
-          <img src="posters/poster-7ho-race.jpg" alt="7호 JD 10s Race 포스터 — 10초 마블 레이스, 매일 08:00" width="1280" height="720" loading="lazy" decoding="async">
-          <div class="poster-badges"><span class="p-badge now">NEW</span><span class="p-badge soon">매일 08:00</span></div>
-          <span class="poster-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        </div>
-        <div class="poster-body">
-          <div class="p-ch">7호 · JD 10s Race</div>
-          <div class="p-title">1화 · Which Marble Wins? — 10초 네온 레이스</div>
-          <div class="p-meta">매일 08:00 KST · 글로벌 10초 쇼츠</div>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <section id="channels">
-    <div class="sec-head">
-      <div class="sec-kicker">ORIGINAL CHANNELS · 01—07</div>
-      <h2>JD 스튜디오가 제작하는 일곱 개의 메인 채널</h2>
-    </div>
-    <div class="grid-2">
-      <article class="channel-card ch-1">
-        <div class="ch-top">
-          <span class="ch-tag">ECONOMY &amp; INVESTING</span>
-          <span class="ch-time">월~금 20:30 · 20:45 쇼츠</span>
-        </div>
-        <div class="ch-title">입담 터진 월가의 여신</div>
-        <p class="ch-sub">
-          1억으로 시작해 7억 원대까지 키워 온 미국 3배 레버리지 실계좌를 평일마다 공개하며
-          오늘 밤 미장을 분야별로 예측하는 경제 인포테인먼트 — 평일 방송, 주말 휴방
-        </p>
-        <ul class="ch-specs">
-          <li>월~금 20:30 본편 14~15분 · 20:45 핵심 예측 하이라이트 쇼츠</li>
-          <li>🚨 초대형 속보 — 미장 급등락·빅이슈 때 긴급 쇼츠 즉시 브리핑</li>
-          <li>간밤 미국 증시 마감 · 실계좌 50:50 원칙 브리핑</li>
-        </ul>
-        <a class="sub-btn" href="https://www.youtube.com/@%EC%9E%85%EB%8B%B4%ED%84%B0%EC%A7%84%EC%9B%94%EA%B0%80%EC%9D%98%EC%97%AC%EC%8B%A0" target="_blank" rel="noopener">입담 터진 월가의 여신 보러가기 →</a>
-      </article>
-
-      <article class="channel-card ch-2">
-        <div class="ch-top">
-          <span class="ch-tag">MYSTERY DOCUMENTARY</span>
-          <span class="ch-time">월·수·금 19:30 · 평일 19:45 쇼츠</span>
-        </div>
-        <div class="ch-title">뒤집힌 밤 : 지워진 기억</div>
-        <p class="ch-sub">
-          한국·미국 실화 미스터리를 세 번 뒤집히는 꼬리물기 반전 구조로 풀어내는
-          고밀도 미스터리 다큐멘터리 — 월·수·금 본편, 주말 휴방
-        </p>
-        <ul class="ch-specs">
-          <li>월·수·금 19:30 본편 14~15분 · 평일 19:45 연결 쇼츠</li>
-          <li>실제 미제·실종·밀실 실화 70% 이상 · 영화·괴담은 양념으로</li>
-          <li>실화 사건 기록·인터뷰 팩트 기반 · 한·미 사건 교차 편성</li>
-          <li>한·영 자막 및 글로벌 자동 더빙</li>
-        </ul>
-        <a class="sub-btn" href="https://www.youtube.com/@%EB%AF%B8%EC%8A%A4%ED%84%B0%EB%A6%AC%EC%A7%80%EC%9B%8C%EC%A7%84%EA%B8%B0%EC%96%B5" target="_blank" rel="noopener">뒤집힌 밤 보러가기 →</a>
-      </article>
-
-      <article class="channel-card ch-3">
-        <div class="ch-top">
-          <span class="ch-tag">GLOBAL 10s CHALLENGE</span>
-          <span class="ch-time">매일 22:00 ON AIR</span>
-        </div>
-        <div class="ch-title">JD 10s Lab</div>
-        <p class="ch-sub">
-          말 없이 10초 만에 눈과 두뇌를 깨우는 전 세계 공용 비주얼 챌린지 쇼츠 채널
-        </p>
-        <ul class="ch-specs">
-          <li>다른 1개 찾기 · 네온 바운싱 링 · 미세 색감 테스트 3종 로테이션</li>
-          <li>언어 장벽 없는 직관형 10초 루프 · 글로벌 피드 동시 공략</li>
-          <li>매일 밤 10시 신규 10초 챌린지 정시 공개 · 7호(08:00)와 하루 두 타석</li>
-        </ul>
-        <a class="sub-btn" href="https://www.youtube.com/@JD10sLab" target="_blank" rel="noopener">JD 10s Lab 보러가기 →</a>
-      </article>
-
-      <article class="channel-card ch-4">
-        <div class="ch-top">
-          <span class="ch-tag">4050 LIFE ESSAY</span>
-          <span class="ch-time">화·목 19:30 · 19:45 쇼츠</span>
-        </div>
-        <div class="ch-title">화목 스페셜 : 어른의 서재</div>
-        <p class="ch-sub">
-          4050 세대를 위한 심리·인간관계·철학 에세이 — 한 가지 주제를 화·목 2부작으로 깊게 짚는 어른의 이야기
-        </p>
-        <ul class="ch-specs">
-          <li>매주 화·목 19:30 본편 14~15분 · 19:45 쇼츠</li>
-          <li>매주 화·목 2회 1+1 집중 · 결방 없이 고정 편성</li>
-          <li>고전·명저의 문장과 심리학·철학으로 풀어내는 인생·인간관계</li>
-          <li>4050 직장인·자영업을 위한 현실 조언 · 단독완결 2부작</li>
-        </ul>
-        <a class="sub-btn" href="https://www.youtube.com/@JD10sPlay" target="_blank" rel="noopener">어른의 서재 보러가기 →</a>
-      </article>
-
-      <article class="channel-card ch-5">
-        <div class="ch-top">
-          <span class="ch-tag">SUNDAY SPECIAL · SPACE</span>
-          <span class="ch-time">일 10:00 본편 · 토 저녁 예고</span>
-        </div>
-        <div class="ch-title">일요 스페셜 : 딥 스페이스</div>
-        <p class="ch-sub">
-          우주의 비밀과 스케일을 푸는 특집 과학 다큐멘터리 — 일요일 아침 장편으로 만나는 우주
-        </p>
-        <ul class="ch-specs">
-          <li>매주 일요일 오전 10:00 장편 특집 18~20분 · 10:15 본편 유입 쇼츠</li>
-          <li>토 저녁 예고 쇼츠 1편 · 주 2편 쇼츠 정예화</li>
-          <li>블랙홀·은하·심해 등 스케일 비교 · NASA 실사 기반</li>
-          <li>글로벌 자막·더빙 동시 공략</li>
-        </ul>
-        <a class="sub-btn" href="https://www.youtube.com/@JD10sScale" target="_blank" rel="noopener">딥 스페이스 보러가기 →</a>
-      </article>
-
-      <article class="channel-card ch-6">
-        <div class="ch-top">
-          <span class="ch-tag">SATURDAY SPECIAL · WORLD</span>
-          <span class="ch-time">토 10:00 본편 · 금 저녁 예고</span>
-        </div>
-        <div class="ch-title">토요 스페셜 : 세계의 기록</div>
-        <p class="ch-sub">
-          지도·지정학·메가프로젝트와 잊혀진 역사 대사건을 따라가는 스페셜 다큐멘터리
-        </p>
-        <ul class="ch-specs">
-          <li>매주 토요일 오전 10:00 스페셜 다큐 15~16분 · 10:15 본편 유입 쇼츠</li>
-          <li>금 저녁 예고 쇼츠 1편 · 주 2편 쇼츠 정예화</li>
-          <li>지도·위성·지정학 그래픽 · 잊혀진 역사 대사건 교차 편성</li>
-          <li>시네마틱 오케스트라 사운드</li>
-        </ul>
-        <a class="sub-btn" href="https://www.youtube.com/@toyoSpecial_JD" target="_blank" rel="noopener">세계의 기록 보러가기 →</a>
-      </article>
-
-      <article class="channel-card ch-7">
-        <div class="ch-top">
-          <span class="ch-tag">GLOBAL 10s MARBLE RACE</span>
-          <span class="ch-time">매일 08:00 ON AIR</span>
-        </div>
-        <div class="ch-title">JD 10s Race</div>
-        <p class="ch-sub">
-          10초 안에 끝나는 글로벌 구슬 레이스·서바이벌 쇼츠 — 색을 고르고 결과에 댓글로 도전하는,
-          말이 필요 없는 관전형 10초 스포츠
-        </p>
-        <ul class="ch-specs">
-          <li>매일 오전 08:00 KST · 스피드 레이스 &amp; 구슬 서바이벌 하루 1편</li>
-          <li>밤 22:00 3호와 하루 두 타석 · 글로벌 10초 쌍끌이 편성</li>
-          <li>10초 60fps 네온 트랙 · 언어 장벽 없는 직관형 루프</li>
-          <li>영문 제목·태그 기본 세팅 · 글로벌 피드 동시 공략</li>
-        </ul>
-        <a class="sub-btn" href="https://www.youtube.com/@JD10sRace" target="_blank" rel="noopener">JD 10s Race 보러가기 →</a>
-      </article>
+      <div class="metric"><div class="metric-val">18</div><div class="metric-label" data-kr="채널" data-en="Channels">채널</div></div>
+      <div class="metric"><div class="metric-val">15</div><div class="metric-label" data-kr="장르 세계" data-en="Genre worlds">장르 세계</div></div>
+      <div class="metric"><div class="metric-val">10:00</div><div class="metric-label" data-kr="월·화·목·토·일 아침 다큐" data-en="Morning documentaries">월·화·목·토·일 아침 다큐</div></div>
+      <div class="metric"><div class="metric-val">22:00</div><div class="metric-label" data-kr="매일 밤 수면 시네마" data-en="Sleep cinema, nightly">매일 밤 수면 시네마</div></div>
     </div>
   </section>
 
   <section id="schedule">
     <div class="sec-head">
-      <div class="sec-kicker">WEEKLY BROADCAST SCHEDULE</div>
-      <h2>요일별 주간 편성표</h2>
+      <div class="sec-kicker">WEEKLY SCHEDULE · KST</div>
+      <h2 data-kr="주간 방송 편성표" data-en="Weekly Broadcast Schedule">주간 방송 편성표</h2>
+      <p class="sec-sub" data-kr="요일 × 시간대 컬러 블록 — 칸을 누르면 해당 채널 유튜브로 바로 이동합니다. (모든 시간 한국 시간 KST)"
+         data-en="Day × time color blocks — tap any block to open that channel on YouTube. All times KST.">요일 × 시간대 컬러 블록 — 칸을 누르면 해당 채널 유튜브로 바로 이동합니다. (모든 시간 한국 시간 KST)</p>
     </div>
-    <div class="week">
-      <div class="week-row">
-        <div class="week-day">MON</div>
-        <div class="week-body">
-          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
-          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 연결 쇼츠</i></span>
-          <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
-          <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
-        </div>
+    <div class="timetable-wrap">
+      <div class="tt-scroll">
+        <div class="tt" id="tt"></div>
       </div>
-      <div class="week-row">
-        <div class="week-day">TUE</div>
-        <div class="week-body">
-          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
-          <span class="slot"><b>19:30</b>4호 화목 스페셜 · 어른의 서재 <i>· 19:45 쇼츠</i></span>
-          <span class="slot"><b>19:45</b>2호 뒤집힌 밤 <i>· 최신 본편 연결 쇼츠</i></span>
-          <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
-          <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
-        </div>
-      </div>
-      <div class="week-row">
-        <div class="week-day">WED</div>
-        <div class="week-body">
-          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
-          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 연결 쇼츠</i></span>
-          <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
-          <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
-        </div>
-      </div>
-      <div class="week-row">
-        <div class="week-day">THU</div>
-        <div class="week-body">
-          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
-          <span class="slot"><b>19:30</b>4호 화목 스페셜 · 어른의 서재 <i>· 19:45 쇼츠</i></span>
-          <span class="slot"><b>19:45</b>2호 뒤집힌 밤 <i>· 최신 본편 연결 쇼츠</i></span>
-          <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
-          <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
-        </div>
-      </div>
-      <div class="week-row">
-        <div class="week-day">FRI</div>
-        <div class="week-body">
-          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
-          <span class="slot"><b>19:30</b>2호 뒤집힌 밤 <i>· 19:45 연결 쇼츠</i></span>
-          <span class="slot"><b>저녁</b>6호 세계의 기록 예고 쇼츠 <i>· 토 10:00 본편 예고</i></span>
-          <span class="slot"><b>20:30</b>1호 월가의 여신 <i>· 20:45 쇼츠</i></span>
-          <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
-        </div>
-      </div>
-      <div class="week-row weekend">
-        <div class="week-day">SAT</div>
-        <div class="week-body">
-          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
-          <span class="slot"><b>10:00</b>6호 토요 스페셜 · 세계의 기록 <i>· 10:15 쇼츠</i></span>
-          <span class="slot"><b>저녁</b>5호 딥 스페이스 예고 쇼츠 <i>· 일 10:00 본편 예고</i></span>
-          <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
-        </div>
-      </div>
-      <div class="week-row weekend">
-        <div class="week-day">SUN</div>
-        <div class="week-body">
-          <span class="slot"><b>08:00</b>7호 JD 10s Race <i>· 글로벌 10초 레이스</i></span>
-          <span class="slot"><b>10:00</b>5호 일요 스페셜 · 딥 스페이스 <i>· 10:15 쇼츠</i></span>
-          <span class="slot"><b>22:00</b>3호 JD 10s Lab</span>
-        </div>
+      <div class="tt-legend" id="legend"></div>
+      <p class="tt-note"
+         data-kr="· 1호 「입담 터진 월가의 여신」은 평일 11:45 오전 쇼츠 + 20:30 본편 + 20:45 쇼츠, 주말 휴방입니다. 🚨 초대형 속보가 터지면 편성과 상관없이 긴급 쇼츠가 즉시 나갑니다. · 13호 「JD 시네마」는 수·금·토·일 저녁 4회, 18개 채널의 글로벌 예고편을 내보내는 홍보관입니다. · 부캐 2개(JD 10s Lab · JD 10s Race)는 10초 쇼츠를 수시 편성합니다."
+         data-en="· Ch.1 Wall Street Goddess: weekday 11:45 morning short, 20:30 main episode, 20:45 short. No weekend shows. Breaking market news goes out immediately. · Ch.13 JD Cinema is the trailer house — four global preview slots a week (Wed/Fri/Sat/Sun evening). · Two bonus channels (JD 10s Lab, JD 10s Race) publish 10-second shorts on a flexible schedule.">· 1호 「입담 터진 월가의 여신」은 평일 11:45 오전 쇼츠 + 20:30 본편 + 20:45 쇼츠, 주말 휴방입니다. 🚨 초대형 속보가 터지면 편성과 상관없이 긴급 쇼츠가 즉시 나갑니다. · 13호 「JD 시네마」는 수·금·토·일 저녁 4회, 18개 채널의 글로벌 예고편을 내보내는 홍보관입니다. · 부캐 2개(JD 10s Lab · JD 10s Race)는 10초 쇼츠를 수시 편성합니다.</p>
+      <div class="sched-gallery">
+        <a class="sched-card" href="schedule-A.jpg" target="_blank" rel="noopener">
+          <img src="schedule-A.jpg" alt="JD STUDIO 컬러 뱃지형 주간 편성표" loading="lazy" decoding="async" width="1800" height="1180">
+          <div class="sched-cap"><span>A · AT A GLANCE</span><em style="font-style:normal" data-kr="한눈에 보는 컬러 편성표" data-en="Color-badge timetable at a glance">한눈에 보는 컬러 편성표</em></div>
+        </a>
+        <a class="sched-card" href="schedule-B.jpg" target="_blank" rel="noopener">
+          <img src="schedule-B.jpg" alt="JD STUDIO 실사 포스터형 주간 편성표" loading="lazy" decoding="async" width="1800" height="1180">
+          <div class="sched-cap"><span>B · CINEMA POSTER</span><em style="font-style:normal" data-kr="실사 포스터형 편성표" data-en="Photo-poster timetable">실사 포스터형 편성표</em></div>
+        </a>
       </div>
     </div>
-    <p class="week-note">
-      · 1호 「입담 터진 월가의 여신」은 월~금 20:30 본편에 20:45 핵심 예측 쇼츠를 붙이고, 토·일은 휴방합니다. 오전 쇼츠는 폐지했고, 🚨 초대형 속보가 터지면 편성과 상관없이 1호 긴급 쇼츠를 즉시 올립니다.<br>
-      · 19:30 슬롯은 요일마다 주인이 바뀝니다 — 월·수·금은 2호 「뒤집힌 밤 : 지워진 기억」, 화·목은 4호 「화목 스페셜 : 어른의 서재」. 2호는 본편이 나간 평일 19:45에 연결 쇼츠 1편을 올리고, 오전 07:45 쇼츠는 폐지했습니다.<br>
-      · 4호는 화·목 주 2회 1+1 집중으로 결방 없이 같은 자리에 고정 편성합니다.<br>
-      · 08:00과 22:00은 글로벌 10초 타석 — 매일 아침 8시는 7호 「JD 10s Race」, 매일 밤 10시는 3호 「JD 10s Lab」이 하루 두 번 쌍끌이로 나갑니다.<br>
-      · 5·6호는 주 2편 정예화 — 6호는 금 저녁 예고 + 토 10:15 쇼츠, 5호는 토 저녁 예고 + 일 10:15 쇼츠만 올립니다. 2호는 12/07(월) 13화부터 실화 중심으로 정규 편성합니다.
-    </p>
   </section>
 
-  <section id="system">
+  <section id="channels">
     <div class="sec-head">
-      <div class="sec-kicker">PRODUCTION SYSTEM · 24H</div>
-      <h2>하루 두 트랙 제작 시스템</h2>
+      <div class="sec-kicker">ORIGINAL CHANNELS · 01—18</div>
+      <h2 data-kr="JD 스튜디오가 제작하는 18개 채널" data-en="All 18 channels by JD Studio">JD 스튜디오가 제작하는 18개 채널</h2>
+      <p class="sec-sub" data-kr="15개 장르 세계 + 글로벌 예고편 홍보관(13호) + 10초 부캐 2개. 카드를 누르면 유튜브 채널로 이동합니다."
+         data-en="15 genre worlds + the global trailer house (Ch.13) + two 10-second bonus channels. Tap a card to open YouTube.">15개 장르 세계 + 글로벌 예고편 홍보관(13호) + 10초 부캐 2개. 카드를 누르면 유튜브 채널로 이동합니다.</p>
     </div>
-    <div class="week">
-      <div class="week-row">
-        <div class="week-day">04:30</div>
-        <div class="week-body">
-          <span class="slot"><b>테마·글로벌 채널 제작 시작</b><i> · 2~7호 당일 편 — 미스터리 · 에세이 · 우주 · 역사 + 3·7호 10초 쇼츠</i></span>
-        </div>
-      </div>
-      <div class="week-row">
-        <div class="week-day">06:05</div>
-        <div class="week-body">
-          <span class="slot"><b>1호 시황·예측 제작</b><i> · 미국 정규장 마감 직후 — 간밤 미장 · 실계좌 · 오늘의 방향</i></span>
-        </div>
-      </div>
-      <div class="week-row weekend">
-        <div class="week-day">정시</div>
-        <div class="week-body">
-          <span class="slot"><b>채널별 예약 송출</b><i> · 08:00 · 19:30 · 20:30 · 22:00 · 토·일 10:00</i></span>
-        </div>
-      </div>
-    </div>
-    <p class="week-note">
-      · 새벽 04:30에 그날 요일의 테마·글로벌 채널(2~7호)을 먼저 만들어 두고(아침 8시 7호 레이스 포함), 06:05 미국 정규장이 마감되면 1호 시황·예측 편을 이어서 만듭니다.<br>
-      · 완성된 편은 채널별 정시 예약으로 나가고, 주말에는 다음 주 여유분을 한 편씩 미리 쌓아 둡니다. 초대형 속보가 터진 날은 예약 편성을 잠시 미루고 1호 긴급 쇼츠를 먼저 내보냅니다.
-    </p>
+    <div class="ch-grid" id="chgrid"></div>
   </section>
 
-  <section id="standards">
+  <section id="about">
     <div class="sec-head">
-      <div class="sec-kicker">PRODUCTION STANDARD · DETAIL</div>
-      <h2>제작 표준 상세</h2>
+      <div class="sec-kicker">THE STUDIO</div>
+      <h2 data-kr="하나의 스튜디오, 15개의 세계" data-en="One studio, fifteen worlds">하나의 스튜디오, 15개의 세계</h2>
     </div>
-    <div class="grid-4">
-      <div class="std-card">
-        <div class="std-num">01 / FACT &amp; DATA</div>
-        <div class="std-title">근거 없는 추측 배제</div>
-        <div class="std-desc">1호 실계좌 수치, 2호 실화 사건 기록, 4호 심리·인생 서사, 5·6호 과학·역사 팩트, 7호 레이스 규칙까지 교차 확인한 뒤 송출합니다.</div>
+    <div class="principles">
+      <div class="principle">
+        <div class="principle-num">01 · FACT</div>
+        <div class="principle-title" data-kr="팩트·숫자 교차 검증" data-en="Facts, cross-checked">팩트·숫자 교차 검증</div>
+        <div class="principle-desc" data-kr="실계좌 잔고부터 실화 사건 기록, 과학 수치까지 출처 두 곳 이상을 대조한 값만 화면에 올립니다."
+             data-en="Live account figures, true-case records and science data go on screen only after two independent checks.">실계좌 잔고부터 실화 사건 기록, 과학 수치까지 출처 두 곳 이상을 대조한 값만 화면에 올립니다.</div>
       </div>
-      <div class="std-card">
-        <div class="std-num">02 / SOUND DESIGN</div>
-        <div class="std-title">방송국급 사운드 믹싱</div>
-        <div class="std-desc">전문 성우 보이스 톤과 덕킹·임팩트 효과음, 스페셜 다큐의 오케스트라 사운드와 3·7호 10초 쇼츠의 비트까지 구간별로 정밀 믹싱합니다.</div>
+      <div class="principle">
+        <div class="principle-num">02 · CINEMA</div>
+        <div class="principle-title" data-kr="채널별 전담 성우 · 시네마 연출" data-en="Dedicated voices, cinematic craft">채널별 전담 성우 · 시네마 연출</div>
+        <div class="principle-desc" data-kr="채널마다 전담 성우를 고정하고, 20컷 안팎의 실사·그래픽과 방송국급 사운드로 영화 같은 화면을 만듭니다. 13호·15호·부캐는 무성우로 승부합니다."
+             data-en="Each channel keeps its own voice, with 20-cut visuals and broadcast-grade sound. Ch.13, Ch.15 and the bonus channels are voice-free.">채널마다 전담 성우를 고정하고, 20컷 안팎의 실사·그래픽과 방송국급 사운드로 영화 같은 화면을 만듭니다. 13호·15호·부캐는 무성우로 승부합니다.</div>
       </div>
-      <div class="std-card">
-        <div class="std-num">03 / VISUAL PACING</div>
-        <div class="std-title">1초도 지루하지 않은 편집</div>
-        <div class="std-desc">대사 1:1 실사 매칭, 10초 내외 화면 변주(3·7호는 10초 완결), 클라이맥스 컷 리듬으로 몰입을 지킵니다.</div>
-      </div>
-      <div class="std-card">
-        <div class="std-num">04 / GLOBAL REACH</div>
-        <div class="std-title">글로벌 동시 시청 지원</div>
-        <div class="std-desc">한국어·영어 정밀 자막과 자동 더빙, 무성우 채널(3·7호)은 화면 자막만으로 전 세계 시청자와 만납니다.</div>
+      <div class="principle">
+        <div class="principle-num">03 · ON TIME</div>
+        <div class="principle-title" data-kr="매일·매주 정시 방송국 편성" data-en="A broadcast clock, kept daily">매일·매주 정시 방송국 편성</div>
+        <div class="principle-desc" data-kr="10:00 · 17:00 · 19:00 · 20:00 · 21:00 · 22:00. 예고한 시각에 예고한 채널이 나가고, 초대형 속보는 편성과 상관없이 즉시 나갑니다."
+             data-en="10:00, 17:00, 19:00, 20:00, 21:00, 22:00 — the promised channel at the promised time. Breaking market news goes out immediately.">10:00 · 17:00 · 19:00 · 20:00 · 21:00 · 22:00. 예고한 시각에 예고한 채널이 나가고, 초대형 속보는 편성과 상관없이 즉시 나갑니다.</div>
       </div>
     </div>
   </section>
 
   <section id="contact">
-    <div class="sec-head">
-      <div class="sec-kicker">PARTNERSHIP &amp; TIP-OFF</div>
-      <h2>채널 협찬 · 제보 문의</h2>
-    </div>
-    <div class="inquiry-box">
-      <p style="font-size:14px; color:var(--muted);">
-        경제·미스터리·10초 챌린지·인생 에세이·우주·세계사·마블 레이스, 일곱 채널의 광고·협찬 제안이나 다뤄 주길 바라는 미스터리·경제·역사·우주 주제가 있다면 아래 양식을 작성해 공식 메일(<strong style="color:var(--gold);">jjjdlove@naver.com</strong>)로 바로 보내 주세요.
-      </p>
-      <div class="form-grid">
-        <div>
-          <label for="inq-name">성함 / 소속</label>
-          <input id="inq-name" type="text" placeholder="예: 홍길동 / 시청자 또는 담당자">
-        </div>
-        <div>
-          <label for="inq-type">문의 구분</label>
-          <select id="inq-type">
-            <option value="미스터리·경제 주제 제보">미스터리 · 경제 주제 제보</option>
-            <option value="채널 광고·협찬 문의">채널 광고 · 협찬 문의</option>
-            <option value="10초 쇼츠 협업·라이선스 문의">10초 쇼츠 협업 · 라이선스 문의</option>
-            <option value="기타 협업 제안">기타 협업 제안</option>
-          </select>
-        </div>
-        <div class="full">
-          <label for="inq-msg">내용</label>
-          <textarea id="inq-msg" placeholder="제보하실 이야기나 협찬·협업 내용을 적어 주세요."></textarea>
-        </div>
-      </div>
-      <div class="form-footer">
-        <div style="display:flex; align-items:center; gap:12px;">
-          <button class="btn-save" type="button" id="send-btn">메일로 바로 보내기 →</button>
-          <span class="saved-msg" id="saved-msg">메일 앱을 엽니다 ✓</span>
-        </div>
-        <span style="color:var(--muted); font-size:13px;">수신: jjjdlove@naver.com</span>
-      </div>
+    <div class="contact">
+      <p data-kr="18개 채널의 광고·협찬 제안, 다뤄 주길 바라는 제보·주제가 있다면 공식 메일로 보내 주세요."
+         data-en="For sponsorships across the 18 channels, or a story you want us to cover, write to the studio.">18개 채널의 광고·협찬 제안, 다뤄 주길 바라는 제보·주제가 있다면 공식 메일로 보내 주세요.</p>
+      <p style="margin-top:8px"><a class="mail" href="mailto:jjjdlove@naver.com">jjjdlove@naver.com</a></p>
     </div>
   </section>
 
   <footer>
-    <span>© 2026 JD STUDIO. Original Digital Film Studio.</span>
-    <span>Contact: jjjdlove@naver.com · 월가의 여신 · 뒤집힌 밤 · JD 10s Lab · 어른의 서재 · 딥 스페이스 · 세계의 기록 · JD 10s Race</span>
+    <span>© 2026 JD STUDIO · Original Digital Film Studio</span>
+    <span data-kr="18채널 · 15세계 · EN/KR" data-en="18 channels · 15 worlds · EN/KR">18채널 · 15세계 · EN/KR</span>
   </footer>
 </main>
 
 <script>
-  const nameEl = document.getElementById('inq-name');
-  const typeEl = document.getElementById('inq-type');
-  const msgEl = document.getElementById('inq-msg');
-  const savedEl = document.getElementById('saved-msg');
+const YT = "https://www.youtube.com/";
+const CH = [
+  {no:1,  id:"1ho",  c:"#d6b265", url:YT+"@입담터진월가의여신", name:{kr:"입담 터진 월가의 여신",en:"Wall Street Goddess"}, genre:{kr:"미국주식 · 실계좌",en:"STOCKS"}, tag:"STOCKS",
+   time:{kr:"월~금 20:30 · 20:45 쇼츠",en:"Mon–Fri 20:30 · 20:45 short"},
+   desc:{kr:"1억으로 시작해 7억 원대. 미국 3배 레버리지 실계좌를 평일마다 공개하는 경제 인포테인먼트.",en:"From $10K to $700K — a live 3x leveraged US account, opened every weekday."}},
+  {no:2,  id:"2ho",  c:"#e0443e", url:YT+"@미스터리지워진기억", name:{kr:"뒤집힌 밤 : 지워진 기억",en:"Flipped Night"}, genre:{kr:"미스터리 실화",en:"MYSTERY"}, tag:"MYSTERY",
+   time:{kr:"월·수·금 19:30 · 19:45 쇼츠",en:"Mon·Wed·Fri 19:30 · 19:45 short"},
+   desc:{kr:"한국·미국 실화 미스터리를 세 번 뒤집는 꼬리물기 반전으로 풀어내는 다큐.",en:"True-crime mystery documentaries with three nested twists."}},
+  {no:3,  id:"3ho",  c:"#ff7a3d", url:YT+"@최후의순간재난실화", name:{kr:"최후의 순간 재난 실화",en:"The Last Moment"}, genre:{kr:"재난 실화",en:"DISASTER"}, tag:"DISASTER",
+   time:{kr:"목 10:00 · 10:15 쇼츠",en:"Thu 10:00 · 10:15 short"},
+   desc:{kr:"거대 재난과 극한 생존 실화를 기록과 증언으로 복원한 다큐.",en:"Survival documentaries rebuilt from real disasters and testimony."}},
+  {no:4,  id:"4ho",  c:"#a98bff", url:YT+"@JD10sPlay", name:{kr:"화목 스페셜 : 어른의 서재",en:"The Adult's Library"}, genre:{kr:"심리 · 인문",en:"LIFE ESSAY"}, tag:"LIFE ESSAY",
+   time:{kr:"화·목 19:30 · 19:45 쇼츠",en:"Tue·Thu 19:30 · 19:45 short"},
+   desc:{kr:"4050을 위한 심리·인간관계·철학 에세이. 한 주제를 2부작으로 깊게.",en:"Psychology, philosophy and life essays for grown-ups."}},
+  {no:5,  id:"5ho",  c:"#6fa8ff", url:YT+"@JD10sScale", name:{kr:"일요 스페셜 : 딥 스페이스",en:"Deep Space"}, genre:{kr:"우주 다큐",en:"SPACE"}, tag:"SPACE",
+   time:{kr:"일 10:00 · 10:15 쇼츠",en:"Sun 10:00 · 10:15 short"},
+   desc:{kr:"블랙홀·은하·심해까지, 우주의 스케일을 푸는 장편 과학 다큐.",en:"Long-form space science — black holes, galaxies, deep sea."}},
+  {no:6,  id:"6ho",  c:"#56d6a0", url:YT+"@toyoSpecial_JD", name:{kr:"토요 스페셜 : 세계의 기록",en:"Records of the World"}, genre:{kr:"미지 탐사",en:"WORLD"}, tag:"WORLD",
+   time:{kr:"토 10:00 · 10:15 쇼츠",en:"Sat 10:00 · 10:15 short"},
+   desc:{kr:"지도·지정학·메가프로젝트와 잊혀진 역사 대사건을 따라가는 다큐.",en:"Maps, geopolitics and forgotten chapters of history."}},
+  {no:7,  id:"7ho",  c:"#35c9a5", url:YT+"@생명의신비자연다큐", name:{kr:"월요 스페셜 : 생명의 신비",en:"Mysteries of Life"}, genre:{kr:"자연 다큐",en:"NATURE"}, tag:"NATURE",
+   time:{kr:"월 10:00 · 10:15 쇼츠",en:"Mon 10:00 · 10:15 short"},
+   desc:{kr:"심해 11,000m부터 열대우림까지, 생명의 경이를 담은 자연 다큐.",en:"From 11,000 m deep to the rainforest — the wonder of life."}},
+  {no:8,  id:"8ho",  c:"#c9a227", url:YT+"@수요스페셜역사의결정", name:{kr:"수요 스페셜 : 역사의 결정적 순간",en:"History's Decisive Moment"}, genre:{kr:"역사 다큐",en:"HISTORY"}, tag:"HISTORY",
+   time:{kr:"수 19:30 · 19:45 쇼츠",en:"Wed 19:30 · 19:45 short"},
+   desc:{kr:"세계를 바꾼 하루를 지도와 3D 그래픽으로 복원한 역사 다큐.",en:"The single day that changed the world, rebuilt in 3D."}},
+  {no:9,  id:"9ho",  c:"#ff6fae", url:YT+"@일요로맨스극장", name:{kr:"일요 로맨스 극장 : 그날의 사랑",en:"Sunday Romance Theater"}, genre:{kr:"순정 멜로",en:"ROMANCE"}, tag:"ROMANCE",
+   time:{kr:"일 21:00 · 21:15 쇼츠",en:"Sun 21:00 · 21:15 short"},
+   desc:{kr:"영화처럼 펼쳐지는 100% 창작 순정 단편 드라마. 4편이 모이면 1시간 합본.",en:"Original romance short films — four episodes make a one-hour binge."}},
+  {no:10, id:"10ho", c:"#ff4d4d", url:YT+"@토요액션극장", name:{kr:"토요 액션 극장",en:"Saturday Action Theater"}, genre:{kr:"권선징악 액션",en:"ACTION"}, tag:"ACTION",
+   time:{kr:"토 21:00 · 21:15 쇼츠",en:"Sat 21:00 · 21:15 short"},
+   desc:{kr:"숨긴 정체, 사이다 참교육. 고구마 0% 통쾌 액션 단편.",en:"Hidden identity, zero frustration — revenge action shorts."}},
+  {no:11, id:"11ho", c:"#ffb056", url:YT+"@일요힐링극장", name:{kr:"일요 힐링 극장 : 동물 · 휴먼 실화",en:"Sunday Healing Theater"}, genre:{kr:"감동 실화",en:"ANIMALS"}, tag:"ANIMALS",
+   time:{kr:"일 17:00 · 17:15 쇼츠",en:"Sun 17:00 · 17:15 short"},
+   desc:{kr:"말하지 못하는 이들의 진짜 이야기 — 동물·휴먼 감동 실화.",en:"True animal and human stories for those who cannot speak."}},
+  {no:12, id:"12ho", c:"#7ee081", url:YT+"@목요판타지극장", name:{kr:"목요 판타지 극장",en:"Thursday Fantasy Theater"}, genre:{kr:"무협 · 먼치킨",en:"WUXIA"}, tag:"WUXIA",
+   time:{kr:"목 21:00 · 21:15 쇼츠",en:"Thu 21:00 · 21:15 short"},
+   desc:{kr:"무협·회귀·먼치킨. 천하제일 고수가 동네 한량으로 숨어 사는 판타지.",en:"Wuxia, regression and the hidden strongest — Thursday fantasy."}},
+  {no:13, id:"13ho", c:"#c8a5ff", url:YT+"@JD시네마", name:{kr:"JD 시네마",en:"JD Cinema"}, genre:{kr:"글로벌 예고편",en:"TRAILERS"}, tag:"GLOBAL",
+   time:{kr:"수 19:00 · 금 20:00 · 토·일 19:00",en:"Wed 19:00 · Fri 20:00 · Sat·Sun 19:00"},
+   desc:{kr:"18개 채널의 공식 예고편과 글로벌 홍보를 담당하는 스튜디오의 얼굴.",en:"The official trailer house for all 18 channels — the studio's face to the world."}},
+  {no:14, id:"14ho", c:"#3fc8b0", url:YT+"@지도지정학", name:{kr:"지도 지정학",en:"Map Geopolitics"}, genre:{kr:"탐사 · 국경 다큐",en:"GEOPOLITICS"}, tag:"GEOPOLITICS",
+   time:{kr:"화 10:00 · 10:15 쇼츠",en:"Tue 10:00 · 10:15 short"},
+   desc:{kr:"국경과 지도가 숨긴 지정학 — 위성과 지도로 읽는 세계의 판.",en:"The geopolitics hidden in borders and maps, read by satellite."}},
+  {no:15, id:"15ho", c:"#8f9bff", url:YT+"@수면시네마", name:{kr:"수면 시네마",en:"Sleep Cinema"}, genre:{kr:"수면 ASMR",en:"SLEEP"}, tag:"SLEEP",
+   time:{kr:"매일 밤 22:00",en:"Every night 22:00"},
+   desc:{kr:"불 끄고 누우면 3분. 잠이 오는 앰비언스·ASMR 시네마.",en:"Lights off, three minutes, asleep — ambient and ASMR sleep cinema."}},
+  {no:16, id:"16ho", c:"#f0c460", url:YT+"@금요타임슬립극장", name:{kr:"금요 타임슬립 극장",en:"Friday Time-Slip Theater"}, genre:{kr:"역사 · SF 타임슬립",en:"TIME-SLIP"}, tag:"TIME-SLIP",
+   time:{kr:"금 21:00 · 21:15 쇼츠",en:"Fri 21:00 · 21:15 short"},
+   desc:{kr:"1636년 병자호란 한복판에 떨어진 현대 특전사 — 역사가 뒤집힌다.",en:"A modern soldier lands in 1636 — history rewritten, Friday night."}},
+  {no:17, id:"lab",  c:"#4ff0e0", url:YT+"@JD10sLab", name:{kr:"JD 10s Lab",en:"JD 10s Lab"}, genre:{kr:"10초 두뇌 챌린지",en:"10s CHALLENGE"}, tag:"10s LAB",
+   time:{kr:"수시 편성 · 10초 쇼츠",en:"Flexible · 10-second shorts"},
+   desc:{kr:"다른 1개 찾기·착시·색감 테스트 — 언어 장벽 없는 10초 챌린지.",en:"Spot the difference, illusions, color tests — a 10-second challenge with no language."}},
+  {no:18, id:"race", c:"#ff9d4d", url:YT+"@JD10sRace", name:{kr:"JD 10s Race",en:"JD 10s Race"}, genre:{kr:"10초 구슬 레이스",en:"10s MARBLE RACE"}, tag:"10s RACE",
+   time:{kr:"수시 편성 · 10초 쇼츠",en:"Flexible · 10-second shorts"},
+   desc:{kr:"색을 고르고 결과에 댓글로 도전하는 10초 구슬 레이스·서바이벌.",en:"Pick a color, call the winner — 10-second marble races and survival."}}
+];
 
-  nameEl.value = localStorage.getItem('jd_inq_name') || '';
-  typeEl.value = localStorage.getItem('jd_inq_type') || '미스터리·경제 주제 제보';
-  msgEl.value = localStorage.getItem('jd_inq_msg') || '';
+const DAYS = [
+  {k:"MON", kr:"월", en:"MON"},
+  {k:"TUE", kr:"화", en:"TUE"},
+  {k:"WED", kr:"수", en:"WED"},
+  {k:"THU", kr:"목", en:"THU"},
+  {k:"FRI", kr:"금", en:"FRI"},
+  {k:"SAT", kr:"토", en:"SAT"},
+  {k:"SUN", kr:"일", en:"SUN"}
+];
 
-  document.getElementById('send-btn').addEventListener('click', () => {
-    const name = nameEl.value.trim() || '미입력';
-    const type = typeEl.value;
-    const msg = msgEl.value.trim() || '(내용을 입력해 주세요)';
-    localStorage.setItem('jd_inq_name', nameEl.value.trim());
-    localStorage.setItem('jd_inq_type', type);
-    localStorage.setItem('jd_inq_msg', msgEl.value.trim());
-    savedEl.classList.add('show');
-    setTimeout(() => savedEl.classList.remove('show'), 2500);
-    const subject = encodeURIComponent(`[JD 스튜디오] ${type} - ${name}`);
-    const body = encodeURIComponent(`성함/소속: ${name}\n문의 구분: ${type}\n\n내용:\n${msg}`);
-    window.location.href = `mailto:jjjdlove@naver.com?subject=${subject}&body=${body}`;
+const ROWS = [
+  {t:"10:00", note:{kr:"오전 스페셜",en:"Morning docs"}, cells:{
+    MON:[7], TUE:[14], THU:[3], SAT:[6], SUN:[5]}},
+  {t:"17:00", note:{kr:"주말 오후",en:"Weekend PM"}, cells:{ SUN:[11] }},
+  {t:"19:00", note:{kr:"스페셜 · 홍보",en:"Special · promo"}, cells:{
+    TUE:[4], WED:[13,8], FRI:[2], SAT:[13], SUN:[13]}},
+  {t:"20:00", note:{kr:"미국주식",en:"US stocks"}, cells:{
+    MON:[1], TUE:[1], WED:[1], THU:[1], FRI:[1,13]}},
+  {t:"21:00", note:{kr:"밤 극장관",en:"Night theater"}, cells:{
+    THU:[12], FRI:[16], SAT:[10], SUN:[9]}},
+  {t:"22:00", note:{kr:"수면 시네마",en:"Sleep cinema"}, cells:{
+    MON:[15], TUE:[15], WED:[15], THU:[15], FRI:[15], SAT:[15], SUN:[15]}}
+];
+
+let LANG = "kr";
+const byNo = Object.fromEntries(CH.map(c => [c.no, c]));
+const hexA = (hex, a) => {
+  const h = hex.replace("#","");
+  const n = parseInt(h,16);
+  return `rgba(${(n>>16)&255},${(n>>8)&255},${n&255},${a})`;
+};
+
+function ttSlot(c, extra) {
+  const nm = c.name[LANG].replace(" : ", " · ");
+  return `<a class="tt-slot" href="${c.url}" target="_blank" rel="noopener" style="--c:${c.c};--cs:${hexA(c.c,.18)}" aria-label="${c.name[LANG]}">
+    <span class="tt-no">CH ${String(c.no).padStart(2,"0")}${extra ? " · "+extra : ""}</span>
+    <span class="tt-name">${nm}</span>
+    <span class="tt-meta">${c.tag}</span>
+  </a>`;
+}
+
+function renderTable() {
+  const today = new Date().getDay(); // 0 Sun
+  const todayKey = ["SUN","MON","TUE","WED","THU","FRI","SAT"][today];
+  let html = `<div class="tt-head"></div>`;
+  DAYS.forEach(d => {
+    html += `<div class="tt-head ${d.k===todayKey?"today":""}">${LANG==="kr"?d.kr:d.en}</div>`;
   });
+  ROWS.forEach(r => {
+    html += `<div class="tt-time">${r.t}<small>${r.note[LANG]}</small></div>`;
+    DAYS.forEach(d => {
+      const nos = r.cells[d.k] || [];
+      if (!nos.length) { html += `<div class="tt-cell empty"></div>`; return; }
+      let inner = "";
+      nos.forEach(n => {
+        if (r.t==="20:00" && n===1) inner += ttSlot(byNo[1], LANG==="kr"?"본편":"MAIN");
+        else if (r.t==="20:00" && n===13) inner += ttSlot(byNo[13], LANG==="kr"?"홍보":"PROMO");
+        else if (r.t==="19:00" && n===13) inner += ttSlot(byNo[13], LANG==="kr"?"홍보":"PROMO");
+        else if (r.t==="19:00" && n===8) inner += ttSlot(byNo[8], LANG==="kr"?"19:30":"19:30");
+        else if (r.t==="19:00" && n===4) inner += ttSlot(byNo[4], LANG==="kr"?"19:30":"19:30");
+        else if (r.t==="19:00" && n===2) inner += ttSlot(byNo[2], LANG==="kr"?"19:30":"19:30");
+        else inner += ttSlot(byNo[n], "");
+      });
+      html += `<div class="tt-cell">${inner}</div>`;
+    });
+  });
+  document.getElementById("tt").innerHTML = html;
+}
+
+function renderLegend() {
+  const used = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18];
+  document.getElementById("legend").innerHTML = used.map(n => {
+    const c = byNo[n];
+    return `<span><i style="background:${c.c}"></i>${LANG==="kr"?"CH "+c.no+" "+c.tag:"CH "+c.no+" "+c.tag}</span>`;
+  }).join("<span style='width:100%;height:0'></span>");
+}
+
+function renderCards() {
+  document.getElementById("chgrid").innerHTML = CH.map(c => `
+    <article class="ch-card" style="--c:${c.c}">
+      <div class="ch-top">
+        <span class="ch-no">CH ${String(c.no).padStart(2,"0")} ${c.no>=17?"· BONUS":""}</span>
+        <span class="ch-time">${c.time[LANG]}</span>
+      </div>
+      <div class="ch-title">${c.name[LANG]}</div>
+      <span class="ch-genre">${c.genre[LANG]}</span>
+      <p class="ch-desc">${c.desc[LANG]}</p>
+      <a class="ch-link" href="${c.url}" target="_blank" rel="noopener">${LANG==="kr"?"채널 보러가기":"Watch on YouTube"} →</a>
+    </article>`).join("");
+}
+
+function applyLang(lang, save) {
+  LANG = lang;
+  document.documentElement.lang = lang === "en" ? "en" : "ko";
+  document.querySelectorAll("[data-kr]").forEach(el => {
+    const v = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-kr");
+    if (v != null) el.textContent = v;
+  });
+  document.querySelectorAll(".lang-toggle button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
+  renderTable(); renderLegend(); renderCards();
+  try { if (save) localStorage.setItem("jd_lang", lang); } catch(e){}
+}
+
+document.querySelectorAll(".lang-toggle button").forEach(b => {
+  b.addEventListener("click", () => applyLang(b.dataset.lang, true));
+});
+
+(function init() {
+  let saved = null;
+  try { saved = localStorage.getItem("jd_lang"); } catch(e){}
+  const nav = (navigator.language || "ko").toLowerCase();
+  const initial = saved || (nav.startsWith("en") ? "en" : "kr");
+  applyLang(initial, false);
+})();
 </script>
 </body>
 </html>
