@@ -197,7 +197,7 @@
 <main class="container">
   <section class="hero">
     <div class="eyebrow"><span class="live-dot"></span>
-      <span data-kr="2026년 12월 7일 그랜드 오픈 · JD STUDIO · 25 CHANNELS" data-en="GRAND OPEN DEC 7, 2026 · JD STUDIO · 25 CHANNELS">2026년 12월 7일 그랜드 오픈 · JD STUDIO · 25 CHANNELS</span>
+      <span data-kr="2026년 12월 7일 그랜드 오픈 · JD STUDIO · 26 CHANNELS" data-en="GRAND OPEN DEC 7, 2026 · JD STUDIO · 26 CHANNELS">2026년 12월 7일 그랜드 오픈 · JD STUDIO · 26 CHANNELS</span>
     </div>
     <h1>
       <span data-kr="매일, 새로운 세계." data-en="Every day, a new world.">매일, 새로운 세계.</span>
@@ -255,8 +255,8 @@
     <div class="sec-head">
       <div class="sec-kicker">ORIGINAL CHANNELS · 01—18 + BONUS</div>
       <h2 data-kr="JD 스튜디오가 제작하는 25개 채널" data-en="All 25 channels by JD Studio">JD 스튜디오가 제작하는 25개 채널</h2>
-      <p class="sec-sub" data-kr="1상영관(한국 18개 + 10초 부캐 2개) + 2상영관(글로벌 빅5 미국·인도·스페인·일본·독일) = 총 25개 채널. 카드를 누르면 유튜브 채널로 이동합니다."
-         data-en="Theater 1 (18 Korean + 2 10-sec bonus) + Theater 2 (Global Big 5: US · India · Spanish · Japan · Germany) = 25 channels. Tap a card to open YouTube.">1상영관(한국 18개 + 10초 부캐 2개) + 2상영관(글로벌 빅5 미국·인도·스페인·일본·독일) = 총 25개 채널. 카드를 누르면 유튜브 채널로 이동합니다.</p>
+      <p class="sec-sub" data-kr="1상영관(한국 18개 + 10초 부캐 2개) + 2상영관(글로벌 빅5 미국·인도·스페인·일본·독일) + 스페셜 뮤직관(JD 애니 뮤직) = 총 26개 채널. 카드를 누르면 유튜브 채널로 이동합니다."
+         data-en="Theater 1 (18 Korean + 2 10-sec bonus) + Theater 2 (Global Big 5: US · India · Spanish · Japan · Germany) + Special Music (JD Anime Music) = 26 channels. Tap a card to open YouTube.">1상영관(한국 18개 + 10초 부캐 2개) + 2상영관(글로벌 빅5 미국·인도·스페인·일본·독일) + 스페셜 뮤직관(JD 애니 뮤직) = 총 26개 채널. 카드를 누르면 유튜브 채널로 이동합니다.</p>
     </div>
     <div class="ch-grid" id="chgrid"></div>
   </section>
@@ -358,7 +358,7 @@
 
   <footer>
     <span>© 2026 JD STUDIO · Original Digital Film Studio</span>
-    <span data-kr="25채널 · 글로벌 빅5 · EN/KR" data-en="25 channels · Global Big 5 · EN/KR">25채널 · 글로벌 빅5 · EN/KR</span>
+    <span data-kr="26채널 · 글로벌 빅5 · EN/KR" data-en="26 channels · Global Big 5 · EN/KR">26채널 · 글로벌 빅5 · EN/KR</span>
   </footer>
 </main>
 
@@ -439,7 +439,10 @@ const CH = [
    desc:{kr:"雨の東京・深夜カフェの窓辺から届ける、睡眠用・作業用 Lo-Fi ピアノと雨音シネマ。",en:"Rainy Tokyo late-night café window — Lo-Fi piano & rain ambience for sleep and focus."}},
   {no:"G5", id:"de5", global:true, c:"#7bed9f", url:YT+"@JD시네마", name:{kr:"🇩🇪 Nacht & Regen · Schlafmusik",en:"🇩🇪 Nacht & Regen · Schlafmusik"}, genre:{kr:"SCHLAF · KAMINFEUER",en:"GERMANY · SLEEP & RAIN"}, tag:"GLOBAL · DE",
    time:{kr:"Täglich 22:00 CET",en:"Daily 22:00 CET"},
-   desc:{kr:"Knistern des Kaminfeuers und sanfter Regen in der Winterhütte — für tiefen Schlaf und Ruhe.",en:"Crackling fireplace & soft winter rain in an Alpine cabin — deep sleep & relaxation."}}
+   desc:{kr:"Knistern des Kaminfeuers und sanfter Regen in der Winterhütte — für tiefen Schlaf und Ruhe.",en:"Crackling fireplace & soft winter rain in an Alpine cabin — deep sleep & relaxation."}},
+  {no:"SP", id:"music", bonus:false, c:"#ff4fd8", url:YT+"@JD시네마", name:{kr:"🎵 JD 애니 뮤직",en:"🎵 JD Anime Music"}, genre:{kr:"1020 · 젊음의 애니송 극장",en:"1020 · ANIME OST MV"}, tag:"MUSIC · 1020",
+   time:{kr:"토 20:00 · 6분 3~4곡 MV",en:"Sat 20:00 · 6-min OST MV"},
+   desc:{kr:"10·20대 젊음의 감성! 작사·작곡 겸둥이(저작권 © 겸둥이)의 자작 애니송 3~4곡을 가사 자막과 웹툰 뮤직비디오로 만나는 주 1회 스페셜 뮤직관.",en:"Youthful energy for 10s & 20s! Weekly 6-minute anime OST music video playlist composed by Gyeomdung-i (© Gyeomdung-i)."}}
 ];
 
 const DAYS = [
@@ -462,6 +465,8 @@ const ROWS = [
     MON:[13], TUE:[13], WED:[13], THU:[13], FRI:[13], SAT:[13], SUN:[13]}},
   {t:"19:30", note:{kr:"스페셜 · 공포",en:"Special · mystery"}, cells:{
     TUE:[4], WED:[8], FRI:[2]}},
+  {t:"20:00", note:{kr:"젊음의 뮤직관",en:"Anime OST"}, cells:{
+    SAT:["SP"]}},
   {t:"20:30", note:{kr:"미국주식",en:"US stocks"}, cells:{
     MON:[1], TUE:[1], WED:[1], THU:[1], FRI:[1]}},
   {t:"21:00", note:{kr:"밤 극장관",en:"Night theater"}, cells:{
