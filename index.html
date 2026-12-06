@@ -123,13 +123,13 @@
     font-size:12.5px;font-weight:700;color:var(--text);border-top:1px solid var(--border)}
   .sched-cap span{font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--gold)}
 
-  /* ── JD 스튜디오 (상영관) 25채널 메인사진 (한 줄 4칸) ── */
-  .novel-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
-  .novel-card{position:relative;display:block;border-radius:10px;overflow:hidden;border:1px solid var(--border);
+  /* ── JD 스튜디오 (상영관) 25채널 메인사진 (한 줄 5칸 × 5줄 = 25칸) ── */
+  .novel-gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:16px}
+  .novel-card{position:relative;display:block;border-radius:8px;overflow:hidden;border:1px solid var(--border);
     background:var(--surface);text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
   .novel-card:hover{transform:translateY(-3px);border-color:rgba(214,178,101,.45);box-shadow:0 12px 24px rgba(0,0,0,.45)}
   .novel-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-  .novel-cap{padding:5px 4px;font-size:10px;font-weight:700;color:var(--text);border-top:1px solid var(--border);
+  .novel-cap{padding:4px 3px;font-size:9px;font-weight:700;color:var(--text);border-top:1px solid var(--border);
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 
   /* ── 채널 카드 ── */
