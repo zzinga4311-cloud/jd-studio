@@ -58,15 +58,16 @@
     padding:5px 11px;border-radius:999px;cursor:pointer;letter-spacing:.06em}
   .lang-toggle button.on{background:var(--gold);color:#08090d}
 
-  .hero{padding:52px 0 30px;background:
+  .hero{padding:14px 0 4px;background:
     radial-gradient(circle at 16% 0%,rgba(214,178,101,.14),transparent 55%),
     radial-gradient(circle at 88% 12%,rgba(224,62,62,.12),transparent 50%)}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;
+  .eyebrow{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;
     background:rgba(255,255,255,.05);border:1px solid var(--border);color:var(--gold);
-    font-size:11.5px;font-weight:700;letter-spacing:.08em;margin-bottom:18px}
-  .live-dot{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
-  h1{font-size:clamp(30px,5.6vw,48px);font-weight:800;line-height:1.18;letter-spacing:-.03em;margin-bottom:16px}
+    font-size:10px;font-weight:700;letter-spacing:.08em;margin-bottom:6px}
+  .live-dot{width:6px;height:6px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
+  h1{font-size:clamp(20px,4.5vw,32px);font-weight:800;line-height:1.18;letter-spacing:-.03em;margin-bottom:4px}
   h1 span{color:var(--gold)}
+  h1 .sub-line{font-size:clamp(13px,2.8vw,18px);font-weight:700;color:var(--muted)}
   .hero-desc{color:var(--muted);font-size:15.5px;max-width:680px;margin-bottom:24px}
   .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
   .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;
@@ -196,36 +197,21 @@
 <main class="container">
   <section class="hero">
     <div class="eyebrow"><span class="live-dot"></span>
-      <span data-kr="25 CHANNELS · GLOBAL BIG 5 · JD STUDIO" data-en="25 CHANNELS · GLOBAL BIG 5 · JD STUDIO">25 CHANNELS · GLOBAL BIG 5 · JD STUDIO</span>
+      <span data-kr="JD STUDIO · 25 CHANNELS · GLOBAL BIG 5" data-en="JD STUDIO · 25 CHANNELS · GLOBAL BIG 5">JD STUDIO · 25 CHANNELS · GLOBAL BIG 5</span>
     </div>
     <h1>
-      <span data-kr="매일, 새로운 세계." data-en="Every day, a new world.">매일, 새로운 세계.</span><br>
-      <span style="color:var(--text)" data-kr="한국 20채널 · 글로벌 빅5, 25개 채널 하나의 스튜디오." data-en="20 Korean channels · Global Big 5. 25 channels, one studio.">한국 20채널 · 글로벌 빅5, 25개 채널 하나의 스튜디오.</span>
+      <span data-kr="매일, 새로운 세계." data-en="Every day, a new world.">매일, 새로운 세계.</span>
+      <span class="sub-line" data-kr=" · 25개 채널 하나의 방송국" data-en=" · 25 channels, one studio"> · 25개 채널 하나의 방송국</span>
     </h1>
-    <p class="hero-desc"
-       data-kr="미국주식 실계좌부터 미스터리·재난 실화, 액션·무협·로맨스·타임슬립 극장, 역사·지정학·우주·인체와 뇌·기업 몰락 다큐, 영어·일본·독일 수면 시네마, 그리고 미국·인도·스페인어권 현지 글로벌 빅5 채널까지. JD 스튜디오의 25개 채널을 한눈에 확인하세요."
-       data-en="From live US stock trading, true-crime and disaster docs, action, wuxia, romance and time-slip theaters, to English/Japanese/German sleep cinema and local US, India and Spanish Big-5 channels. Explore all 25 channels by JD Studio.">미국주식 실계좌부터 미스터리·재난 실화, 액션·무협·로맨스·타임슬립 극장, 역사·지정학·우주·인체와 뇌·기업 몰락 다큐, 영어·일본·독일 수면 시네마, 그리고 미국·인도·스페인어권 현지 글로벌 빅5 채널까지. JD 스튜디오의 25개 채널을 한눈에 확인하세요.</p>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="#schedule" data-kr="이번 주 편성표 보기" data-en="See this week's schedule">이번 주 편성표 보기</a>
-      <a class="btn btn-ghost" href="#channels" data-kr="25개 채널 구독하기" data-en="Browse all 25 channels">25개 채널 구독하기</a>
-    </div>
-
-    <div class="metrics">
-      <div class="metric"><div class="metric-val">25</div><div class="metric-label" data-kr="채널" data-en="Channels">채널</div></div>
-      <div class="metric"><div class="metric-val">20</div><div class="metric-label" data-kr="장르 세계" data-en="Genre worlds">장르 세계</div></div>
-      <div class="metric"><div class="metric-val">10:00</div><div class="metric-label" data-kr="매일 아침 다큐 (월~일)" data-en="Morning documentaries, daily">매일 아침 다큐 (월~일)</div></div>
-      <div class="metric"><div class="metric-val">11:00</div><div class="metric-label" data-kr="영어 수면 시네마 (US 21시)" data-en="EN Sleep cinema (21 EST)">영어 수면 시네마 (US 21시)</div></div>
-    </div>
   </section>
 
-  <section id="novel-theaters">
-    <div class="sec-head">
-      <div class="sec-kicker">JD STUDIO · 25 THEATERS</div>
-      <h2 data-kr="JD 스튜디오 (상영관)" data-en="JD Studio (Theaters)">JD 스튜디오 (상영관)</h2>
-      <p class="sec-sub" data-kr="1상영관(한국 20채널) · 2상영관(글로벌 빅5) 전체 25개 상영관! 포스터를 누르면 해당 유튜브 채널로 바로 이동합니다."
-         data-en="Theater 1 (20 Korean) · Theater 2 (Global Big 5) — all 25 channels. Tap any poster to open YouTube.">1상영관(한국 20채널) · 2상영관(글로벌 빅5) 전체 25개 상영관! 포스터를 누르면 해당 유튜브 채널로 바로 이동합니다.</p>
+  <section id="novel-theaters" style="padding-top:6px">
+    <div class="sec-head" style="margin-bottom:8px">
+      <h2 style="font-size:clamp(17px,3.2vw,24px);margin:0 0 2px" data-kr="JD 스튜디오 (상영관)" data-en="JD Studio (Theaters)">JD 스튜디오 (상영관)</h2>
+      <p class="sec-sub" style="margin:0;font-size:11.5px" data-kr="포스터를 누르면 해당 유튜브 채널로 바로 이동합니다."
+         data-en="Tap any poster to open that YouTube channel.">포스터를 누르면 해당 유튜브 채널로 바로 이동합니다.</p>
     </div>
-    <div class="novel-gallery" id="theaterwall"></div>
+    <div class="novel-gallery" id="theaterwall" style="margin-top:6px"></div>
   </section>
 
   <section id="schedule">
