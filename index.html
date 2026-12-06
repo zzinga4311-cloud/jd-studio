@@ -123,13 +123,13 @@
     font-size:12.5px;font-weight:700;color:var(--text);border-top:1px solid var(--border)}
   .sched-cap span{font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--gold)}
 
-  /* ── 극장 5채널 메인사진 (한 줄 3칸) ── */
-  .novel-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
-  .novel-card{position:relative;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--border);
+  /* ── JD 스튜디오 (상영관) 25채널 메인사진 (한 줄 4칸) ── */
+  .novel-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+  .novel-card{position:relative;display:block;border-radius:10px;overflow:hidden;border:1px solid var(--border);
     background:var(--surface);text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
   .novel-card:hover{transform:translateY(-3px);border-color:rgba(214,178,101,.45);box-shadow:0 12px 24px rgba(0,0,0,.45)}
   .novel-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-  .novel-cap{padding:7px 9px;font-size:11px;font-weight:700;color:var(--text);border-top:1px solid var(--border);
+  .novel-cap{padding:5px 4px;font-size:10px;font-weight:700;color:var(--text);border-top:1px solid var(--border);
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
 
   /* ── 채널 카드 ── */
@@ -233,6 +233,21 @@
       <p class="tt-note"
          data-kr="· 1호 「입담 터진 월가의 여신」은 평일 11:45 오전 쇼츠 + 20:30 본편 + 20:45 쇼츠, 주말 휴방입니다. · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 연결하는 1상영관 메인 로비입니다. · 15호 「Sleep Cinema」는 미국 취침 시간(21:00 EST)에 맞춰 매일 11:00 KST에 방송되며, 2상영관 글로벌 빅3(🇺🇸·🇮🇳·🇲🇽🇪🇸)는 각 현지 피크타임에 방송됩니다."
          data-en="· Ch.1 Wall Street Goddess: weekday 11:45 short, 20:30 main episode, 20:45 short. · Ch.13 JD Cinema publishes the daily 18:00 lineup short. · Ch.15 Sleep Cinema airs daily 11:00 KST (21:00 EST), alongside Global Big-3 channels (🇺🇸·🇮🇳·🇲🇽🇪🇸) in local prime time.">· 1호 「입담 터진 월가의 여신」은 평일 11:45 오전 쇼츠 + 20:30 본편 + 20:45 쇼츠, 주말 휴방입니다. · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 연결하는 1상영관 메인 로비입니다. · 15호 「Sleep Cinema」는 미국 취침 시간(21:00 EST)에 맞춰 매일 11:00 KST에 방송되며, 2상영관 글로벌 빅3(🇺🇸·🇮🇳·🇲🇽🇪🇸)는 각 현지 피크타임에 방송됩니다.</p>
+    </div>
+  </section>
+
+  <section id="novel-theaters">
+    <div class="sec-head">
+      <div class="sec-kicker">JD STUDIO · 25 THEATERS</div>
+      <h2 data-kr="JD 스튜디오 (상영관)" data-en="JD Studio (Theaters)">JD 스튜디오 (상영관)</h2>
+      <p class="sec-sub" data-kr="1상영관(한국 20채널) · 2상영관(글로벌 빅5) 전체 25개 상영관! 포스터를 누르면 해당 유튜브 채널로 바로 이동합니다."
+         data-en="Theater 1 (20 Korean) · Theater 2 (Global Big 5) — all 25 channels. Tap any poster to open YouTube.">1상영관(한국 20채널) · 2상영관(글로벌 빅5) 전체 25개 상영관! 포스터를 누르면 해당 유튜브 채널로 바로 이동합니다.</p>
+    </div>
+    <div class="novel-gallery" id="theaterwall"></div>
+  </section>
+
+  <section id="schedule-posters">
+    <div class="timetable-wrap" style="margin-top:0">
       <div class="sched-gallery">
         <a class="sched-card" href="schedule-A.jpg" target="_blank" rel="noopener">
           <img src="schedule-A.jpg" alt="JD STUDIO 컬러 뱃지형 주간 편성표" loading="lazy" decoding="async" width="1800" height="1180">
@@ -247,37 +262,6 @@
           <div class="sched-cap"><span>C · FULL LINEUP</span><em style="font-style:normal" data-kr="상세 방영 편성표 (스태프·성우)" data-en="Full broadcast lineup">상세 방영 편성표 (스태프·성우)</em></div>
         </a>
       </div>
-    </div>
-  </section>
-
-  <section id="novel-theaters">
-    <div class="sec-head">
-      <div class="sec-kicker">JD STUDIO · THEATERS</div>
-      <h2 data-kr="JD 스튜디오 (상영관)" data-en="JD Studio (Theaters)">JD 스튜디오 (상영관)</h2>
-      <p class="sec-sub" data-kr="학원 로맨스 · 사이다 액션 · 감동 실화 · 먼치킨 무협 · 타임슬립! 사진을 누르면 해당 채널로 바로 이동합니다."
-         data-en="School Romance · Cider Action · Healing · Wuxia · Time-Slip. Tap any banner to open YouTube.">학원 로맨스 · 사이다 액션 · 감동 실화 · 먼치킨 무협 · 타임슬립! 사진을 누르면 해당 채널로 바로 이동합니다.</p>
-    </div>
-    <div class="novel-gallery">
-      <a class="novel-card" href="https://www.youtube.com/@일요로맨스극장" target="_blank" rel="noopener">
-        <img src="posters/novel-9ho.jpg" alt="9호 달콤한 로맨스 소설 극장" loading="lazy" decoding="async">
-        <div class="novel-cap" data-kr="09호 · 달콤한 로맨스" data-en="09 · Romance">09호 · 달콤한 로맨스</div>
-      </a>
-      <a class="novel-card" href="https://www.youtube.com/@토요액션극장" target="_blank" rel="noopener">
-        <img src="posters/novel-10ho.jpg" alt="10호 사이다 응징 액션 소설 극장" loading="lazy" decoding="async">
-        <div class="novel-cap" data-kr="10호 · 사이다 액션" data-en="10 · Cider Action">10호 · 사이다 액션</div>
-      </a>
-      <a class="novel-card" href="https://www.youtube.com/@일요힐링극장" target="_blank" rel="noopener">
-        <img src="posters/novel-11ho.jpg" alt="11호 감동 실화 소설 극장" loading="lazy" decoding="async">
-        <div class="novel-cap" data-kr="11호 · 감동 실화" data-en="11 · Healing">11호 · 감동 실화</div>
-      </a>
-      <a class="novel-card" href="https://www.youtube.com/@목요판타지극장" target="_blank" rel="noopener">
-        <img src="posters/novel-12ho.jpg" alt="12호 먼치킨 무협 판타지소설" loading="lazy" decoding="async">
-        <div class="novel-cap" data-kr="12호 · 먼치킨 무협" data-en="12 · Wuxia">12호 · 먼치킨 무협</div>
-      </a>
-      <a class="novel-card" href="https://www.youtube.com/@금요타임슬립극장" target="_blank" rel="noopener">
-        <img src="posters/novel-16ho.jpg" alt="16호 먼치킨 타임슬립 소설 극장" loading="lazy" decoding="async">
-        <div class="novel-cap" data-kr="16호 · 타임슬립" data-en="16 · Time-Slip">16호 · 타임슬립</div>
-      </a>
     </div>
   </section>
 
@@ -553,6 +537,17 @@ function renderLegend() {
   }).join("<span style='width:100%;height:0'></span>");
 }
 
+function renderWall() {
+  document.getElementById("theaterwall").innerHTML = CH.map(c => {
+    const num = c.bonus ? (c.id === "lab" ? "LAB" : "RACE") : (c.global ? c.no : String(c.no).padStart(2,"0") + "호");
+    return `
+      <a class="novel-card" href="${c.url}" target="_blank" rel="noopener" title="${c.name[LANG]}">
+        <img src="posters/ch-${c.id}.jpg" alt="${c.name[LANG]}" loading="lazy" decoding="async">
+        <div class="novel-cap">${num} · ${c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"")}</div>
+      </a>`;
+  }).join("");
+}
+
 function renderCards() {
   document.getElementById("chgrid").innerHTML = CH.map(c => `
     <article class="ch-card" style="--c:${c.c}">
@@ -575,7 +570,7 @@ function applyLang(lang, save) {
     if (v != null) el.textContent = v;
   });
   document.querySelectorAll(".lang-toggle button").forEach(b => b.classList.toggle("on", b.dataset.lang === lang));
-  renderTable(); renderLegend(); renderCards();
+  renderTable(); renderLegend(); renderWall(); renderCards();
   try { if (save) localStorage.setItem("jd_lang", lang); } catch(e){}
 }
 
