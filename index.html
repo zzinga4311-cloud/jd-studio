@@ -464,7 +464,7 @@
 
   <footer>
     <span>© 2026 JD STUDIO · Original Digital Film Studio</span>
-    <span data-kr="26채널 · 글로벌 빅5 · EN/KR" data-en="26 channels · Global Big 5 · EN/KR">26채널 · 글로벌 빅5 · EN/KR</span>
+    <span data-kr="26채널 · 글로벌 4개국 + JCU 히어로 · EN/KR" data-en="26 channels · Global 4 + JCU Hero · EN/KR">26채널 · 글로벌 4개국 + JCU 히어로 · EN/KR</span>
   </footer>
 </main>
 
@@ -583,7 +583,7 @@ const ROWS = [
   {t:"22:00", note:{kr:"공포 미스터리 · 액션 · 22:15 쇼츠",en:"Mystery · Action · 22:15 short"}, cells:{
     FRI:[2], SAT:[10]}},
   {t:"GLOBAL", note:{kr:"현지 시간 기준",en:"Local Prime Time"}, cells:{
-    MON:["G5"], TUE:["G5"], WED:["G2","G3","G5"], THU:["G1","G5"], FRI:["G5"], SAT:["G2","G3","G4","G5"], SUN:["G1","G5"]}}
+    MON:["G5"], TUE:["G5"], WED:["G3","G5"], THU:["G1","G5"], FRI:["G5"], SAT:["G3","G4","G5"], SUN:["G1","G5"]}}
 ];
 
 let LANG = "kr";
@@ -621,7 +621,6 @@ function renderTable() {
         if (r.t==="21:30" && n===1) inner += ttSlot(byNo[1], LANG==="kr"?"본편":"MAIN");
         else if (r.t==="18:00" && n===13) inner += ttSlot(byNo[13], LANG==="kr"?"편성표":"LINEUP");
         else if (n==="G1") inner += ttSlot(byNo["G1"], LANG==="kr"?"09:00 KST":"09:00 KST");
-        else if (n==="G2") inner += ttSlot(byNo["G2"], "20:00 IST");
         else if (n==="G3") inner += ttSlot(byNo["G3"], "19:00 CST");
         else if (n==="G4") inner += ttSlot(byNo["G4"], "20:00 KST · JP");
         else if (n==="G5") inner += ttSlot(byNo["G5"], "22:00 CET");
