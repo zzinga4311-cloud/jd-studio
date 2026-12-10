@@ -172,6 +172,40 @@
   footer{margin-top:44px;padding:22px 0;border-top:1px solid var(--border);color:var(--muted);
     font-size:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   .lang-hide{display:none !important}
+
+  /* ── JCU 통합 세계관 연결도 ── */
+  .jcumap-frame{position:relative;display:block;margin-top:16px;border-radius:18px;overflow:hidden;
+    border:1px solid rgba(214,178,101,.28);background:var(--surface);cursor:zoom-in;
+    box-shadow:0 18px 40px rgba(0,0,0,.45);transition:border-color .2s ease,transform .2s ease}
+  .jcumap-frame:hover{border-color:rgba(214,178,101,.55);transform:translateY(-2px)}
+  .jcumap-frame img{display:block;width:100%;height:auto}
+  .jcumap-zoom{position:absolute;right:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;
+    padding:7px 12px;border-radius:999px;font-size:11.5px;font-weight:800;color:#08090d;
+    background:linear-gradient(135deg,var(--gold-hi),var(--gold));border:1px solid rgba(255,255,255,.2);
+    box-shadow:0 6px 18px rgba(0,0,0,.5)}
+  .jcumap-steps{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
+  @media(min-width:720px){.jcumap-steps{grid-template-columns:repeat(3,1fr)}}
+  .jcumap-step{background:linear-gradient(170deg,rgba(255,255,255,.04),rgba(8,9,13,.55));
+    border:1px solid var(--border);border-left:3px solid var(--c,var(--gold));border-radius:14px;padding:14px 16px}
+  .jcumap-step-num{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--c,var(--gold))}
+  .jcumap-step-title{font-size:14.5px;font-weight:800;margin:5px 0;letter-spacing:-.01em;line-height:1.35}
+  .jcumap-step-desc{font-size:12.5px;color:var(--muted);line-height:1.7}
+  .jcumap-extra{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .jcumap-chip{font-size:11.5px;color:var(--muted);background:rgba(255,255,255,.03);
+    border:1px solid var(--border);border-radius:999px;padding:6px 12px;line-height:1.5}
+  .jcumap-link{display:inline-flex;margin-top:12px;font-size:12px;font-weight:800;color:var(--gold);text-decoration:none}
+  .jcumap-link:hover{text-decoration:underline}
+  .jcumap-lb{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;
+    background:rgba(4,5,8,.95);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px}
+  .jcumap-lb.on{display:flex}
+  .jcumap-lb img{max-width:100%;max-height:88vh;width:auto;height:auto;border-radius:10px;
+    border:1px solid rgba(214,178,101,.3);box-shadow:0 24px 60px rgba(0,0,0,.7)}
+  .jcumap-lb-close{position:fixed;top:12px;right:12px;width:42px;height:42px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.28);background:rgba(8,9,13,.75);color:#fff;font-size:18px;
+    font-weight:800;cursor:pointer;line-height:1;z-index:2}
+  .jcumap-lb-bar{position:fixed;left:0;right:0;bottom:12px;text-align:center;font-size:12px;color:var(--muted);
+    padding:0 16px}
+  .jcumap-lb-bar a{color:var(--gold);font-weight:800;text-decoration:none}
 </style>
 </head>
 <body>
@@ -271,6 +305,47 @@
     </div>
     <p class="sec-sub" style="margin-top:12px;font-size:12px" data-kr="※ 1호 「입담 터진 월가의 여신」은 JCU와 100% 독립 운영이며, 10·11·16호 드라마 속 뉴스·라디오 아나운서로만 특별 카메오 출연합니다."
        data-en="Ch.1 Wall Street Goddess stays fully independent of the JCU and appears only as a special news/radio cameo inside Ch.10, 11 and 16.">※ 1호 「입담 터진 월가의 여신」은 JCU와 100% 독립 운영이며, 10·11·16호 드라마 속 뉴스·라디오 아나운서로만 특별 카메오 출연합니다.</p>
+  </section>
+
+  <section id="jcu-map">
+    <div class="sec-head">
+      <div class="sec-kicker">JCU · WORLD MAP</div>
+      <h2 data-kr="JCU 통합 세계관 연결도 — 별도 이야기지만 같은 세계관" data-en="JCU World Map — separate stories, one universe">JCU 통합 세계관 연결도 — 별도 이야기지만 같은 세계관</h2>
+      <p class="sec-sub" data-kr="천 년 전 무림에서 금이 간 '결계' 하나가 오늘 서울에서 터지고, 그 균열을 둘러싼 주인공들은 같은 동네에 살고 있습니다. 채널마다 따로 봐도 완결되지만, 순서대로 보면 연결이 보입니다. 연결도를 누르면 크게 볼 수 있습니다."
+         data-en="One cracked 'barrier' from a thousand-year-old martial world erupts in Seoul today — and every hero around that crack lives in the same neighbourhood. Each channel is a complete story on its own, but read in order they connect. Tap the map to enlarge.">천 년 전 무림에서 금이 간 '결계' 하나가 오늘 서울에서 터지고, 그 균열을 둘러싼 주인공들은 같은 동네에 살고 있습니다. 채널마다 따로 봐도 완결되지만, 순서대로 보면 연결이 보입니다. 연결도를 누르면 크게 볼 수 있습니다.</p>
+    </div>
+
+    <a class="jcumap-frame" id="jcumap-open" href="assets/jcu-world-map-diagram.png" target="_blank" rel="noopener"
+       aria-label="JCU 통합 세계관 연결도 크게 보기">
+      <img src="assets/jcu-world-map-diagram.png"
+           alt="JCU 통합 세계관 연결도 — STEP 1 천 년 전 무림의 결계, STEP 2 오늘 서울의 결계 균열, STEP 3 같은 동네에 사는 주인공들"
+           width="2400" height="1450" loading="lazy" decoding="async">
+      <span class="jcumap-zoom" data-kr="🔍 눌러서 크게 보기" data-en="🔍 Tap to enlarge">🔍 눌러서 크게 보기</span>
+    </a>
+
+    <div class="jcumap-steps">
+      <div class="jcumap-step" style="--c:#c97680">
+        <div class="jcumap-step-num">STEP 1 · 과거</div>
+        <div class="jcumap-step-title" data-kr="천 년 전 무림 — 결계에 처음 금이 가다" data-en="1,000 years ago — the first crack">천 년 전 무림 — 결계에 처음 금이 가다</div>
+        <div class="jcumap-step-desc" data-kr="무협의 '음공'으로 세운 결계가 처음 금이 갑니다. 그 균열이 천 년 뒤 오늘 서울에서 터지고, 음공의 힘은 11호 JD-X로 이어집니다. (12호 · 목 밤 9시)" data-en="The barrier raised by martial-world sound-arts takes its first crack. A thousand years later that crack bursts open in Seoul today, and the sound-arts power carries over to Ch.11 JD-X. (Ch.12 · Thu 21:00)">무협의 '음공'으로 세운 결계가 처음 금이 갑니다. 그 균열이 천 년 뒤 오늘 서울에서 터지고, 음공의 힘은 11호 JD-X로 이어집니다. (12호 · 목 밤 9시)</div>
+      </div>
+      <div class="jcumap-step" style="--c:#a985e0">
+        <div class="jcumap-step-num">STEP 2 · 오늘</div>
+        <div class="jcumap-step-title" data-kr="서울에 결계 균열 폭발!" data-en="The barrier cracks open over Seoul!">서울에 결계 균열 폭발!</div>
+        <div class="jcumap-step-desc" data-kr="16호 타임루프 — 오늘 아침 7시, 결계 균열이 서울에서 타임루프로 터집니다(금 밤 8시). 11호 JD-X — 낮엔 톱밴드, 밤엔 노래·주파수로 결계를 다시 봉인합니다(일 오후 5시). 2호 뒤집힌 밤 — 비밀 요원 제이디가 결계 때문에 벌어진 기이한 사건을 추적합니다(금 밤 10시)." data-en="Ch.16 Time Loop — at 7 a.m. today the crack turns Seoul into a time loop (Fri 20:00). Ch.11 JD-X — a top band by day, sealing the barrier again with song frequencies by night (Sun 17:00). Ch.2 Flipped Night — agent JD tracks the strange cases the crack leaves behind (Fri 22:00).">16호 타임루프 — 오늘 아침 7시, 결계 균열이 서울에서 타임루프로 터집니다(금 밤 8시). 11호 JD-X — 낮엔 톱밴드, 밤엔 노래·주파수로 결계를 다시 봉인합니다(일 오후 5시). 2호 뒤집힌 밤 — 비밀 요원 제이디가 결계 때문에 벌어진 기이한 사건을 추적합니다(금 밤 10시).</div>
+      </div>
+      <div class="jcumap-step" style="--c:var(--gold)">
+        <div class="jcumap-step-num">STEP 3 · 같은 동네</div>
+        <div class="jcumap-step-title" data-kr="같은 동네에 사는 주인공들" data-en="The heroes next door">같은 동네에 사는 주인공들</div>
+        <div class="jcumap-step-desc" data-kr="9호 로맨스 — 한준 × 세희, 학교 앞 분식집 단골(일 밤 9시). 10호 액션 — 은경 검사와 동네 형님이 결계 균열을 캐는 지하세력을 박살(토 밤 10시). 12/24 신작 — JCU : 배달 히어로(@jcu-hero) · JCU : 천재 닥터(@jcu-doctor)까지 같은 동네 주민입니다." data-en="Ch.9 Rom-Com — Han-jun × Se-hee, regulars at the snack bar by the school (Sun 21:00). Ch.10 Action — prosecutor Eun-kyung and the neighbourhood boss smash the underworld cashing in on the crack (Sat 22:00). Coming 12/24 — JCU: Delivery Hero (@jcu-hero) and JCU: Genius Doctor (@jcu-doctor) join the same neighbourhood.">9호 로맨스 — 한준 × 세희, 학교 앞 분식집 단골(일 밤 9시). 10호 액션 — 은경 검사와 동네 형님이 결계 균열을 캐는 지하세력을 박살(토 밤 10시). 12/24 신작 — JCU : 배달 히어로(@jcu-hero) · JCU : 천재 닥터(@jcu-doctor)까지 같은 동네 주민입니다.</div>
+      </div>
+    </div>
+
+    <div class="jcumap-extra">
+      <span class="jcumap-chip" data-kr="🎬 총괄 안내 — 13호 JD 시네마(한겸 대표) × 총괄 JD(시청자 소통) · 매일 저녁 6시" data-en="🎬 Hosted by Ch.13 JD Cinema (CEO Han-gyeom) × JD — every day at 18:00 KST">🎬 총괄 안내 — 13호 JD 시네마(한겸 대표) × 총괄 JD(시청자 소통) · 매일 저녁 6시</span>
+      <span class="jcumap-chip" data-kr="🍿 꿀잼 포인트 — ① 남자 주인공 라인 ② 여자 주인공 공조 ③ 거대 흑막 3단 지부" data-en="🍿 Three payoffs — ① the male leads' line ② the female leads' teamwork ③ the villain's three-tier branch">🍿 꿀잼 포인트 — ① 남자 주인공 라인 ② 여자 주인공 공조 ③ 거대 흑막 3단 지부</span>
+    </div>
+    <a class="jcumap-link" href="assets/jcu-world-map-diagram.png" target="_blank" rel="noopener" data-kr="원본 크기로 새 탭에서 열기 ↗" data-en="Open full size in a new tab ↗">원본 크기로 새 탭에서 열기 ↗</a>
   </section>
 
   <section id="schedule">
@@ -472,6 +547,12 @@
     <span data-kr="26채널 · 글로벌 3개국 + JCU 2대 대문 · EN/KR" data-en="26 channels · Global 3 + JCU ×2 · EN/KR">26채널 · 글로벌 3개국 + JCU 2대 대문 · EN/KR</span>
   </footer>
 </main>
+
+<div class="jcumap-lb" id="jcumap-lb" role="dialog" aria-modal="true" aria-label="JCU 통합 세계관 연결도 크게 보기">
+  <button type="button" class="jcumap-lb-close" aria-label="닫기">✕</button>
+  <img src="assets/jcu-world-map-diagram.png" alt="JCU 통합 세계관 연결도 크게 보기">
+  <div class="jcumap-lb-bar"><span data-kr="화면을 두 손가락으로 벌려 더 크게 볼 수 있습니다 · " data-en="Pinch to zoom further · ">화면을 두 손가락으로 벌려 더 크게 볼 수 있습니다 · </span><a href="assets/jcu-world-map-diagram.png" target="_blank" rel="noopener" data-kr="원본 새 탭 열기 ↗" data-en="Open original ↗">원본 새 탭 열기 ↗</a></div>
+</div>
 
 <script>
 const YT = "https://www.youtube.com/";
@@ -693,6 +774,31 @@ document.querySelectorAll(".lang-toggle button").forEach(b => {
   const nav = (navigator.language || "ko").toLowerCase();
   const initial = saved || (nav.startsWith("en") ? "en" : "kr");
   applyLang(initial, false);
+})();
+</script>
+<script>
+(function () {
+  var frame = document.getElementById("jcumap-open");
+  var lb = document.getElementById("jcumap-lb");
+  if (!frame || !lb) return;
+  var img = lb.querySelector("img");
+  function open(e) {
+    e.preventDefault();
+    img.src = "assets/jcu-world-map-diagram.png";
+    lb.classList.add("on");
+    document.body.style.overflow = "hidden";
+  }
+  function close() {
+    lb.classList.remove("on");
+    document.body.style.overflow = "";
+  }
+  frame.addEventListener("click", open);
+  lb.addEventListener("click", function (e) {
+    if (e.target === lb || e.target.classList.contains("jcumap-lb-close")) close();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") close();
+  });
 })();
 </script>
 </body>
