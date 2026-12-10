@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>JD STUDIO — 26 Channels · One Studio</title>
-<meta name="description" content="JD STUDIO — 20 channels, 17 worlds. Stocks, mystery, action, romance, history, time-slip, body & brain, rise & fall and sleep cinema. Weekly schedule, EN/KR.">
+<meta name="description" content="JD STUDIO — 26 channels, one studio, 7 JCU novel worlds. Stocks, mystery, action, romance, wuxia, time-slip, body & brain, rise & fall and sleep cinema. 3-week sub-arcs in 4-month seasons, weekly schedule, EN/KR.">
 <meta name="theme-color" content="#08090d">
 
 <meta property="og:type" content="website">
@@ -12,16 +12,16 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="JD STUDIO — 26 Channels · One Studio">
-<meta property="og:description" content="Stocks · Mystery · Action · Romance · History · Time-Slip · Body &amp; Brain · Rise &amp; Fall · Sleep. 26 channels and 17 worlds, on air every day. Full weekly schedule.">
+<meta property="og:description" content="Stocks · Mystery · Action · Romance · Wuxia · Time-Slip · Body &amp; Brain · Rise &amp; Fall · Sleep · JD-X. 26 channels, 7 JCU novel worlds — 3-week sub-arcs inside 4-month seasons, on air every day.">
 <meta property="og:url" content="https://zzinga4311-cloud.github.io/jd-studio/">
 <meta property="og:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="JD STUDIO — 20 channels, 17 worlds">
+<meta property="og:image:alt" content="JD STUDIO — 26 channels, 7 JCU stories">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="JD STUDIO — 20 Channels · 17 Worlds">
-<meta name="twitter:description" content="Stocks · Mystery · Action · Romance · History · Time-Slip · Body &amp; Brain · Rise &amp; Fall · Sleep. 17 worlds, 20 channels, every day.">
+<meta name="twitter:title" content="JD STUDIO — 26 Channels · 7 JCU Stories">
+<meta name="twitter:description" content="Stocks · Mystery · Action · Romance · Wuxia · Time-Slip · Body &amp; Brain · Rise &amp; Fall · Sleep · JD-X. 26 channels, 7 JCU novel worlds, every day.">
 <meta name="twitter:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 
 <link rel="icon" type="image/png" href="favicon.png">
@@ -75,6 +75,23 @@
   .btn-gold{background:linear-gradient(135deg,var(--gold),#c29842);color:#08090d}
   .btn-ghost{background:rgba(255,255,255,.04);border-color:var(--border);color:var(--text)}
   .btn-ghost:hover{border-color:rgba(214,178,101,.45);color:var(--gold)}
+
+  /* ── JD-X 메인 배너 (히어로) ── */
+  .hero-banner{position:relative;display:block;margin:16px 0 2px;border-radius:18px;overflow:hidden;
+    border:1px solid rgba(214,178,101,.38);background:#0a0b11;text-decoration:none;
+    box-shadow:0 20px 46px rgba(0,0,0,.6);transition:border-color .2s ease,transform .2s ease}
+  .hero-banner:hover{border-color:rgba(214,178,101,.65);transform:translateY(-2px)}
+  .hero-banner img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+  .hero-banner::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(to top,rgba(6,7,11,.95) 0%,rgba(6,7,11,.62) 22%,rgba(6,7,11,0) 52%)}
+  .hb-badge{position:absolute;top:14px;left:16px;z-index:2;display:inline-flex;align-items:center;gap:6px;
+    padding:6px 11px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:#08090d;
+    background:linear-gradient(135deg,var(--gold-hi),var(--gold));box-shadow:0 6px 18px rgba(0,0,0,.45)}
+  .hb-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 16px 15px;
+    display:flex;flex-direction:column;gap:3px}
+  .hb-kicker{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
+  .hb-title{font-size:clamp(15px,2.6vw,20px);font-weight:800;letter-spacing:-.02em;line-height:1.28}
+  .hb-meta{font-size:11.5px;color:var(--muted)}
 
   .metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:28px 0 6px}
   @media(min-width:700px){.metrics{grid-template-columns:repeat(4,1fr)}}
@@ -195,6 +212,27 @@
     border:1px solid var(--border);border-radius:999px;padding:6px 12px;line-height:1.5}
   .jcumap-link{display:inline-flex;margin-top:12px;font-size:12px;font-weight:800;color:var(--gold);text-decoration:none}
   .jcumap-link:hover{text-decoration:underline}
+
+  /* ── JCU 7대 세계관 연재 · 시즌제 공식 ── */
+  .season{margin-top:18px;border:1px solid rgba(214,178,101,.32);border-radius:18px;overflow:hidden;
+    background:linear-gradient(165deg,rgba(214,178,101,.10),rgba(8,9,13,.72) 46%)}
+  .season-head{padding:16px 18px 12px}
+  .season-kicker{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
+  .season-title{font-size:clamp(16px,3vw,20px);font-weight:800;letter-spacing:-.02em;margin-top:4px}
+  .season-sub{font-size:12.5px;color:var(--muted);margin-top:4px;line-height:1.65}
+  .season-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--border)}
+  @media(min-width:640px){.season-grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1000px){.season-grid{grid-template-columns:repeat(4,1fr)}}
+  .season-item{background:rgba(10,11,16,.74);padding:14px 16px}
+  .season-item b{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--gold);margin-bottom:5px}
+  .season-item strong{display:block;font-size:14px;font-weight:800;letter-spacing:-.01em;line-height:1.32;margin-bottom:4px}
+  .season-item span{display:block;font-size:12.2px;color:var(--muted);line-height:1.65}
+  .season-rail{display:flex;flex-wrap:wrap;gap:6px;padding:13px 16px 15px;background:rgba(10,11,16,.55);
+    border-top:1px solid var(--border);align-items:center}
+  .season-rail i{font-style:normal;font-size:11px;font-weight:800;padding:6px 10px;border-radius:8px;
+    color:var(--gold-hi);background:rgba(214,178,101,.10);border:1px solid rgba(214,178,101,.30)}
+  .season-rail i.end{color:#08090d;background:linear-gradient(135deg,var(--gold-hi),var(--gold));border-color:transparent}
+  .season-rail em{font-style:normal;font-size:11.5px;color:var(--gold);padding:0 1px}
   .jcumap-lb{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;
     background:rgba(4,5,8,.95);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px}
   .jcumap-lb.on{display:flex}
@@ -238,6 +276,16 @@
       <span data-kr="매일, 새로운 세계." data-en="Every day, a new world.">매일, 새로운 세계.</span>
       <span class="sub-line" data-kr=" · 26개 채널 하나의 방송국" data-en=" · 26 channels, one studio"> · 26개 채널 하나의 방송국</span>
     </h1>
+    <a class="hero-banner" href="#jdx" aria-label="JD-X 공식 공연복 무대 — 아래 JD-X 섹션으로 이동">
+      <span class="hb-badge">JD-X · 2026 WORLD TOUR</span>
+      <img src="posters/hero-jdx.jpg" width="1672" height="941" fetchpriority="high" decoding="async"
+           alt="JD-X 6인조 — 공식 공연복(여 올화이트·남 올블랙)으로 5만 석 스타디움 무대에 선 모습">
+      <span class="hb-cap">
+        <span class="hb-kicker" data-kr="JD ENTERTAINMENT · JD-X 공식 공연복" data-en="JD ENTERTAINMENT · JD-X OFFICIAL STAGE OUTFIT">JD ENTERTAINMENT · JD-X 공식 공연복</span>
+        <span class="hb-title" data-kr="여 올화이트 · 남 올블랙 — 여섯 명이 서는 무대" data-en="All-white women, all-black men — the six on one stage">여 올화이트 · 남 올블랙 — 여섯 명이 서는 무대</span>
+        <span class="hb-meta" data-kr="매주 수 20:00 신곡 MV · 토 20:00 콘서트 영화 · 한국 · 미국 · 일본 동시 공개" data-en="Wed 20:00 new-song MV · Sat 20:00 concert film — KR · US · JP at the same hour">매주 수 20:00 신곡 MV · 토 20:00 콘서트 영화 · 한국 · 미국 · 일본 동시 공개</span>
+      </span>
+    </a>
   </section>
 
   <section id="novel-theaters" style="padding-top:6px">
@@ -252,59 +300,94 @@
   <section id="jcu">
     <div class="sec-head">
       <div class="sec-kicker">JCU · JD CINEMATIC UNIVERSE</div>
-      <h2 data-kr="🌌 하나의 세계관, 다섯 개의 다른 이야기" data-en="🌌 One universe, five different stories">🌌 하나의 세계관, 다섯 개의 다른 이야기</h2>
-      <p class="sec-sub" data-kr="천 년 전 무림에서 금이 간 고대의 '결계'가 오늘 아침 7시 서울의 타임루프로 터져 나왔다. 거대 흑막 태강그룹의 음모를 부수는 사이다 액션, 학교 음악실에서 시작된 발칙한 비밀, 그리고 낮에는 고척돔 톱 아이돌이지만 밤마다 노래 주파수로 결계를 봉인하는 JD-X(카이×미아)까지! 이 모든 사건의 일급 비밀을 쥔 '얼굴 없는 정보요원 제이디(JD)'가 운영하는 미스터리 채널 《뒤집힌 밤》과, 뉴스 속 특별 카메오까지—각자의 채널을 넘나들며 카메오로 얽히는 먼치킨·코믹·통쾌 사이다 대서사!"
-         data-en="A thousand years ago the ancient 'Barrier' cracked in the world of martial arts — and this morning at 7 a.m. it burst out as a time loop in Seoul. Cider action that breaks the schemes of the Taegang Group, the cheeky secret that began in a school music room, and JD-X (Kai × Mia): top idols at Gocheok Dome by day, sealing the barrier with song frequencies every night. Add the mystery channel 《Flipped Night》 run by the faceless intelligence agent JD who holds every top secret behind these events — plus special cameos inside the news. A munchkin, comic, cathartic epic where each channel crosses into the others.">천 년 전 무림에서 금이 간 고대의 '결계'가 오늘 아침 7시 서울의 타임루프로 터져 나왔다. 거대 흑막 태강그룹의 음모를 부수는 사이다 액션, 학교 음악실에서 시작된 발칙한 비밀, 그리고 낮에는 고척돔 톱 아이돌이지만 밤마다 노래 주파수로 결계를 봉인하는 JD-X(카이×미아)까지! 이 모든 사건의 일급 비밀을 쥔 '얼굴 없는 정보요원 제이디(JD)'가 운영하는 미스터리 채널 《뒤집힌 밤》과, 뉴스 속 특별 카메오까지—각자의 채널을 넘나들며 카메오로 얽히는 먼치킨·코믹·통쾌 사이다 대서사!</p>
+      <h2 data-kr="🌌 하나의 세계관, 일곱 개의 이야기" data-en="🌌 One universe, seven stories">🌌 하나의 세계관, 일곱 개의 이야기</h2>
+      <p class="sec-sub" data-kr="천 년 전 무림에서 세운 '결계'가 오늘 아침 7시 서울에서 금이 갔습니다. 결계의 기원(12호 무협), 오늘의 균열(16호 타임루프), 노래로 결계를 봉인하는 톱 아이돌(11호 JD-X), 같은 동네 분식집 앞 로맨스(9호)와 태강그룹을 응징하는 액션(10호), 그리고 12/24 합류하는 배달 히어로·천재 닥터까지 — 일곱 개의 이야기가 같은 세계관에서 각자 완결되고, 서로 카메오로 얽힙니다. 모든 채널은 주인공을 고정한 채 3주 소파트 완결 · 4개월 시즌제로 이어집니다."
+         data-en="A 'barrier' raised a thousand years ago in the martial world cracked this morning at 7 in Seoul. Seven stories share one universe and each still stands alone: where the barrier began (Ch.12 wuxia), today's crack (Ch.16 time loop), the top idols who seal it with song (Ch.11 JD-X), a snack-bar romance in the same neighbourhood (Ch.9), an action revenge on the Taegang Group (Ch.10) — plus Delivery Hero and Genius Doctor joining 12/24. Every channel keeps one fixed lead and runs 3-week sub-arcs inside a 4-month season.">천 년 전 무림에서 세운 '결계'가 오늘 아침 7시 서울에서 금이 갔습니다. 결계의 기원(12호 무협), 오늘의 균열(16호 타임루프), 노래로 결계를 봉인하는 톱 아이돌(11호 JD-X), 같은 동네 분식집 앞 로맨스(9호)와 태강그룹을 응징하는 액션(10호), 그리고 12/24 합류하는 배달 히어로·천재 닥터까지 — 일곱 개의 이야기가 같은 세계관에서 각자 완결되고, 서로 카메오로 얽힙니다. 모든 채널은 주인공을 고정한 채 3주 소파트 완결 · 4개월 시즌제로 이어집니다.</p>
     </div>
     <div class="principles">
       <a class="principle" href="https://www.youtube.com/@목요판타지극장" target="_blank" rel="noopener" style="text-decoration:none">
         <div class="principle-num">목 21:00 · CH 12</div>
-        <div class="principle-title" data-kr="12호 무협 — 천 년 전 음공 결계의 기원" data-en="Ch.12 Wuxia — the origin of the barrier">12호 무협 — 천 년 전 음공 결계의 기원</div>
-        <div class="principle-desc" data-kr="음공과 검으로 고대 '결계'를 세운 무림 선인들의 시초 이야기." data-en="The first masters who raised the ancient barrier with sound-arts and swords.">음공과 검으로 고대 '결계'를 세운 무림 선인들의 시초 이야기.</div>
-      </a>
-      <a class="principle" href="https://www.youtube.com/@미스터리지워진기억" target="_blank" rel="noopener" style="text-decoration:none">
-        <div class="principle-num">금 22:00 · CH 02</div>
-        <div class="principle-title" data-kr="2호 뒤집힌 밤 — 비밀 정보요원 '제이디'" data-en="Ch.2 Flipped Night — Agent JD">2호 뒤집힌 밤 — 비밀 정보요원 '제이디'</div>
-        <div class="principle-desc" data-kr="모든 일급 비밀을 쥔 얼굴 없는 정보요원 '제이디(JD)'가 직접 운영하는 미스터리 추적." data-en="The mystery channel run by the faceless agent JD, who holds every top secret.">모든 일급 비밀을 쥔 얼굴 없는 정보요원 '제이디(JD)'가 직접 운영하는 미스터리 추적.</div>
+        <div class="principle-title" data-kr="12호 무협 — 천 년 전 음공, 결계의 기원" data-en="Ch.12 Wuxia — where the barrier began">12호 무협 — 천 년 전 음공, 결계의 기원</div>
+        <div class="principle-desc" data-kr="불로의 영물 열매를 먹은 절대고수가 지게꾼 행세로 망해 가던 무림맹을 되살리는 먼치킨 사이다 무협. 천 년 전 음공으로 세운 고대 결계의 기원이 여기서 시작됩니다. 3주 소파트 완결 · 4주차 1~3화 합본." data-en="An ageless master hides as a porter to rebuild a crumbling clan — munchkin cider wuxia, and the origin of the ancient barrier raised by sound-arts a thousand years ago. 3-week sub-arc, week 4 re-cuts episodes 1–3.">불로의 영물 열매를 먹은 절대고수가 지게꾼 행세로 망해 가던 무림맹을 되살리는 먼치킨 사이다 무협. 천 년 전 음공으로 세운 고대 결계의 기원이 여기서 시작됩니다. 3주 소파트 완결 · 4주차 1~3화 합본.</div>
       </a>
       <a class="principle" href="https://www.youtube.com/@금요타임슬립극장" target="_blank" rel="noopener" style="text-decoration:none">
         <div class="principle-num">금 20:00 · CH 16</div>
-        <div class="principle-title" data-kr="16호 타임루프 — 매일 아침 7시, 균열의 시작" data-en="Ch.16 Time Loop — 7 a.m., where the crack began">16호 타임루프 — 매일 아침 7시, 균열의 시작</div>
-        <div class="principle-desc" data-kr="고대 유물이 깨운 '아침 7시 타임루프'의 최전선. 재벌 한량 × 열혈 여기자." data-en="The front line of the 7 a.m. time loop woken by an ancient relic — a chaebol heir and a hot-blooded reporter.">고대 유물이 깨운 '아침 7시 타임루프'의 최전선. 재벌 한량 × 열혈 여기자.</div>
+        <div class="principle-title" data-kr="16호 타임루프 — 오늘 아침 7시, 균열의 최전선" data-en="Ch.16 Time Loop — 7 a.m., the front line of the crack">16호 타임루프 — 오늘 아침 7시, 균열의 최전선</div>
+        <div class="principle-desc" data-kr="오늘 아침 7시 서울에서 터진 결계 균열이 매일 되감기는 타임루프의 최전선. 재벌 한량 남주(9호 한준의 친형) × 열혈 여기자가 그날을 다시 삽니다. 3주 소파트 완결 · 4주차 1~3화 합본." data-en="The crack that burst over Seoul at 7 a.m. becomes a time loop that rewinds every day — a chaebol heir (Ch.9's older brother) and a hot-blooded reporter live it again. 3-week sub-arc, week 4 omnibus.">오늘 아침 7시 서울에서 터진 결계 균열이 매일 되감기는 타임루프의 최전선. 재벌 한량 남주(9호 한준의 친형) × 열혈 여기자가 그날을 다시 삽니다. 3주 소파트 완결 · 4주차 1~3화 합본.</div>
       </a>
-      <a class="principle" href="https://www.youtube.com/@토요액션극장" target="_blank" rel="noopener" style="text-decoration:none">
-        <div class="principle-num">토 22:00 · CH 10</div>
-        <div class="principle-title" data-kr="10호 액션 — 태강그룹을 때려 부수는 사이다 한 방" data-en="Ch.10 Action — one cider punch at the Taegang Group">10호 액션 — 태강그룹을 때려 부수는 사이다 한 방</div>
-        <div class="principle-desc" data-kr="결계 균열을 악용하려는 지하세력을 주먹과 법으로 박살 내는 동네 형님 × 열혈 여검사(세라 친언니)." data-en="A neighborhood boss and a hot-blooded swordswoman (Sera's sister) smash the underworld cashing in on the crack.">결계 균열을 악용하려는 지하세력을 주먹과 법으로 박살 내는 동네 형님 × 열혈 여검사(세라 친언니).</div>
-      </a>
-      <a class="principle" href="https://www.youtube.com/@jdx-night" target="_blank" rel="noopener" style="text-decoration:none">
-        <div class="principle-num">일 17:00 · CH 11</div>
-        <div class="principle-title" data-kr="11호 JD-X : 밤의 주파수 — 무대 뒤 비밀 결계 수호자" data-en="Ch.11 JD-X: Night Frequency — the secret guardians">11호 JD-X : 밤의 주파수 — 무대 뒤 비밀 결계 수호자</div>
-        <div class="principle-desc" data-kr="낮에는 고척돔 톱 아이돌, 밤에는 카이×미아 둘만 노래 주파수로 결계를 봉인하는 사운드 가디언." data-en="Top idols by day; by night Kai and Mia alone seal the barrier with song frequencies.">낮에는 고척돔 톱 아이돌, 밤에는 카이×미아 둘만 노래 주파수로 결계를 봉인하는 사운드 가디언.</div>
+      <a class="principle" href="https://www.youtube.com/@jdx-night" target="_blank" rel="noopener" style="text-decoration:none;background:repeating-linear-gradient(135deg,rgba(255,176,86,.10),rgba(255,176,86,.10) 10px,rgba(8,9,13,.60) 10px,rgba(8,9,13,.60) 20px)">
+        <div class="principle-num">일 17:00 · CH 11 · 결계 수호 허브</div>
+        <div class="principle-title" data-kr="11호 JD-X : 밤의 주파수 — 3단 의상 결계 수호자" data-en="Ch.11 JD-X: Night Frequency — guardians in three outfits">11호 JD-X : 밤의 주파수 — 3단 의상 결계 수호자</div>
+        <div class="principle-desc" data-kr="낮엔 고척돔 톱 아이돌(공식 공연복 · 여 올화이트·남 올블랙), 밤엔 결계 현장으로 순간이동해 전용 결계 전투복(여 화이트×골드·남 블랙×실버)으로 변신 — 카이×미아가 노래 주파수로 결계를 봉인하는 JCU의 허브. 3주 소파트 완결 · 4개월 시즌제." data-en="Top idols by day in the official stage outfits (women all-white, men all-black); at night they teleport to a barrier site and transform into dedicated barrier combat suits — Kai × Mia seal it with song frequencies. The hub of the JCU. 3-week sub-arcs, 4-month seasons.">낮엔 고척돔 톱 아이돌(공식 공연복 · 여 올화이트·남 올블랙), 밤엔 결계 현장으로 순간이동해 전용 결계 전투복(여 화이트×골드·남 블랙×실버)으로 변신 — 카이×미아가 노래 주파수로 결계를 봉인하는 JCU의 허브. 3주 소파트 완결 · 4개월 시즌제.</div>
       </a>
       <a class="principle" href="https://www.youtube.com/@일요로맨스극장" target="_blank" rel="noopener" style="text-decoration:none">
         <div class="principle-num">일 21:00 · CH 09</div>
-        <div class="principle-title" data-kr="9호 학원로코 — 10대와 덕질, 뜻밖의 떡밥" data-en="Ch.9 School Rom-Com — teens, fandom, accidental clues">9호 학원로코 — 10대와 덕질, 뜻밖의 떡밥</div>
-        <div class="principle-desc" data-kr="16호 남주의 동생 한준 × JD-X 찐광팬 세희. 음악실에서 스치는 세계관의 비밀이 엉뚱한 열애설이 된다." data-en="Han-jun (Ch.16's brother) and Sera-hee, JD-X's biggest fan — a music-room secret turns into a wild dating rumour.">16호 남주의 동생 한준 × JD-X 찐광팬 세희. 음악실에서 스치는 세계관의 비밀이 엉뚱한 열애설이 된다.</div>
+        <div class="principle-title" data-kr="9호 학원로코 — 학교 앞 분식집, 덕질, 그리고 비밀" data-en="Ch.9 School Rom-Com — snack bar, fandom, a secret">9호 학원로코 — 학교 앞 분식집, 덕질, 그리고 비밀</div>
+        <div class="principle-desc" data-kr="같은 동네 학교 앞 분식집을 무대로 한 청춘 학원 액션 로코. JD-X 찐광팬 세희의 덕질과 음악실에서 새어 나온 세계관의 비밀이 엉뚱한 열애설이 됩니다. 3주 소파트 완결 · 4주차 1~3화 합본." data-en="A youth school action rom-com set at the snack bar by the school in the same neighbourhood — a JD-X superfan's fandom and a music-room secret turn into a wild dating rumour. 3-week sub-arc, week 4 omnibus.">같은 동네 학교 앞 분식집을 무대로 한 청춘 학원 액션 로코. JD-X 찐광팬 세희의 덕질과 음악실에서 새어 나온 세계관의 비밀이 엉뚱한 열애설이 됩니다. 3주 소파트 완결 · 4주차 1~3화 합본.</div>
       </a>
-      <a class="principle" href="https://www.youtube.com/@JDAnimeMusic" target="_blank" rel="noopener" style="text-decoration:none">
-        <div class="principle-num">수 20:00 · 토 20:00</div>
-        <div class="principle-title" data-kr="@JDAnimeMusic — 세계관 공식 OST · JD-X" data-en="@JDAnimeMusic — official OST · JD-X">@JDAnimeMusic — 세계관 공식 OST · JD-X</div>
-        <div class="principle-desc" data-kr="세계관 공식 OST와 결계 봉인 주파수를 노래하는 6인조 버추얼 아티스트 JD-X 본진." data-en="Home of the six-piece virtual band JD-X — the official OST and the barrier-sealing frequencies.">세계관 공식 OST와 결계 봉인 주파수를 노래하는 6인조 버추얼 아티스트 JD-X 본진.</div>
+      <a class="principle" href="https://www.youtube.com/@토요액션극장" target="_blank" rel="noopener" style="text-decoration:none">
+        <div class="principle-num">토 22:00 · CH 10</div>
+        <div class="principle-title" data-kr="10호 액션 — 같은 동네, 태강그룹을 때려 부수는 사이다" data-en="Ch.10 Action — same neighbourhood, one cider punch at Taegang">10호 액션 — 같은 동네, 태강그룹을 때려 부수는 사이다</div>
+        <div class="principle-desc" data-kr="결계 균열로 돈을 버는 지하세력과 거대 흑막 태강그룹을 주먹과 법으로 응징하는 동네 형님 × 열혈 여검사. 9·16호와 같은 동네에 사는 JCU 주민입니다. 3주 소파트 완결 · 4주차 1~3화 합본." data-en="A neighbourhood boss and a hot-blooded swordswoman punish the underworld and the Taegang Group cashing in on the crack — neighbours of Ch.9 and Ch.16. 3-week sub-arc, week 4 omnibus.">결계 균열로 돈을 버는 지하세력과 거대 흑막 태강그룹을 주먹과 법으로 응징하는 동네 형님 × 열혈 여검사. 9·16호와 같은 동네에 사는 JCU 주민입니다. 3주 소파트 완결 · 4주차 1~3화 합본.</div>
       </a>
       <a class="principle" href="https://www.youtube.com/@jcu-hero" target="_blank" rel="noopener" style="text-decoration:none;background:repeating-linear-gradient(135deg,rgba(214,178,101,.10),rgba(214,178,101,.10) 10px,rgba(8,9,13,.60) 10px,rgba(8,9,13,.60) 20px)">
         <div class="principle-num">COMING SOON · JCU · 12/24 OPEN</div>
         <div class="principle-title" data-kr="JCU : 배달 히어로" data-en="JCU : Delivery Hero">JCU : 배달 히어로</div>
-        <div class="principle-desc" data-kr="낮엔 분식집 배달부, 밤엔 3초 컷 S급 히어로 — JCU 다섯 세계관에 새로 합류합니다. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다." data-en="A snack-bar delivery rider by day, a three-second S-Class hero by night — joining the JCU soon. Opens 12/24 · tap to open the YouTube channel.">낮엔 분식집 배달부, 밤엔 3초 컷 S급 히어로 — JCU 다섯 세계관에 새로 합류합니다. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다.</div>
+        <div class="principle-desc" data-kr="변신 전엔 능력이 전혀 없는 평범한 분식집 배달부 — 변신해야만 S급 히어로 능력이 터지는 코믹 히어로. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다." data-en="An ordinary snack-bar delivery rider with zero powers — only the transformation unlocks his S-Class abilities. Comic hero, opening 12/24 · tap to open the YouTube channel.">변신 전엔 능력이 전혀 없는 평범한 분식집 배달부 — 변신해야만 S급 히어로 능력이 터지는 코믹 히어로. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다.</div>
       </a>
       <a class="principle" href="https://www.youtube.com/@jcu-doctor" target="_blank" rel="noopener" style="text-decoration:none;background:repeating-linear-gradient(135deg,rgba(95,211,255,.10),rgba(95,211,255,.10) 10px,rgba(8,9,13,.60) 10px,rgba(8,9,13,.60) 20px)">
         <div class="principle-num" data-kr="COMING SOON · JCU · 12/24 OPEN | 천재 닥터 합류 예정" data-en="COMING SOON · JCU · 12/24 OPEN | Genius Doctor joins">COMING SOON · JCU · 12/24 OPEN | 천재 닥터 합류 예정</div>
         <div class="principle-title" data-kr="JCU : 천재 닥터" data-en="JCU : Genius Doctor">JCU : 천재 닥터</div>
-        <div class="principle-desc" data-kr="낮엔 JD 엔터·JD 시네마 겸대표, 밤엔 야간 응급실 천재 닥터 — 죽어 가는 사람도 10초 만에 살리는 JCU 세계관 공식 전담 치료사가 12/24 합류합니다. 카드를 누르면 유튜브 채널로 이동합니다." data-en="The studio's CEO by day, a genius night-ER doctor by night — the JCU's official physician joins on 12/24 · tap to open the YouTube channel.">낮엔 JD 엔터·JD 시네마 겸대표, 밤엔 야간 응급실 천재 닥터 — 죽어 가는 사람도 10초 만에 살리는 JCU 세계관 공식 전담 치료사가 12/24 합류합니다. 카드를 누르면 유튜브 채널로 이동합니다.</div>
+        <div class="principle-desc" data-kr="매 편 새로운 환자와 인물이 절절한 사연으로 이야기를 끌고 가다가, 마지막에 천재 닥터의 압도적 의학 실력과 팩트 폭행으로 통쾌한 사이다를 날리고 완결되는 옴니버스. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다." data-en="An omnibus: every episode a new patient and a desperate story build the pull, then the genius doctor lands an overwhelming fact-check cider on the way out. Opening 12/24 · tap to open the YouTube channel.">매 편 새로운 환자와 인물이 절절한 사연으로 이야기를 끌고 가다가, 마지막에 천재 닥터의 압도적 의학 실력과 팩트 폭행으로 통쾌한 사이다를 날리고 완결되는 옴니버스. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다.</div>
+      </a>
+      <a class="principle" href="https://www.youtube.com/@미스터리지워진기억" target="_blank" rel="noopener" style="text-decoration:none">
+        <div class="principle-num">금 22:00 · CH 02 · 게스트</div>
+        <div class="principle-title" data-kr="2호 뒤집힌 밤 — 비밀 정보요원 '제이디'" data-en="Ch.2 Flipped Night — Agent JD">2호 뒤집힌 밤 — 비밀 정보요원 '제이디'</div>
+        <div class="principle-desc" data-kr="모든 일급 비밀을 쥔 얼굴 없는 정보요원 '제이디(JD)'가 결계 때문에 벌어진 기이한 사건을 추적하는 미스터리. JCU 전 채널의 사건을 잇는 게스트 채널입니다." data-en="The mystery channel run by the faceless agent JD, who tracks the strange cases the crack leaves behind — the guest channel that ties every JCU incident together.">모든 일급 비밀을 쥔 얼굴 없는 정보요원 '제이디(JD)'가 결계 때문에 벌어진 기이한 사건을 추적하는 미스터리. JCU 전 채널의 사건을 잇는 게스트 채널입니다.</div>
+      </a>
+      <a class="principle" href="https://www.youtube.com/@JDAnimeMusic" target="_blank" rel="noopener" style="text-decoration:none">
+        <div class="principle-num">수 20:00 · 토 20:00 · OST</div>
+        <div class="principle-title" data-kr="@JDAnimeMusic — 세계관 공식 OST · JD-X" data-en="@JDAnimeMusic — official OST · JD-X">@JDAnimeMusic — 세계관 공식 OST · JD-X</div>
+        <div class="principle-desc" data-kr="7개 세계관의 공식 OST와 결계 봉인 주파수를 노래하는 6인조 버추얼 밴드 JD-X 본진. 매주 수 20:00 신곡 MV, 토 20:00 콘서트 영화." data-en="Home of the six-piece virtual band JD-X — the official OST of all seven worlds and the barrier-sealing frequencies. New MV every Wed 20:00, concert film every Sat 20:00.">7개 세계관의 공식 OST와 결계 봉인 주파수를 노래하는 6인조 버추얼 밴드 JD-X 본진. 매주 수 20:00 신곡 MV, 토 20:00 콘서트 영화.</div>
       </a>
     </div>
-    <p class="sec-sub" style="margin-top:12px;font-size:12px" data-kr="※ 1호 「입담 터진 월가의 여신」은 JCU와 100% 독립 운영이며, 10·11·16호 드라마 속 뉴스·라디오 아나운서로만 특별 카메오 출연합니다."
-       data-en="Ch.1 Wall Street Goddess stays fully independent of the JCU and appears only as a special news/radio cameo inside Ch.10, 11 and 16.">※ 1호 「입담 터진 월가의 여신」은 JCU와 100% 독립 운영이며, 10·11·16호 드라마 속 뉴스·라디오 아나운서로만 특별 카메오 출연합니다.</p>
+    <div class="season">
+      <div class="season-head">
+        <div class="season-kicker">JCU · SEASON SYSTEM</div>
+        <div class="season-title" data-kr="JCU 7대 세계관 연재 · 시즌제 공식" data-en="JCU season system — how all seven stories run">JCU 7대 세계관 연재 · 시즌제 공식</div>
+        <div class="season-sub" data-kr="일곱 개 소설 채널이 똑같이 지키는 연재 규칙입니다. 3주 소파트 완결 · 4주차 합본 → 4개월(16주) 대시즌 종결 후 시즌2 돌입." data-en="One rulebook shared by all seven novel channels: a 3-week sub-arc wraps, week 4 re-cuts it — and every 4-month (16-week) season closes its main story before Season 2 begins.">일곱 개 소설 채널이 똑같이 지키는 연재 규칙입니다. 3주 소파트 완결 · 4주차 합본 → 4개월(16주) 대시즌 종결 후 시즌2 돌입.</div>
+      </div>
+      <div class="season-grid">
+        <div class="season-item">
+          <b>01 · LEAD</b>
+          <strong data-kr="고정 주인공" data-en="One fixed lead">고정 주인공</strong>
+          <span data-kr="채널마다 주인공은 바뀌지 않고 시즌이 지나도 계속 이어지며, 그 위로 서사가 차곡차곡 쌓입니다." data-en="A channel's lead never changes — season after season the same character and the story keeps stacking up.">채널마다 주인공은 바뀌지 않고 시즌이 지나도 계속 이어지며, 그 위로 서사가 차곡차곡 쌓입니다.</span>
+        </div>
+        <div class="season-item">
+          <b>02 · 2 : 8</b>
+          <strong data-kr="고구마 2 : 사이다 8" data-en="2 frustration : 8 payback">고구마 2 : 사이다 8</strong>
+          <span data-kr="답답한 고구마 구간은 20% 이하로 짧게, 통쾌한 사이다·반격은 80% 이상으로 채웁니다." data-en="Keep the frustrating build-up at 20% or less and fill 80% or more with the cathartic counterattack.">답답한 고구마 구간은 20% 이하로 짧게, 통쾌한 사이다·반격은 80% 이상으로 채웁니다.</span>
+        </div>
+        <div class="season-item">
+          <b>03 · 3 + 1</b>
+          <strong data-kr="3주 소파트 완결 (+ 4주차 1~3화 합본)" data-en="3-week sub-arc (+ week 4 omnibus)">3주 소파트 완결 (+ 4주차 1~3화 합본)</strong>
+          <span data-kr="1~3화로 소파트 1편을 깔끔하게 완결하고, 4주차에는 1~3화 합본으로 정주행을 돕습니다." data-en="Episodes 1–3 close one sub-arc cleanly, and week 4 bundles episodes 1–3 so new viewers can binge straight through.">1~3화로 소파트 1편을 깔끔하게 완결하고, 4주차에는 1~3화 합본으로 정주행을 돕습니다.</span>
+        </div>
+        <div class="season-item">
+          <b>04 · SEASON</b>
+          <strong data-kr="4개월(16주) 대시즌" data-en="4-month (16-week) season">4개월(16주) 대시즌</strong>
+          <span data-kr="소파트 4개 = 본편 12화. 4개월마다 큰 메인 스토리가 대단원으로 종결되고, 곧바로 새 시즌(시즌2)이 이어집니다." data-en="Four sub-arcs = 12 episodes; every four months the main story reaches its finale and the next season (Season 2) starts right away.">소파트 4개 = 본편 12화. 4개월마다 큰 메인 스토리가 대단원으로 종결되고, 곧바로 새 시즌(시즌2)이 이어집니다.</span>
+        </div>
+      </div>
+      <div class="season-rail">
+        <i data-kr="1~3주 · 소파트① 3화 완결" data-en="Wk 1–3 · arc ① wraps in 3 eps">1~3주 · 소파트① 3화 완결</i><em>▸</em>
+        <i data-kr="4주차 · 1~3화 합본" data-en="Wk 4 · 1–3 omnibus">4주차 · 1~3화 합본</i><em>▸</em>
+        <i data-kr="5~12주 · 소파트②③" data-en="Wk 5–12 · arcs ②③">5~12주 · 소파트②③</i><em>▸</em>
+        <i class="end" data-kr="13~16주 · 소파트④ 대단원 → 시즌2" data-en="Wk 13–16 · arc ④ finale → Season 2">13~16주 · 소파트④ 대단원 → 시즌2</i>
+      </div>
+    </div>
+    <p class="sec-sub" style="margin-top:12px;font-size:12px" data-kr="※ 2호 「뒤집힌 밤」은 결계 사건을 추적하는 게스트 채널, 13호 「JD 시네마」는 일곱 세계관을 매일 18:00에 소개하는 총괄 허브입니다. 1호 「입담 터진 월가의 여신」은 JCU와 100% 독립 운영이며, 10·11·16호 드라마 속 뉴스·라디오 아나운서로만 특별 카메오 출연합니다."
+       data-en="※ Ch.2 Flipped Night is the guest channel tracking the crack; Ch.13 JD Cinema is the hub that introduces all seven worlds daily at 18:00. Ch.1 Wall Street Goddess stays fully independent of the JCU and appears only as a special news/radio cameo inside Ch.10, 11 and 16.">※ 2호 「뒤집힌 밤」은 결계 사건을 추적하는 게스트 채널, 13호 「JD 시네마」는 일곱 세계관을 매일 18:00에 소개하는 총괄 허브입니다. 1호 「입담 터진 월가의 여신」은 JCU와 100% 독립 운영이며, 10·11·16호 드라마 속 뉴스·라디오 아나운서로만 특별 카메오 출연합니다.</p>
   </section>
 
   <section id="jcu-map">
@@ -342,6 +425,8 @@
     </div>
 
     <div class="jcumap-extra">
+      <span class="jcumap-chip" data-kr="🌌 일곱 개의 이야기 — 12호 무협 · 16호 타임루프 · 11호 JD-X · 9호 학원로코 · 10호 액션 + 12/24 히어로·닥터" data-en="🌌 Seven stories — Ch.12 wuxia · Ch.16 time loop · Ch.11 JD-X · Ch.9 rom-com · Ch.10 action + Hero & Doctor on 12/24">🌌 일곱 개의 이야기 — 12호 무협 · 16호 타임루프 · 11호 JD-X · 9호 학원로코 · 10호 액션 + 12/24 히어로·닥터</span>
+      <span class="jcumap-chip" data-kr="🗓️ 연재 공식 — 3주 소파트 완결 · 4주차 1~3화 합본 · 4개월(16주) 시즌제" data-en="🗓️ How it runs — 3-week sub-arc · week 4 omnibus · 4-month (16-week) seasons">🗓️ 연재 공식 — 3주 소파트 완결 · 4주차 1~3화 합본 · 4개월(16주) 시즌제</span>
       <span class="jcumap-chip" data-kr="🎬 총괄 안내 — 13호 JD 시네마(한겸 대표) × 총괄 JD(시청자 소통) · 매일 저녁 6시" data-en="🎬 Hosted by Ch.13 JD Cinema (CEO Han-gyeom) × JD — every day at 18:00 KST">🎬 총괄 안내 — 13호 JD 시네마(한겸 대표) × 총괄 JD(시청자 소통) · 매일 저녁 6시</span>
       <span class="jcumap-chip" data-kr="🍿 꿀잼 포인트 — ① 남자 주인공 라인 ② 여자 주인공 공조 ③ 거대 흑막 3단 지부" data-en="🍿 Three payoffs — ① the male leads' line ② the female leads' teamwork ③ the villain's three-tier branch">🍿 꿀잼 포인트 — ① 남자 주인공 라인 ② 여자 주인공 공조 ③ 거대 흑막 3단 지부</span>
     </div>
@@ -404,7 +489,12 @@
          data-en="A six-piece 3:3 virtual K-POP band. A new-song MV every Wednesday 20:00 KST and a concert film every Saturday 20:00 KST on @JDAnimeMusic (KR), @JDXDramaUS and @JDXDramaJP — Korean original audio with local subtitles. Lyrics &amp; music by Gyeomdung-i, sung by JD-X.">3:3 혼성 6인조 버추얼 K-POP 밴드. 매주 수요일 20:00(KST) 신곡 MV, 토요일 20:00(KST) 콘서트 영화를 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 한국어 원음 + 현지 자막으로 동시 공개합니다. 작사·작곡 겸둥이 · 노래 JD-X.</p>
     </div>
     <div style="border-radius:16px;overflow:hidden;border:1px solid rgba(214,178,101,.4);box-shadow:0 16px 36px rgba(0,0,0,.5)">
-      <img src="posters/jdx-six.jpg" alt="JD 엔터테인먼트·JD 시네마 대표 겸대표와 JD-X 6인조" loading="lazy" decoding="async" style="display:block;width:100%;height:auto">
+      <img src="posters/jdx-six.jpg" width="1600" height="900" alt="JD-X 6인조 — 공식 공연복(여 올아이트·남 올밸백)으로 5만 석 스타디움 무대에 선 뒤로 모습" loading="lazy" decoding="async" style="display:block;width:100%;height:auto">
+    </div>
+    <div class="jcumap-extra" style="margin-top:12px">
+      <span class="jcumap-chip" data-kr="① 평소 — 연습실 사복" data-en="① Off stage — practice-room casual">① 평소 — 연습실 사복</span>
+      <span class="jcumap-chip" data-kr="② 콘서트 무대 — 공식 공연복(여 올아이트 · 남 올밸백)" data-en="② On stage — official outfit (women all-white, men all-black)">② 콘서트 무대 — 공식 공연복(여 올아이트 · 남 올밸백)</span>
+      <span class="jcumap-chip" data-kr="③ 결계 현장 — 순간이동 변신, 전용 결계 전투복(여 화이트×골드 · 남 밸백×실버)" data-en="③ Barrier site — teleport transformation into the combat suit (women white×gold, men black×silver)">③ 결계 현장 — 순간이동 변신, 전용 결계 전투복(여 화이트×골드 · 남 밸백×실버)</span>
     </div>
     <div class="principles" style="margin-top:14px">
       <div class="principle">
@@ -449,7 +539,7 @@
   <section id="about">
     <div class="sec-head">
       <div class="sec-kicker">THE STUDIO</div>
-      <h2 data-kr="하나의 스튜디오, 17개의 세계" data-en="One studio, seventeen worlds">하나의 스튜디오, 17개의 세계</h2>
+      <h2 data-kr="하나의 스튜디오, 26개 채널 · 7개 JCU 세계관" data-en="One studio, 26 channels, seven JCU worlds">하나의 스튜디오, 26개 채널 · 7개 JCU 세계관</h2>
     </div>
     <div class="principles">
       <div class="principle">
@@ -581,18 +671,18 @@ const CH = [
   {no:8,  id:"8ho",  c:"#c9a227", url:YT+"@수요스페셜역사의결정", name:{kr:"수요 스페셜 : 역사의 결정적 순간",en:"History's Decisive Moment"}, genre:{kr:"역사 다큐",en:"HISTORY"}, tag:"HISTORY",
    time:{kr:"수 19:30 · 19:45 쇼츠",en:"Wed 19:30 · 19:45 short"},
    desc:{kr:"세계를 바꾼 하루를 지도와 3D 그래픽으로 복원한 역사 다큐.",en:"The single day that changed the world, rebuilt in 3D."}},
-  {no:9,  id:"9ho",  c:"#ff6fae", url:YT+"@일요로맨스극장", name:{kr:"달콤한 로맨스 소설 극장",en:"Sweet Romance Audio Novel"}, genre:{kr:"창작 단편소설 · 로맨스",en:"AUDIO NOVEL · ROMANCE"}, tag:"ROMANCE NOVEL",
+  {no:9,  id:"9ho",  c:"#ff6fae", url:YT+"@일요로맨스극장", name:{kr:"달콤한 로맨스 소설 극장",en:"Sweet Romance Audio Novel"}, genre:{kr:"JCU · 학원 액션 로코",en:"JCU · SCHOOL ROM-COM"}, tag:"ROMANCE NOVEL",
    time:{kr:"일 21:00 · 21:15 쇼츠",en:"Sun 21:00 · 21:15 short"},
-   desc:{kr:"귀로 듣고 눈으로 보는 100% 창작 순정 단편소설 · 오디오 소설. 4편이 모이면 1시간 수면 합본.",en:"Original romance audio short novels — four episodes make a one-hour sleep binge."}},
-  {no:10, id:"10ho", c:"#ff4d4d", url:YT+"@토요액션극장", name:{kr:"사이다 응징 액션 소설 극장",en:"Cider Action Audio Novel"}, genre:{kr:"창작 단편소설 · 액션",en:"AUDIO NOVEL · ACTION"}, tag:"ACTION NOVEL",
+   desc:{kr:"같은 동네 학교 앞 분식집을 무대로 한 청춘 학원 액션 로코. JD-X 찐광팬 세희의 덕질과 음악실에서 새어 나온 세계관의 비밀이 엉뚱한 열애설이 됩니다. 3주 소파트 완결 · 4주차 1~3화 합본.",en:"Youth school action rom-com at the snack bar by the school in the same neighbourhood — a JD-X superfan's fandom and a music-room secret become a wild dating rumour. 3-week sub-arc, week 4 omnibus."}},
+  {no:10, id:"10ho", c:"#ff4d4d", url:YT+"@토요액션극장", name:{kr:"사이다 응징 액션 소설 극장",en:"Cider Action Audio Novel"}, genre:{kr:"JCU · 사이다 액션",en:"JCU · CIDER ACTION"}, tag:"ACTION NOVEL",
    time:{kr:"토 22:00 · 22:15 쇼츠",en:"Sat 22:00 · 22:15 short"},
-   desc:{kr:"숨긴 정체, 사이다 참교육. 고구마 0% 통쾌 액션 창작 단편소설 · 오디오 소설.",en:"Hidden identity, zero frustration — revenge action audio short novels."}},
+   desc:{kr:"같은 동네의 건달 보스와 열혈 여검사가 결계 균열로 돈을 버는 지하세력과 거대 흑막 태강그룹을 주먹과 법으로 응징하는 사이다 액션. 3주 소파트 완결 · 4주차 1~3화 합본.",en:"A neighbourhood boss and a hot-blooded swordswoman punish the underworld and the Taegang Group cashing in on the crack — 9·16 neighbours. 3-week sub-arc, week 4 omnibus."}},
   {no:11, id:"11ho", c:"#ffb056", url:YT+"@jdx-night", name:{kr:"JD-X : 밤의 주파수",en:"JD-X : Night Frequency"}, genre:{kr:"JCU · JD-X 사운드 가디언",en:"JCU · JD-X SOUND GUARDIAN"}, tag:"JD-X DRAMA",
    time:{kr:"일 17:00 · 17:15 쇼츠",en:"Sun 17:00 · 17:15 short"},
-   desc:{kr:"낮에는 고척돔 톱 아이돌, 밤에는 카이×미아 단둘이 노래 주파수로 도시의 결계를 봉인하는 사운드 가디언 — JCU 5부작의 결계 수호 허브.",en:"Top idols at Gocheok Dome by day; at night Kai and Mia alone seal the city's barrier with song frequencies — the guardian hub of the JCU."}},
-  {no:12, id:"12ho", c:"#7ee081", url:YT+"@목요판타지극장", name:{kr:"먼치킨 무협 판타지소설",en:"Munchkin Wuxia Fantasy Novel"}, genre:{kr:"창작 단편소설 · 무협",en:"AUDIO NOVEL · WUXIA"}, tag:"WUXIA NOVEL",
+   desc:{kr:"낮에는 고척돔 톱 아이돌(공식 공연복 · 여 올화이트·남 올밸백), 밤에는 결계 현장으로 순간이동해 전용 결계 전투복으로 변신 — 카이×미아가 노래 주파수로 도시의 결계를 봉인하는 JCU 7대 세계관의 결계 수호 허브. 3주 소파트 완결 · 4개월 시즌제.",en:"Top idols at Gocheok Dome by day in the official stage outfits; at night they teleport to a barrier site in a dedicated combat suit — Kai × Mia seal the city with song frequencies, the guardian hub of the JCU's seven worlds. 3-week sub-arcs, 4-month seasons."}},
+  {no:12, id:"12ho", c:"#7ee081", url:YT+"@목요판타지극장", name:{kr:"먼치킨 무협 판타지소설",en:"Munchkin Wuxia Fantasy Novel"}, genre:{kr:"JCU · 먼치킨 무협",en:"JCU · MUNCHKIN WUXIA"}, tag:"WUXIA NOVEL",
    time:{kr:"목 21:00 · 21:15 쇼츠",en:"Thu 21:00 · 21:15 short"},
-   desc:{kr:"무협·회귀·먼치킨. 천하제일 고수가 동네 한량으로 숨어 사는 창작 무협 단편소설.",en:"Wuxia, regression and the hidden strongest — Thursday audio short novels."}},
+   desc:{kr:"불로의 영물 열매를 먹은 절대고수가 지게꾼 행세로 망해 가던 무림맹을 되살리는 먼치킨 사이다 무협 — 천 년 전 음공으로 세운 고대 결계의 기원. 3주 소파트 완결 · 4주차 1~3화 합본.",en:"An ageless master hides as a porter to rebuild a crumbling clan — munchkin cider wuxia and the origin of the ancient barrier. 3-week sub-arc, week 4 omnibus."}},
   {no:13, id:"13ho", c:"#c8a5ff", url:YT+"@JD시네마", name:{kr:"JD 시네마",en:"JD Cinema"}, genre:{kr:"1상영관 메인 로비",en:"MAIN LOBBY"}, tag:"GLOBAL",
    time:{kr:"매일 18:00 · 오늘의 편성표",en:"Daily 18:00 · Lineup"},
    desc:{kr:"26개 채널의 공식 예고편과 매일 18:00 편성표 쇼츠로 시청자를 모으는 스튜디오의 얼굴.",en:"The official trailer house for all 26 channels — daily 18:00 lineup hub."}},
@@ -602,9 +692,9 @@ const CH = [
   {no:15, id:"15ho", c:"#8f9bff", url:YT+"@수면시네마", name:{kr:"Sleep Cinema",en:"Sleep Cinema"}, genre:{kr:"ENGLISH SLEEP ASMR",en:"ENGLISH SLEEP ASMR"}, tag:"SLEEP · EN",
    time:{kr:"매일 11:00 KST · 21:00 EST",en:"Daily 11:00 KST · 21:00 EST"},
    desc:{kr:"Lights off, three minutes, asleep — English ambient sleep cinema timed for US nights.",en:"Lights off, three minutes, asleep — English ambient sleep cinema timed for US nights."}},
-  {no:16, id:"16ho", c:"#f0c460", url:YT+"@금요타임슬립극장", name:{kr:"먼치킨 타임슬립 소설 극장",en:"Munchkin Time-Slip Novel"}, genre:{kr:"창작 단편소설 · 타임슬립",en:"AUDIO NOVEL · TIME-SLIP"}, tag:"TIME-SLIP NOVEL",
+  {no:16, id:"16ho", c:"#f0c460", url:YT+"@금요타임슬립극장", name:{kr:"먼치킨 타임슬립 소설 극장",en:"Munchkin Time-Slip Novel"}, genre:{kr:"JCU · 타임슬립",en:"JCU · TIME-SLIP"}, tag:"TIME-SLIP NOVEL",
    time:{kr:"금 20:00 · 20:15 쇼츠",en:"Fri 20:00 · 20:15 short"},
-   desc:{kr:"1636년 병자호란 한복판에 떨어진 현대 특전사 — 창작 타임슬립 단편소설 · 오디오 소설.",en:"A modern soldier lands in 1636 — original time-slip audio short novels."}},
+   desc:{kr:"오늘 아침 7시 서울에서 터진 결계 균열이 매일 되감기는 타임루프의 최전선. 재벌 한량 남주(9호 한준의 친형) × 열혈 여기자가 그날을 다시 삽니다. 3주 소파트 완결 · 4주차 1~3화 합본.",en:"The crack over Seoul at 7 a.m. becomes a daily time loop — a chaebol heir (Ch.9's brother) and a reporter live it again. 3-week sub-arc, week 4 omnibus."}},
   {no:17, id:"17ho", c:"#5fd6c8", url:YT+"@수요스페셜인체와뇌의", name:{kr:"수요 스페셜 : 인체와 뇌의 비밀",en:"Secrets of the Body and the Brain"}, genre:{kr:"인체 · 뇌과학",en:"BODY & BRAIN"}, tag:"BODY & BRAIN",
    time:{kr:"수 20:30 · 20:45 쇼츠",en:"Wed 20:30 · 20:45 short"},
    desc:{kr:"사흘 밤을 새우면 몸에서 가장 먼저 배신하는 장기는? 면역·뉴런·호르몬을 캐릭터로 세워 풀어내는 몸속 전쟁 드라마.",en:"Three nights awake — which organ betrays you first? Immunity, neurons and hormones as an inside war."}},
@@ -622,10 +712,10 @@ const CH = [
    desc:{kr:"JD-X 8분 콘서트 영화를 한국어 원음 + 영어 자막으로. 35mm 느와르 다큐 인터뷰와 5만 석 스타디움 라이브 3곡.",en:"The JD-X 8-minute concert film — Korean original with English subtitles, 35mm noir interviews and a three-song stadium live."}},
   {no:"G2", id:"in2", global:true, converted:true, c:"#ffc63c", url:YT+"@jcu-hero", name:{kr:"⚡ JCU : 배달 히어로",en:"⚡ JCU : Delivery Hero"}, genre:{kr:"JCU · 차기 히어로 대문 (구 인도 2호)",en:"JCU · NEXT HERO GATEWAY (ex-India Ch.2)"}, tag:"COMING SOON · 12/24",
    time:{kr:"12/24 오픈 예정 · KST",en:"Opens 12/24 · KST"},
-   desc:{kr:"구 인도 2호 「रहस्य की दुनिया」를 JCU 차기 히어로 대문 채널로 전환했습니다. 기존 인도어 영상은 비공개로 정리했고, 12/24 오픈 예정입니다. 낮엔 분식집 배달부, 밤엔 3초 컷 S급 히어로.",en:"The former India Ch.2 channel (रहस्य की दुनिया) is now the JCU next-hero gateway. Earlier Hindi uploads are set to private; opening 12/24 — a snack-bar delivery rider by day, a three-second S-Class hero by night."}},
+   desc:{kr:"구 인도 2호를 전환한 차기 히어로 대문. 변신 전에는 능력이 전혀 없는 완전 평범한 분식집 배달부이고, 변신해야만 S급 히어로 능력이 생기는 JCU 코믹 히어로 — 12/24 오픈 예정입니다.",en:"The next-hero gateway (ex-India Ch.2): an ordinary snack-bar delivery rider with zero powers before the transformation — only the transformation unlocks S-Class abilities. Opens 12/24."}},
   {no:"G3", id:"es3", global:true, converted:true, c:"#5fd3ff", url:YT+"@jcu-doctor", name:{kr:"🩺 JCU : 천재 닥터",en:"🩺 JCU : Genius Doctor"}, genre:{kr:"JCU · 차기 의학 사이다 대문 (구 스페인어 3호)",en:"JCU · NEXT MEDICAL CIDER GATEWAY (ex-Spanish Ch.3)"}, tag:"COMING SOON · 12/24",
    time:{kr:"12/24 오픈 예정 · KST",en:"Opens 12/24 · KST"},
-   desc:{kr:"구 스페인어 3호 「EL CUERPO INVISIBLE」 자리를 JCU 차기 의학 사이다 대문으로 전환했습니다. 낮엔 JD 엔터·JD 시네마 겸대표, 밤엔 야간 응급실 천재 닥터 — 12/24 오픈 예정입니다.",en:"The former Spanish Ch.3 slot now hosts the JCU medical-cider gateway: the studio's CEO by day, a genius night-ER doctor by night. Opens 12/24."}},
+   desc:{kr:"매 편 새로운 환자와 인물이 절절한 사연으로 이야기를 끌고 가다가, 마지막에 천재 닥터의 압도적 의학 실력과 팩트 폭행으로 통쾌한 사이다를 날리고 완결되는 옴니버스. 구 스페인어 3호 자리의 차기 의학 사이다 대문으로 12/24 오픈 예정입니다.",en:"Every episode a new patient and a desperate story build the pull, then the genius doctor lands an overwhelming fact-check cider — an omnibus on the medical-cider gateway (ex-Spanish Ch.3). Opens 12/24."}},
   {no:"G4", id:"jp4", global:true, c:"#ff6b81", url:YT+"@JDXDramaJP", name:{kr:"🇯🇵 JD-X Drama JP",en:"🇯🇵 JD-X Drama JP"}, genre:{kr:"JAPAN · JD-X 콘서트 영화",en:"JAPAN · K-POP CONCERT FILM"}, tag:"GLOBAL · JP",
    time:{kr:"토 20:00 콘서트 영화 · 수 20:00 신곡 MV (KST)",en:"Sat 20:00 concert film · Wed 20:00 new MV (KST)"},
    desc:{kr:"JD-Xの8分コンサート映画を韓国語オリジナル音声＋日本語字幕で。35mmノワールのインタビューと5万人スタジアムの3曲ライブ。",en:"The JD-X 8-minute concert film — Korean original with Japanese subtitles, 35mm noir interviews and a three-song stadium live."}},
