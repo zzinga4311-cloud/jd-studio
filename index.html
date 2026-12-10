@@ -278,7 +278,7 @@
     </h1>
     <a class="hero-banner" href="#jdx" aria-label="JD-X 공식 공연복 무대 — 아래 JD-X 섹션으로 이동">
       <span class="hb-badge">JD-X · 2026 WORLD TOUR</span>
-      <img src="posters/hero-jdx.jpg" width="1672" height="941" fetchpriority="high" decoding="async"
+      <img src="posters/hero-jdx.jpg?v=20261211" width="1672" height="941" fetchpriority="high" decoding="async"
            alt="JD-X 6인조 — 공식 공연복(여 올화이트·남 올블랙)으로 5만 석 스타디움 무대에 선 모습">
       <span class="hb-cap">
         <span class="hb-kicker" data-kr="JD ENTERTAINMENT · JD-X 공식 공연복" data-en="JD ENTERTAINMENT · JD-X OFFICIAL STAGE OUTFIT">JD ENTERTAINMENT · JD-X 공식 공연복</span>
@@ -489,7 +489,7 @@
          data-en="A six-piece 3:3 virtual K-POP band. A new-song MV every Wednesday 20:00 KST and a concert film every Saturday 20:00 KST on @JDAnimeMusic (KR), @JDXDramaUS and @JDXDramaJP — Korean original audio with local subtitles. Lyrics &amp; music by Gyeomdung-i, sung by JD-X.">3:3 혼성 6인조 버추얼 K-POP 밴드. 매주 수요일 20:00(KST) 신곡 MV, 토요일 20:00(KST) 콘서트 영화를 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 한국어 원음 + 현지 자막으로 동시 공개합니다. 작사·작곡 겸둥이 · 노래 JD-X.</p>
     </div>
     <div style="border-radius:16px;overflow:hidden;border:1px solid rgba(214,178,101,.4);box-shadow:0 16px 36px rgba(0,0,0,.5)">
-      <img src="posters/jdx-six.jpg" width="1600" height="900" alt="JD-X 6인조 — 공식 공연복(여 올화이트·남 올블랙)으로 5만 석 스타디움 무대에 선 여섯 명의 뒷모습" loading="lazy" decoding="async" style="display:block;width:100%;height:auto">
+      <img src="posters/jdx-six.jpg?v=20261211" width="1600" height="900" alt="JD-X 6인조 — 공식 공연복(여 올화이트·남 올블랙)으로 5만 석 스타디움 무대에 선 여섯 명의 뒷모습" loading="lazy" decoding="async" style="display:block;width:100%;height:auto">
     </div>
     <div class="jcumap-extra" style="margin-top:12px">
       <span class="jcumap-chip" data-kr="① 평소 — 연습실 사복" data-en="① Off stage — practice-room casual">① 평소 — 연습실 사복</span>
@@ -822,7 +822,7 @@ function renderWall() {
     const num = c.bonus ? (c.id === "lab" ? "LAB" : "RACE") : (c.converted ? "JCU" : (c.global ? c.no : String(c.no).padStart(2,"0") + "호"));
     return `
       <a class="novel-card" href="${c.url}" target="_blank" rel="noopener" title="${c.name[LANG]}">
-        <img src="posters/ch-${c.id}.jpg" alt="${c.name[LANG]}" loading="lazy" decoding="async">
+        <img src="posters/ch-${c.id}.jpg?v=20261211" alt="${c.name[LANG]}" loading="lazy" decoding="async">
         <div class="novel-cap">${num} · ${c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"")}</div>
       </a>`;
   }).join("");
