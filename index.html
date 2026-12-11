@@ -233,6 +233,53 @@
     border:1px solid var(--border);border-radius:999px;padding:6px 12px;line-height:1.5}
   .jcumap-link{display:inline-flex;margin-top:12px;font-size:12px;font-weight:800;color:var(--gold);text-decoration:none}
   .jcumap-link:hover{text-decoration:underline}
+  /* ── JCU 서울 골목 공식 지도 · 8대 장르 · 결계 아크 (2026-12-12) ── */
+  .jcu-lead{margin-top:8px;font-size:clamp(13.5px,2.4vw,16px);font-weight:800;letter-spacing:-.02em;
+    color:var(--gold-hi);line-height:1.55;max-width:840px}
+  .jcu-credit{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px;font-size:11.5px;
+    font-weight:700;letter-spacing:.03em;color:var(--muted)}
+  .jcu-credit i{font-style:normal;color:rgba(214,178,101,.55)}
+  .alley-frame{position:relative;display:block;margin-top:14px;border-radius:18px;overflow:hidden;
+    border:1px solid rgba(214,178,101,.34);background:#0a0b11;cursor:zoom-in;
+    box-shadow:0 22px 50px rgba(0,0,0,.55);transition:border-color .2s ease,transform .2s ease}
+  .alley-frame:hover{border-color:rgba(214,178,101,.62);transform:translateY(-2px)}
+  .alley-frame img{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:cover}
+  .alley-grid-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:20px 0 9px;
+    padding-bottom:7px;border-bottom:1px solid var(--border)}
+  .alley-grid-head b{font-size:15px;font-weight:800;letter-spacing:-.01em;color:var(--gold)}
+  .alley-grid-head span{font-size:11.5px;color:var(--muted);line-height:1.5}
+  .alley-grid{display:grid;grid-template-columns:1fr;gap:10px}
+  @media(min-width:620px){.alley-grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1000px){.alley-grid{grid-template-columns:repeat(4,1fr)}}
+  .alley-card{position:relative;display:block;text-decoration:none;padding:13px 15px 14px;border-radius:14px;
+    border:1px solid var(--border);border-top:2px solid var(--c,var(--gold));
+    background:linear-gradient(170deg,rgba(255,255,255,.045),rgba(8,9,13,.6));
+    transition:border-color .18s ease,transform .18s ease}
+  a.alley-card:hover{border-color:rgba(214,178,101,.5);transform:translateY(-2px)}
+  .alley-when{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:10.5px;
+    font-weight:800;letter-spacing:.08em;color:var(--c,var(--gold))}
+  .alley-beat{font-size:10px;font-weight:700;letter-spacing:.02em;color:var(--muted);
+    background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:999px;padding:2px 7px}
+  .alley-name{display:flex;align-items:center;gap:6px;margin:7px 0 5px;font-size:14.5px;font-weight:800;
+    letter-spacing:-.02em;line-height:1.3}
+  .alley-genre{display:inline-block;font-size:11px;font-weight:800;color:#08090d;border-radius:6px;
+    padding:2px 7px;background:var(--c,var(--gold))}
+  .alley-desc{font-size:12px;color:var(--muted);line-height:1.66;margin-top:8px}
+  .alley-place{display:block;margin-top:9px;font-size:11.5px;font-weight:800;color:var(--gold);line-height:1.45}
+  .alley-soon{display:inline-block;margin-top:8px;font-size:10.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--c,var(--gold));border:1px dashed var(--c,var(--gold));border-radius:999px;padding:3px 9px}
+  .arc{margin-top:18px;border:1px solid rgba(214,178,101,.32);border-radius:18px;overflow:hidden;
+    background:linear-gradient(165deg,rgba(214,178,101,.10),rgba(8,9,13,.74) 46%)}
+  .arc-head{padding:16px 18px 12px}
+  .arc-title{font-size:clamp(15px,2.8vw,19px);font-weight:800;letter-spacing:-.02em;margin-top:5px;line-height:1.4}
+  .arc-sub{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.68}
+  .arc-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--border)}
+  @media(min-width:640px){.arc-grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1000px){.arc-grid{grid-template-columns:repeat(4,1fr)}}
+  .arc-item{background:rgba(10,11,16,.76);padding:14px 15px}
+  .arc-item b{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--gold);margin-bottom:5px}
+  .arc-item strong{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.01em;line-height:1.34;margin-bottom:4px}
+  .arc-item span{display:block;font-size:12px;color:var(--muted);line-height:1.64}
 
   /* ── JCU 7대 세계관 연재 · 시즌제 공식 ── */
   .season{margin-top:18px;border:1px solid rgba(214,178,101,.32);border-radius:18px;overflow:hidden;
@@ -366,15 +413,20 @@
         <div class="principle-desc" data-kr="결계 균열로 돈을 버는 지하세력과 거대 흑막 태강그룹을 주먹과 법으로 응징하는 동네 형님 × 열혈 여검사. 9·16호와 같은 동네에 사는 JCU 주민입니다. 4주 소파트 완결(1~3화 + 4주차 몰아보기 합본)." data-en="A neighbourhood boss and a hot-blooded swordswoman punish the underworld and the Taegang Group cashing in on the crack — neighbours of Ch.9 and Ch.16. 4-week sub-arc, week 4 binge cut.">결계 균열로 돈을 버는 지하세력과 거대 흑막 태강그룹을 주먹과 법으로 응징하는 동네 형님 × 열혈 여검사. 9·16호와 같은 동네에 사는 JCU 주민입니다. 4주 소파트 완결(1~3화 + 4주차 몰아보기 합본).</div>
       </a>
       <a class="principle" href="https://www.youtube.com/@jcu-hero" target="_blank" rel="noopener" style="text-decoration:none;background:repeating-linear-gradient(135deg,rgba(214,178,101,.10),rgba(214,178,101,.10) 10px,rgba(8,9,13,.60) 10px,rgba(8,9,13,.60) 20px)">
-        <div class="principle-num">COMING SOON · JCU · 12/24 OPEN</div>
+        <div class="principle-num">화 21:00 · 코믹액션극 · 12/24 오픈</div>
         <div class="principle-title" data-kr="JCU : 배달 히어로" data-en="JCU : Delivery Hero">JCU : 배달 히어로</div>
         <div class="principle-desc" data-kr="변신 전엔 능력이 전혀 없는 평범한 분식집 배달부 — 변신해야만 S급 히어로 능력이 터지는 코믹 히어로. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다." data-en="An ordinary snack-bar delivery rider with zero powers — only the transformation unlocks his S-Class abilities. Comic hero, opening 12/24 · tap to open the YouTube channel.">변신 전엔 능력이 전혀 없는 평범한 분식집 배달부 — 변신해야만 S급 히어로 능력이 터지는 코믹 히어로. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다.</div>
       </a>
       <a class="principle" href="https://www.youtube.com/@jcu-doctor" target="_blank" rel="noopener" style="text-decoration:none;background:repeating-linear-gradient(135deg,rgba(95,211,255,.10),rgba(95,211,255,.10) 10px,rgba(8,9,13,.60) 10px,rgba(8,9,13,.60) 20px)">
-        <div class="principle-num" data-kr="COMING SOON · JCU · 12/24 OPEN | 천재 닥터 합류 예정" data-en="COMING SOON · JCU · 12/24 OPEN | Genius Doctor joins">COMING SOON · JCU · 12/24 OPEN | 천재 닥터 합류 예정</div>
+        <div class="principle-num" data-kr="월 20:00 · 의학통쾌극 · 12/24 오픈" data-en="MON 20:00 · MEDICAL CIDER · OPENS 12/24">월 20:00 · 의학통쾌극 · 12/24 오픈</div>
         <div class="principle-title" data-kr="JCU : 천재 닥터" data-en="JCU : Genius Doctor">JCU : 천재 닥터</div>
         <div class="principle-desc" data-kr="매 편 새로운 환자와 인물이 절절한 사연으로 이야기를 끌고 가다가, 마지막에 천재 닥터의 압도적 의학 실력과 팩트 폭행으로 통쾌한 사이다를 날리고 완결되는 옴니버스. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다." data-en="An omnibus: every episode a new patient and a desperate story build the pull, then the genius doctor lands an overwhelming fact-check cider on the way out. Opening 12/24 · tap to open the YouTube channel.">매 편 새로운 환자와 인물이 절절한 사연으로 이야기를 끌고 가다가, 마지막에 천재 닥터의 압도적 의학 실력과 팩트 폭행으로 통쾌한 사이다를 날리고 완결되는 옴니버스. 12/24 오픈 예정 · 카드를 누르면 유튜브 채널로 이동합니다.</div>
       </a>
+      <div class="principle" style="background:repeating-linear-gradient(135deg,rgba(169,133,224,.10),rgba(169,133,224,.10) 10px,rgba(8,9,13,.60) 10px,rgba(8,9,13,.60) 20px)">
+        <div class="principle-num" data-kr="목 19:30 · 스릴 먼치킨 · JCU 8번째" data-en="THU 19:30 · THRILL MUNCHKIN · THE 8TH WORLD">목 19:30 · 스릴 먼치킨 · JCU 8번째</div>
+        <div class="principle-title" data-kr="JCU : 헌터 각성" data-en="JCU : Hunter Awakening">JCU : 헌터 각성</div>
+        <div class="principle-desc" data-kr="던전 보스방에서 배신당한 F급 짐꾼 23세 강도윤이 결계 균열로 각성하는 스릴 먼치킨. 옥탑방 위·아래 층에 배달 히어로 박만복, 옛 동네 친구이자 비밀 S급 헌터 JD-X 하린이 있습니다. 채널 오픈 준비 중입니다." data-en="A 23-year-old F-rank porter betrayed in a boss room awakens through the crack — thrill munchkin, with Delivery Hero Man-bok one floor up and secret S-rank hunter Harin of JD-X next door. Channel opening soon.">던전 보스방에서 배신당한 F급 짐꾼 23세 강도윤이 결계 균열로 각성하는 스릴 먼치킨. 옥탑방 위·아래 층에 배달 히어로 박만복, 옛 동네 친구이자 비밀 S급 헌터 JD-X 하린이 있습니다. 채널 오픈 준비 중입니다.</div>
+      </div>
       <a class="principle" href="https://www.youtube.com/@미스터리지워진기억" target="_blank" rel="noopener" style="text-decoration:none">
         <div class="principle-num">금 22:00 · CH 02 · 게스트</div>
         <div class="principle-title" data-kr="2호 뒤집힌 밤 — 비밀 정보요원 '제이디'" data-en="Ch.2 Flipped Night — Agent JD">2호 뒤집힌 밤 — 비밀 정보요원 '제이디'</div>
@@ -427,14 +479,131 @@
 
   <section id="jcu-map">
     <div class="sec-head">
-      <div class="sec-kicker">JCU · WORLD MAP</div>
-      <h2 data-kr="JCU 통합 세계관 연결도 — 별도 이야기지만 같은 세계관" data-en="JCU World Map — separate stories, one universe">JCU 통합 세계관 연결도 — 별도 이야기지만 같은 세계관</h2>
-      <p class="sec-sub" data-kr="천 년 전 무림에서 금이 간 '결계' 하나가 오늘 서울에서 터지고, 그 균열을 둘러싼 주인공들은 같은 동네에 살고 있습니다. 채널마다 따로 봐도 완결되지만, 순서대로 보면 연결이 보입니다. 연결도를 누르면 크게 볼 수 있습니다."
-         data-en="One cracked 'barrier' from a thousand-year-old martial world erupts in Seoul today — and every hero around that crack lives in the same neighbourhood. Each channel is a complete story on its own, but read in order they connect. Tap the map to enlarge.">천 년 전 무림에서 금이 간 '결계' 하나가 오늘 서울에서 터지고, 그 균열을 둘러싼 주인공들은 같은 동네에 살고 있습니다. 채널마다 따로 봐도 완결되지만, 순서대로 보면 연결이 보입니다. 연결도를 누르면 크게 볼 수 있습니다.</p>
+      <div class="sec-kicker">JCU · SEOUL ALLEY MAP · OFFICIAL BIBLE</div>
+      <h2 data-kr="같은 세계관, 하나의 골목, 8개의 다른 장르 — 결국 모두 결계에서 만난다" data-en="One universe, one alley, eight different genres — every road ends at the barrier">같은 세계관, 하나의 골목, 8개의 다른 장르 — 결국 모두 결계에서 만난다</h2>
+      <p class="jcu-lead" data-kr="따로 봐도 100% 통쾌한 한 편, 모아 보면 소름 돋는 하나의 세계관(JCU)" data-en="Alone, a 100% satisfying episode — together, one uncanny universe (JCU).">따로 봐도 100% 통쾌한 한 편, 모아 보면 소름 돋는 하나의 세계관(JCU)</p>
+      <div class="jcu-credit">
+        <span data-kr="원작·각본 : 한겸" data-en="Original &amp; screenplay: Han-gyeom">원작·각본 : 한겸</span><i>|</i>
+        <span data-kr="총괄 제작 : 제이디(JD)" data-en="Executive producer: JD">총괄 제작 : 제이디(JD)</span>
+      </div>
     </div>
 
-    <a class="jcumap-frame" id="jcumap-open" href="assets/jcu-world-map-diagram.png" target="_blank" rel="noopener"
-       aria-label="JCU 통합 세계관 연결도 크게 보기">
+    <a class="alley-frame" href="assets/jcu-seoul-alley-map.jpg?v=20261212" data-map="assets/jcu-seoul-alley-map.jpg?v=20261212"
+       target="_blank" rel="noopener" aria-label="JCU 서울 골목 공식 지도 크게 보기">
+      <img src="assets/jcu-seoul-alley-map.jpg?v=20261212" width="1672" height="941" loading="lazy" decoding="async"
+           alt="JCU 서울 골목 공식 지도 — 밤의 서울 골목 한 장면에 11호 스카이 스튜디오, 헌터 각성 옥탑방, 배달 히어로 분식집, 천재 닥터 야간의원, 16호 구멍가게, 10호 포차, 9호 고등학교, 시즌1 결계 지하 본부가 모두 표시된 지도">
+      <span class="jcumap-zoom" data-kr="🔍 눌러서 크게 보기" data-en="🔍 Tap to enlarge">🔍 눌러서 크게 보기</span>
+    </a>
+
+    <div class="alley-grid-head">
+      <b data-kr="8대 채널 공식 장르 · 요일 · 아지트" data-en="Eight channels — genre, slot, hideout">8대 채널 공식 장르 · 요일 · 아지트</b>
+      <span data-kr="카드를 누르면 해당 유튜브 채널로 이동합니다 · 타임 비율은 13:30~14:30 기준" data-en="Tap a card to open that YouTube channel · beat ratios for a 13:30–14:30 runtime">카드를 누르면 해당 유튜브 채널로 이동합니다 · 타임 비율은 13:30~14:30 기준</span>
+    </div>
+    <div class="alley-grid">
+      <a class="alley-card" style="--c:#5fd3ff" href="https://www.youtube.com/@jcu-doctor" target="_blank" rel="noopener">
+        <div class="alley-when"><span data-kr="월 20:00 · NEW" data-en="MON 20:00 · NEW">월 20:00 · NEW</span><span class="alley-beat">8:3:3</span></div>
+        <div class="alley-name"><span aria-hidden="true">🩺</span><span data-kr="천재 닥터" data-en="Genius Doctor">천재 닥터</span></div>
+        <span class="alley-genre" data-kr="의학통쾌극" data-en="MEDICAL CIDER">의학통쾌극</span>
+        <p class="alley-desc" data-kr="억울함 8분 → 수술 3분 → 응징 3분. 후반에 등판하는 여성 겸대표가 팩트로 끝내는 통쾌 의학 옴니버스." data-en="8 min of injustice, 3 min of surgery, 3 min of payback — the female CEO arrives late and ends it with facts.">억울함 8분 → 수술 3분 → 응징 3분. 후반에 등판하는 여성 겸대표가 팩트로 끝내는 통쾌 의학 옴니버스.</p>
+        <span class="alley-place" data-kr="분식집 앞 야간의원" data-en="Night clinic by the snack bar">분식집 앞 야간의원</span>
+      </a>
+      <a class="alley-card" style="--c:#e8a13a" href="https://www.youtube.com/@jcu-hero" target="_blank" rel="noopener">
+        <div class="alley-when"><span data-kr="화 21:00 · NEW" data-en="TUE 21:00 · NEW">화 21:00 · NEW</span><span class="alley-beat">10:4</span></div>
+        <div class="alley-name"><span aria-hidden="true">🛵</span><span data-kr="배달 히어로" data-en="Delivery Hero">배달 히어로</span></div>
+        <span class="alley-genre" data-kr="코믹액션극" data-en="COMIC ACTION">코믹액션극</span>
+        <p class="alley-desc" data-kr="삼선 슬리퍼 39세 박만복의 왕코믹 10분 → 변신 후 S급 사이다 4분. 9호·헌터와 같은 골목, 분식집 1층이 무대입니다." data-en="Ten minutes of pure slapstick with 39-year-old Park Man-bok in flip-flops, then four minutes of S-class payback once he transforms.">삼선 슬리퍼 39세 박만복의 왕코믹 10분 → 변신 후 S급 사이다 4분. 9호·헌터와 같은 골목, 분식집 1층이 무대입니다.</p>
+        <span class="alley-place" data-kr="분식집 1층 (지하 = 시즌1 집결 본부)" data-en="Snack bar ground floor (basement = Season 1 HQ)">분식집 1층 (지하 = 시즌1 집결 본부)</span>
+      </a>
+      <div class="alley-card" style="--c:#a985e0">
+        <div class="alley-when"><span data-kr="목 19:30 · JCU 8번째" data-en="THU 19:30 · THE 8TH WORLD">목 19:30 · JCU 8번째</span><span class="alley-beat">4:6:4</span></div>
+        <div class="alley-name"><span aria-hidden="true">🗡️</span><span data-kr="헌터 각성" data-en="Hunter Awakening">헌터 각성</span></div>
+        <span class="alley-genre" data-kr="스릴 먼치킨" data-en="THRILL MUNCHKIN">스릴 먼치킨</span>
+        <p class="alley-desc" data-kr="F급 짐꾼 23세 강도윤의 4분 인내 → 6분 스릴 → 한 방 4분. 비밀 S급 헌터 JD-X 하린이 함께하는 세계관 최종 퍼즐." data-en="Four minutes of grit from a 23-year-old F-rank porter, six minutes of thrill, four minutes of one-punch payoff — with secret S-rank hunter Harin of JD-X.">F급 짐꾼 23세 강도윤의 4분 인내 → 6분 스릴 → 한 방 4분. 비밀 S급 헌터 JD-X 하린이 함께하는 세계관 최종 퍼즐.</p>
+        <span class="alley-place" data-kr="분식집 윗층 옥탑방" data-en="Rooftop room above the snack bar">분식집 윗층 옥탑방</span>
+        <span class="alley-soon" data-kr="채널 오픈 준비 중" data-en="Channel opening soon">채널 오픈 준비 중</span>
+      </div>
+      <a class="alley-card" style="--c:#7ee081" href="https://www.youtube.com/@목요판타지극장" target="_blank" rel="noopener">
+        <div class="alley-when"><span data-kr="목 21:00 · CH 12" data-en="THU 21:00 · CH 12">목 21:00 · CH 12</span><span class="alley-beat">8:6 / 9:5</span></div>
+        <div class="alley-name"><span aria-hidden="true">⚔️</span><span data-kr="12호 무협" data-en="Ch.12 Wuxia">12호 무협</span></div>
+        <span class="alley-genre" data-kr="판타지 먼치킨" data-en="FANTASY MUNCHKIN">판타지 먼치킨</span>
+        <p class="alley-desc" data-kr="천 년 전 음공으로 세운 결계의 기원. 은둔 고수가 시즌1 파이널의 차원문으로 이 골목에 합류합니다." data-en="Where the barrier was first raised by sound-arts a thousand years ago — the hidden master joins this alley through the Season 1 finale portal.">천 년 전 음공으로 세운 결계의 기원. 은둔 고수가 시즌1 파이널의 차원문으로 이 골목에 합류합니다.</p>
+        <span class="alley-place" data-kr="별도 차원 · 중원 무림" data-en="Another dimension — the martial world">별도 차원 · 중원 무림</span>
+      </a>
+      <a class="alley-card" style="--c:#f0c460" href="https://www.youtube.com/@금요타임슬립극장" target="_blank" rel="noopener">
+        <div class="alley-when"><span data-kr="금 20:00 · CH 16" data-en="FRI 20:00 · CH 16">금 20:00 · CH 16</span><span class="alley-beat">8:6 / 9:5</span></div>
+        <div class="alley-name"><span aria-hidden="true">⏳</span><span data-kr="16호 타임슬립" data-en="Ch.16 Time-Slip">16호 타임슬립</span></div>
+        <span class="alley-genre" data-kr="타임루프 먼치킨" data-en="TIME-LOOP MUNCHKIN">타임루프 먼치킨</span>
+        <p class="alley-desc" data-kr="결계가 갈라진 그날 아침으로 되감기는 회귀 · 인생 역전. 구멍가게 앞에서 매일 같은 하루가 다시 시작됩니다." data-en="The morning the barrier cracked, rewound — a regression story where the same day restarts in front of the corner shop.">결계가 갈라진 그날 아침으로 되감기는 회귀 · 인생 역전. 구멍가게 앞에서 매일 같은 하루가 다시 시작됩니다.</p>
+        <span class="alley-place" data-kr="분식집 옆 구멍가게" data-en="Corner shop beside the snack bar">분식집 옆 구멍가게</span>
+      </a>
+      <a class="alley-card" style="--c:#ff4d4d" href="https://www.youtube.com/@토요액션극장" target="_blank" rel="noopener">
+        <div class="alley-when"><span data-kr="토 22:00 · CH 10" data-en="SAT 22:00 · CH 10">토 22:00 · CH 10</span><span class="alley-beat">8:6 / 9:5</span></div>
+        <div class="alley-name"><span aria-hidden="true">💥</span><span data-kr="10호 액션" data-en="Ch.10 Action">10호 액션</span></div>
+        <span class="alley-genre" data-kr="액션 먼치킨" data-en="ACTION MUNCHKIN">액션 먼치킨</span>
+        <p class="alley-desc" data-kr="결계 균열로 돈을 버는 지하세력과 태강그룹을 맨손으로 참교육하는 사이다. 구멍가게 맞은편 포차가 본진입니다." data-en="Bare-knuckle payback on the underworld and Taegang Group cashing in on the crack — the pocha across from the corner shop is HQ.">결계 균열로 돈을 버는 지하세력과 태강그룹을 맨손으로 참교육하는 사이다. 구멍가게 맞은편 포차가 본진입니다.</p>
+        <span class="alley-place" data-kr="구멍가게 맞은편 포차" data-en="Pocha across from the corner shop">구멍가게 맞은편 포차</span>
+      </a>
+      <a class="alley-card" style="--c:#ffb056" href="https://www.youtube.com/@jdx-night" target="_blank" rel="noopener">
+        <div class="alley-when"><span data-kr="일 17:00 · CH 11" data-en="SUN 17:00 · CH 11">일 17:00 · CH 11</span><span class="alley-beat">3:4:4:2</span></div>
+        <div class="alley-name"><span aria-hidden="true">🔍</span><span data-kr="11호 밤의 주파수" data-en="Ch.11 Night Frequency">11호 밤의 주파수</span></div>
+        <span class="alley-genre" data-kr="코믹추리극" data-en="COMIC MYSTERY">코믹추리극</span>
+        <p class="alley-desc" data-kr="카이 × 미아 2인 추리 전담 — 사건 3분 → 추리 4분 → 찾기 4분 → 결계 2분. 하린은 비밀 헌터, 셋째 멤버는 일반인입니다." data-en="Kai × Mia handle every case — 3 min of incident, 4 of deduction, 4 of the search, 2 of barrier. Harin is a secret hunter; the third member is human.">카이 × 미아 2인 추리 전담 — 사건 3분 → 추리 4분 → 찾기 4분 → 결계 2분. 하린은 비밀 헌터, 셋째 멤버는 일반인입니다.</p>
+        <span class="alley-place" data-kr="골목 뒤 언덕 위 스카이 스튜디오" data-en="Sky studio on the hill behind the alley">골목 뒤 언덕 위 스카이 스튜디오</span>
+      </a>
+      <a class="alley-card" style="--c:#ff6fae" href="https://www.youtube.com/@일요로맨스극장" target="_blank" rel="noopener">
+        <div class="alley-when"><span data-kr="일 21:00 · CH 09" data-en="SUN 21:00 · CH 09">일 21:00 · CH 09</span><span class="alley-beat">8:6 / 9:5</span></div>
+        <div class="alley-name"><span aria-hidden="true">💕</span><span data-kr="9호 순정" data-en="Ch.9 Romance">9호 순정</span></div>
+        <span class="alley-genre" data-kr="로맨스 먼치킨" data-en="ROMANCE MUNCHKIN">로맨스 먼치킨</span>
+        <p class="alley-desc" data-kr="골목에서 500m 떨어진 고등학교, 학원 · 청춘 로코 티키타카. 분식집 단골 세희의 덕질이 이 모든 이야기의 입구입니다." data-en="A high school 500 m up the road — teen rom-com banter, and superfan Se-hee's snack-bar fandom is the doorway into all of it.">골목에서 500m 떨어진 고등학교, 학원 · 청춘 로코 티키타카. 분식집 단골 세희의 덕질이 이 모든 이야기의 입구입니다.</p>
+        <span class="alley-place" data-kr="500m 거리 고등학교" data-en="High school 500 m away">500m 거리 고등학교</span>
+      </a>
+    </div>
+
+    <div class="arc">
+      <div class="arc-head">
+        <div class="season-kicker">SEASON 1 → SEASON 2 · BARRIER ARC</div>
+        <div class="arc-title" data-kr="시즌 1 파이널 — 분식집 지하 본부 집결 &amp; 결계 봉인 → 시즌 2 오픈" data-en="Season 1 finale — everyone gathers in the snack-bar basement and seals the barrier → Season 2 opens">시즌 1 파이널 — 분식집 지하 본부 집결 &amp; 결계 봉인 → 시즌 2 오픈</div>
+        <div class="arc-sub" data-kr="여덟 채널은 끝까지 각자 완결됩니다. 다만 매 화 한 줄씩 골목에서 스치고 떡밥이 쌓여, 시즌 1 마지막 화에서 8채널 주인공 전원이 분식집 지하 본부에 모여 결계를 봉인합니다. 봉인이 끝난 자리에서 시즌 2의 새 결계가 열립니다." data-en="All eight channels stay complete on their own. Yet every episode brushes past a neighbour and stacks one line of the mystery, until the Season 1 finale brings all eight leads into the snack-bar basement to seal the barrier together — and a new barrier opens for Season 2.">여덟 채널은 끝까지 각자 완결됩니다. 다만 매 화 한 줄씩 골목에서 스치고 떡밥이 쌓여, 시즌 1 마지막 화에서 8채널 주인공 전원이 분식집 지하 본부에 모여 결계를 봉인합니다. 봉인이 끝난 자리에서 시즌 2의 새 결계가 열립니다.</div>
+      </div>
+      <div class="arc-grid">
+        <div class="arc-item">
+          <b>01 · EVERY EPISODE</b>
+          <strong data-kr="100% 독립 완결" data-en="Complete on its own">100% 독립 완결</strong>
+          <span data-kr="어떤 채널이든, 몇 화부터 보든 그 화의 사건과 사이다 응징이 깔끔하게 끝납니다." data-en="Any channel, any episode — its case and its payback close cleanly inside that episode.">어떤 채널이든, 몇 화부터 보든 그 화의 사건과 사이다 응징이 깔끔하게 끝납니다.</span>
+        </div>
+        <div class="arc-item">
+          <b>02 · ONE LINE A WEEK</b>
+          <strong data-kr="골목 스침 + 떡밥 1줄" data-en="An alley brush, one line of clue">골목 스침 + 떡밥 1줄</strong>
+          <span data-kr="매 화 이웃 주인공과 건물이 자연스럽게 스치고, 시즌 1 최종 흑막과 결계 떡밥이 한 줄씩 쌓입니다." data-en="A neighbouring lead and building drift through each episode while one line about the final villain and the barrier stacks up.">매 화 이웃 주인공과 건물이 자연스럽게 스치고, 시즌 1 최종 흑막과 결계 떡밥이 한 줄씩 쌓입니다.</span>
+        </div>
+        <div class="arc-item">
+          <b>03 · SEASON 1 FINALE</b>
+          <strong data-kr="지하 본부 집결" data-en="Rally in the basement HQ">지하 본부 집결</strong>
+          <span data-kr="8채널 주인공 전원이 분식집 지하 본부에 모여, 결계 앞에서 합동 봉인에 나섭니다." data-en="All eight leads gather in the snack-bar basement and move to the barrier for a joint sealing.">8채널 주인공 전원이 분식집 지하 본부에 모여, 결계 앞에서 합동 봉인에 나섭니다.</span>
+        </div>
+        <div class="arc-item">
+          <b>04 · SEASON 2</b>
+          <strong data-kr="새 결계가 열린다" data-en="A new barrier opens">새 결계가 열린다</strong>
+          <span data-kr="봉인이 끝난 그 자리에서 시즌 2의 새로운 결계가 열리며 다음 이야기가 시작됩니다." data-en="Right where the seal lands, Season 2's new barrier opens and the next story begins.">봉인이 끝난 그 자리에서 시즌 2의 새로운 결계가 열리며 다음 이야기가 시작됩니다.</span>
+        </div>
+      </div>
+      <div class="season-rail">
+        <i data-kr="독립 완결" data-en="standalone">독립 완결</i><em>▸</em>
+        <i data-kr="골목 스침" data-en="alley brush">골목 스침</i><em>▸</em>
+        <i data-kr="떡밥 누적" data-en="clues stack up">떡밥 누적</i><em>▸</em>
+        <i data-kr="파이널 집결" data-en="finale rally">파이널 집결</i><em>▸</em>
+        <i data-kr="결계 봉인" data-en="barrier sealed">결계 봉인</i><em>▸</em>
+        <i class="end" data-kr="시즌 2 오픈" data-en="Season 2 opens">시즌 2 오픈</i>
+      </div>
+    </div>
+
+    <div class="alley-grid-head" style="margin-top:22px">
+      <b data-kr="결계의 흐름 — 천 년 전 무림 → 오늘 서울 → 같은 골목" data-en="The barrier's thread — martial world, Seoul today, one alley">결계의 흐름 — 천 년 전 무림 → 오늘 서울 → 같은 골목</b>
+      <span data-kr="아래 연결도는 결계 하나로 이어지는 세계관 구조를 한 장에 정리한 원본입니다." data-en="The diagram below puts the whole barrier structure on one page.">아래 연결도는 결계 하나로 이어지는 세계관 구조를 한 장에 정리한 원본입니다.</span>
+    </div>
+
+    <a class="jcumap-frame" href="assets/jcu-world-map-diagram.png" data-map="assets/jcu-world-map-diagram.png"
+       target="_blank" rel="noopener" aria-label="JCU 통합 세계관 연결도 크게 보기">
       <img src="assets/jcu-world-map-diagram.png"
            alt="JCU 통합 세계관 연결도 — STEP 1 천 년 전 무림의 결계, STEP 2 오늘 서울의 결계 균열, STEP 3 같은 동네에 사는 주인공들"
            width="2400" height="1450" loading="lazy" decoding="async">
@@ -453,19 +622,19 @@
         <div class="jcumap-step-desc" data-kr="16호 타임루프 — 오늘 아침 7시, 결계 균열이 서울에서 타임루프로 터집니다(금 밤 8시). 11호 JD-X — 낮엔 톱밴드, 밤엔 노래·주파수로 결계를 다시 봉인합니다(일 오후 5시). 2호 뒤집힌 밤 — 비밀 요원 제이디가 결계 때문에 벌어진 기이한 사건을 추적합니다(금 밤 10시)." data-en="Ch.16 Time Loop — at 7 a.m. today the crack turns Seoul into a time loop (Fri 20:00). Ch.11 JD-X — a top band by day, sealing the barrier again with song frequencies by night (Sun 17:00). Ch.2 Flipped Night — agent JD tracks the strange cases the crack leaves behind (Fri 22:00).">16호 타임루프 — 오늘 아침 7시, 결계 균열이 서울에서 타임루프로 터집니다(금 밤 8시). 11호 JD-X — 낮엔 톱밴드, 밤엔 노래·주파수로 결계를 다시 봉인합니다(일 오후 5시). 2호 뒤집힌 밤 — 비밀 요원 제이디가 결계 때문에 벌어진 기이한 사건을 추적합니다(금 밤 10시).</div>
       </div>
       <div class="jcumap-step" style="--c:var(--gold)">
-        <div class="jcumap-step-num">STEP 3 · 같은 동네</div>
-        <div class="jcumap-step-title" data-kr="같은 동네에 사는 주인공들" data-en="The heroes next door">같은 동네에 사는 주인공들</div>
-        <div class="jcumap-step-desc" data-kr="9호 로맨스 — 한준 × 세희, 학교 앞 분식집 단골(일 밤 9시). 10호 액션 — 은경 검사와 동네 형님이 결계 균열을 캐는 지하세력을 박살(토 밤 10시). 12/24 신작 — JCU : 배달 히어로(@jcu-hero) · JCU : 천재 닥터(@jcu-doctor)까지 같은 동네 주민입니다." data-en="Ch.9 Rom-Com — Han-jun × Se-hee, regulars at the snack bar by the school (Sun 21:00). Ch.10 Action — prosecutor Eun-kyung and the neighbourhood boss smash the underworld cashing in on the crack (Sat 22:00). Coming 12/24 — JCU: Delivery Hero (@jcu-hero) and JCU: Genius Doctor (@jcu-doctor) join the same neighbourhood.">9호 로맨스 — 한준 × 세희, 학교 앞 분식집 단골(일 밤 9시). 10호 액션 — 은경 검사와 동네 형님이 결계 균열을 캐는 지하세력을 박살(토 밤 10시). 12/24 신작 — JCU : 배달 히어로(@jcu-hero) · JCU : 천재 닥터(@jcu-doctor)까지 같은 동네 주민입니다.</div>
+        <div class="jcumap-step-num">STEP 3 · 같은 골목</div>
+        <div class="jcumap-step-title" data-kr="같은 골목에 사는 주인공들" data-en="The heroes on the same alley">같은 골목에 사는 주인공들</div>
+        <div class="jcumap-step-desc" data-kr="9호 로맨스 — 한준 × 세희, 학교 앞 분식집 단골(일 밤 9시). 10호 액션 — 은경 검사와 동네 형님이 결계 균열을 캐는 지하세력을 박살(토 밤 10시). 11호 스카이 스튜디오는 골목 뒤 언덕(일 오후 5시). 신작 — 배달 히어로(@jcu-hero) · 천재 닥터(@jcu-doctor) · 헌터 각성(목 밤 7시 30분)까지 모두 이 골목 주민입니다." data-en="Ch.9 Rom-Com — Han-jun × Se-hee, regulars at the snack bar by the school (Sun 21:00). Ch.10 Action — prosecutor Eun-kyung and the neighbourhood boss smash the underworld cashing in on the crack (Sat 22:00). Ch.11's sky studio sits on the hill behind the alley (Sun 17:00). New — Delivery Hero (@jcu-hero), Genius Doctor (@jcu-doctor) and Hunter Awakening (Thu 19:30) all live on this alley.">9호 로맨스 — 한준 × 세희, 학교 앞 분식집 단골(일 밤 9시). 10호 액션 — 은경 검사와 동네 형님이 결계 균열을 캐는 지하세력을 박살(토 밤 10시). 11호 스카이 스튜디오는 골목 뒤 언덕(일 오후 5시). 신작 — 배달 히어로(@jcu-hero) · 천재 닥터(@jcu-doctor) · 헌터 각성(목 밤 7시 30분)까지 모두 이 골목 주민입니다.</div>
       </div>
     </div>
 
     <div class="jcumap-extra">
-      <span class="jcumap-chip" data-kr="🌌 일곱 개의 이야기 — 12호 무협 · 16호 타임루프 · 11호 JD-X · 9호 학원로코 · 10호 액션 + 12/24 히어로·닥터" data-en="🌌 Seven stories — Ch.12 wuxia · Ch.16 time loop · Ch.11 JD-X · Ch.9 rom-com · Ch.10 action + Hero & Doctor on 12/24">🌌 일곱 개의 이야기 — 12호 무협 · 16호 타임루프 · 11호 JD-X · 9호 학원로코 · 10호 액션 + 12/24 히어로·닥터</span>
+      <span class="jcumap-chip" data-kr="🌌 여덟 개의 장르 — 9 · 10 · 11 · 12 · 16호 + 천재 닥터 · 배달 히어로 · 헌터 각성" data-en="🌌 Eight genres — Ch.9, 10, 11, 12, 16 + Genius Doctor, Delivery Hero, Hunter Awakening">🌌 여덟 개의 장르 — 9 · 10 · 11 · 12 · 16호 + 천재 닥터 · 배달 히어로 · 헌터 각성</span>
       <span class="jcumap-chip" data-kr="🗓️ 연재 공식 — 4주 소파트 완결 · 4주차 몰아보기 합본 · 3개월(12주) 시즌제" data-en="🗓️ How it runs — 4-week sub-arc · week 4 binge cut · 3-month (12-week) seasons">🗓️ 연재 공식 — 4주 소파트 완결 · 4주차 몰아보기 합본 · 3개월(12주) 시즌제</span>
       <span class="jcumap-chip" data-kr="🎬 총괄 안내 — 13호 JD 시네마(한겸 대표) × 총괄 JD(시청자 소통) · 매일 저녁 6시" data-en="🎬 Hosted by Ch.13 JD Cinema (CEO Han-gyeom) × JD — every day at 18:00 KST">🎬 총괄 안내 — 13호 JD 시네마(한겸 대표) × 총괄 JD(시청자 소통) · 매일 저녁 6시</span>
       <span class="jcumap-chip" data-kr="🍿 꿀잼 포인트 — ① 남자 주인공 라인 ② 여자 주인공 공조 ③ 거대 흑막 3단 지부" data-en="🍿 Three payoffs — ① the male leads' line ② the female leads' teamwork ③ the villain's three-tier branch">🍿 꿀잼 포인트 — ① 남자 주인공 라인 ② 여자 주인공 공조 ③ 거대 흑막 3단 지부</span>
     </div>
-    <a class="jcumap-link" href="assets/jcu-world-map-diagram.png" target="_blank" rel="noopener" data-kr="원본 크기로 새 탭에서 열기 ↗" data-en="Open full size in a new tab ↗">원본 크기로 새 탭에서 열기 ↗</a>
+    <a class="jcumap-link" href="assets/jcu-seoul-alley-map.jpg?v=20261212" target="_blank" rel="noopener" data-kr="골목 지도 원본 크기로 새 탭에서 열기 ↗" data-en="Open the alley map full size in a new tab ↗">골목 지도 원본 크기로 새 탭에서 열기 ↗</a>
   </section>
 
   <section id="schedule">
@@ -679,9 +848,9 @@
   </footer>
 </main>
 
-<div class="jcumap-lb" id="jcumap-lb" role="dialog" aria-modal="true" aria-label="JCU 통합 세계관 연결도 크게 보기">
+<div class="jcumap-lb" id="jcumap-lb" role="dialog" aria-modal="true" aria-label="JCU 지도 크게 보기">
   <button type="button" class="jcumap-lb-close" aria-label="닫기">✕</button>
-  <img src="assets/jcu-world-map-diagram.png" alt="JCU 통합 세계관 연결도 크게 보기">
+  <img src="assets/jcu-seoul-alley-map.jpg?v=20261212" alt="JCU 지도 크게 보기">
   <div class="jcumap-lb-bar"><span data-kr="화면을 두 손가락으로 벌려 더 크게 볼 수 있습니다 · " data-en="Pinch to zoom further · ">화면을 두 손가락으로 벌려 더 크게 볼 수 있습니다 · </span><a href="assets/jcu-world-map-diagram.png" target="_blank" rel="noopener" data-kr="원본 새 탭 열기 ↗" data-en="Open original ↗">원본 새 탭 열기 ↗</a></div>
 </div>
 
@@ -924,13 +1093,17 @@ document.querySelectorAll(".lang-toggle button").forEach(b => {
 </script>
 <script>
 (function () {
-  var frame = document.getElementById("jcumap-open");
+  var frames = document.querySelectorAll("[data-map]");
   var lb = document.getElementById("jcumap-lb");
-  if (!frame || !lb) return;
+  if (!frames.length || !lb) return;
   var img = lb.querySelector("img");
+  var full = lb.querySelector(".jcumap-lb-bar a");
   function open(e) {
     e.preventDefault();
-    img.src = "assets/jcu-world-map-diagram.png";
+    var src = this.getAttribute("data-map");
+    if (!src) return;
+    img.src = src;
+    if (full) full.href = src;
     lb.classList.add("on");
     document.body.style.overflow = "hidden";
   }
@@ -938,7 +1111,7 @@ document.querySelectorAll(".lang-toggle button").forEach(b => {
     lb.classList.remove("on");
     document.body.style.overflow = "";
   }
-  frame.addEventListener("click", open);
+  for (var i = 0; i < frames.length; i++) frames[i].addEventListener("click", open);
   lb.addEventListener("click", function (e) {
     if (e.target === lb || e.target.classList.contains("jcumap-lb-close")) close();
   });
