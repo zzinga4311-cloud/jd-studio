@@ -867,7 +867,7 @@ function posterCard(c) {
   const nm = c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"");
   return `
       <a class="novel-card${c.soon ? " soon" : ""}" href="${c.url}" target="_blank" rel="noopener" title="${nm}">
-        <span class="novel-poster"><img src="posters/ch-${c.id}.jpg?v=20261211h" alt="${nm}" loading="lazy" decoding="async">${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}</span>
+        <span class="novel-poster"><img src="posters/ch-${c.id}.jpg?v=20261211i" alt="${nm}" loading="lazy" decoding="async">${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}</span>
         <div class="novel-cap">${num} · ${nm}</div>
       </a>`;
 }
