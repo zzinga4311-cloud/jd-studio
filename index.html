@@ -123,6 +123,8 @@
     transition:transform .16s ease,box-shadow .16s ease,filter .16s ease}
   .tt-slot:hover,.tt-slot:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.45);
     filter:brightness(1.12);outline:none}
+  .tt-slot.soon{border-style:dashed;background:linear-gradient(150deg,rgba(255,255,255,.045),rgba(10,11,16,.84))}
+  .tt-slot.soon .tt-name{opacity:.8}
   .tt-no{font-size:9.5px;font-weight:800;letter-spacing:.08em;color:var(--c,var(--gold));opacity:.95}
   .tt-name{font-size:11.5px;font-weight:800;line-height:1.25;letter-spacing:-.01em;margin-top:1px}
   .tt-meta{font-size:9.5px;color:var(--muted);margin-top:2px}
@@ -149,6 +151,13 @@
   .novel-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
   .novel-cap{padding:4px 3px;font-size:9px;font-weight:700;color:var(--text);border-top:1px solid var(--border);
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+  /* ── COMING SOON (첫 화 준비 중) 포스터·카드·편성 표시 ── */
+  .novel-card.soon{border-color:rgba(214,178,101,.42)}
+  .novel-card.soon img{filter:saturate(.42) brightness(.7)}
+  .novel-ribbon{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:2;padding:5px 0;
+    text-align:center;font-size:9px;font-weight:900;letter-spacing:.16em;color:#f6e6bd;
+    background:linear-gradient(90deg,rgba(10,11,16,.04),rgba(10,11,16,.9) 18%,rgba(10,11,16,.9) 82%,rgba(10,11,16,.04));
+    text-shadow:0 1px 8px rgba(0,0,0,.85);pointer-events:none}
 
   /* ── 채널 카드 ── */
   .ch-grid{display:grid;grid-template-columns:1fr;gap:14px}
@@ -172,6 +181,11 @@
   .ch-desc{font-size:12.8px;color:var(--muted);line-height:1.6;flex:1}
   .ch-link{display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-size:12.5px;font-weight:800;
     color:var(--c,var(--gold));text-decoration:none}
+  .ch-card.soon{border-color:rgba(214,178,101,.34)}
+  .ch-soon{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;font-size:10px;font-weight:900;
+    letter-spacing:.12em;padding:4px 9px;border-radius:6px;color:#0b0c11;
+    background:linear-gradient(135deg,#f3e2b8,#d6b265);border:1px solid #f7ecd0;
+    box-shadow:0 4px 12px rgba(214,178,101,.26)}
   .ch-link:hover{text-decoration:underline}
 
   .principles{display:grid;grid-template-columns:1fr;gap:1px;background:var(--border);border:1px solid var(--border);
@@ -446,8 +460,8 @@
       </div>
       <div class="tt-legend" id="legend"></div>
       <p class="tt-note"
-         data-kr="· 1호 「입담 터진 월가의 여신」은 매주 월·수·금 밤 21:30 본편 + 21:35 쇼츠, 화·목·토·일은 휴방입니다. · 2호 「뒤집힌 밤 : 지워진 기억」은 매주 금요일 22:00 본편 + 22:15 쇼츠, 3호 「최후의 순간」은 매주 수요일 18:30 본편 + 18:45 쇼츠입니다. · JD-X는 매주 수요일 20:00 신곡 MV, 토요일 20:00 콘서트 영화를 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 동시 공개합니다(한국어 원음 + 현지 자막). · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 연결하는 1상영관 메인 로비입니다. · 15호 「Sleep Cinema」는 미국 취침 시간(21:00 EST)에 맞춰 매일 11:00 KST에 방송됩니다. · 16호 「먼치킨 타임슬립 소설 극장」은 금 20:00 본편 + 20:15 쇼츠, 10호 「사이다 응징 액션 소설 극장」은 토 22:00 + 22:15 쇼츠, 14호 「지도 지정학」은 토 09:00 + 09:15 쇼츠, 17호 「수요 스페셜 : 인체와 뇌의 비밀」은 수 20:30 + 20:45 쇼츠입니다."
-         data-en="· Ch.1 Wall Street Goddess: Mon·Wed·Fri 21:30 main episode · 21:35 short, off Tue·Thu·Sat·Sun. · Ch.2 Flipped Night: Fri 22:00 main · 22:15 short; Ch.3 The Last Moment: Wed 18:30 main · 18:45 short. · JD-X: Wed 20:00 new-song MV and Sat 20:00 concert film, released simultaneously on @JDAnimeMusic (KR), @JDXDramaUS and @JDXDramaJP, Korean original with local subtitles. · Ch.13 JD Cinema publishes the daily 18:00 lineup short. · Ch.15 Sleep Cinema airs daily 11:00 KST (21:00 EST). · Ch.16 Munchkin Time-Slip: Fri 20:00 main · 20:15 short; Ch.10 Cider Action: Sat 22:00 main · 22:15 short; Ch.14 Map Geopolitics: Sat 09:00 main · 09:15 short; Ch.17 Secrets of the Body and the Brain: Wed 20:30 main · 20:45 short.">· 1호 「입담 터진 월가의 여신」은 매주 월·수·금 밤 21:30 본편 + 21:35 쇼츠, 화·목·토·일은 휴방입니다. · 2호 「뒤집힌 밤 : 지워진 기억」은 매주 금요일 22:00 본편 + 22:15 쇼츠, 3호 「최후의 순간」은 매주 수요일 18:30 본편 + 18:45 쇼츠입니다. · JD-X는 매주 수요일 20:00 신곡 MV, 토요일 20:00 콘서트 영화를 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 동시 공개합니다(한국어 원음 + 현지 자막). · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 연결하는 1상영관 메인 로비입니다. · 15호 「Sleep Cinema」는 미국 취침 시간(21:00 EST)에 맞춰 매일 11:00 KST에 방송됩니다. · 16호 「먼치킨 타임슬립 소설 극장」은 금 20:00 본편 + 20:15 쇼츠, 10호 「사이다 응징 액션 소설 극장」은 토 22:00 + 22:15 쇼츠, 14호 「지도 지정학」은 토 09:00 + 09:15 쇼츠, 17호 「수요 스페셜 : 인체와 뇌의 비밀」은 수 20:30 + 20:45 쇼츠입니다.</p>
+         data-kr="· 1호 「입담 터진 월가의 여신」은 매주 월·수·금 밤 21:30 본편 + 21:35 쇼츠, 화·목·토·일은 휴방입니다. · 2호 「뒤집힌 밤 : 지워진 기억」은 매주 금요일 22:00 본편 + 22:15 쇼츠, 3호 「최후의 순간」은 매주 수요일 18:30 본편 + 18:45 쇼츠입니다. · JD-X는 매주 수요일 20:00 신곡 MV, 토요일 20:00 콘서트 영화를 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 동시 공개합니다(한국어 원음 + 현지 자막). · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 연결하는 1상영관 메인 로비입니다. · 15호 「Sleep Cinema」는 미국 취침 시간(21:00 EST)에 맞춰 매일 11:00 KST에 방송됩니다. · 16호 「먼치킨 타임슬립 소설 극장」은 금 20:00 본편 + 20:15 쇼츠, 10호 「사이다 응징 액션 소설 극장」은 토 22:00 + 22:15 쇼츠, 14호 「지도 지정학」은 토 09:00 + 09:15 쇼츠, 17호 「수요 스페셜 : 인체와 뇌의 비밀」은 수 20:30 + 20:45 쇼츠입니다. · 7호 「생명의 신비」와 18호 「제국의 몰락」은 아직 공개된 편이 없는 첫 화 준비 중(COMING SOON) 채널로, 편성은 첫 공개와 함께 시작됩니다."
+         data-en="· Ch.1 Wall Street Goddess: Mon·Wed·Fri 21:30 main episode · 21:35 short, off Tue·Thu·Sat·Sun. · Ch.2 Flipped Night: Fri 22:00 main · 22:15 short; Ch.3 The Last Moment: Wed 18:30 main · 18:45 short. · JD-X: Wed 20:00 new-song MV and Sat 20:00 concert film, released simultaneously on @JDAnimeMusic (KR), @JDXDramaUS and @JDXDramaJP, Korean original with local subtitles. · Ch.13 JD Cinema publishes the daily 18:00 lineup short. · Ch.15 Sleep Cinema airs daily 11:00 KST (21:00 EST). · Ch.16 Munchkin Time-Slip: Fri 20:00 main · 20:15 short; Ch.10 Cider Action: Sat 22:00 main · 22:15 short; Ch.14 Map Geopolitics: Sat 09:00 main · 09:15 short; Ch.17 Secrets of the Body and the Brain: Wed 20:30 main · 20:45 short. · Ch.7 Mysteries of Life and Ch.18 The Fall of Empires are COMING SOON — no episode is public yet, so their slots begin with the first release.">· 1호 「입담 터진 월가의 여신」은 매주 월·수·금 밤 21:30 본편 + 21:35 쇼츠, 화·목·토·일은 휴방입니다. · 2호 「뒤집힌 밤 : 지워진 기억」은 매주 금요일 22:00 본편 + 22:15 쇼츠, 3호 「최후의 순간」은 매주 수요일 18:30 본편 + 18:45 쇼츠입니다. · JD-X는 매주 수요일 20:00 신곡 MV, 토요일 20:00 콘서트 영화를 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 동시 공개합니다(한국어 원음 + 현지 자막). · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 연결하는 1상영관 메인 로비입니다. · 15호 「Sleep Cinema」는 미국 취침 시간(21:00 EST)에 맞춰 매일 11:00 KST에 방송됩니다. · 16호 「먼치킨 타임슬립 소설 극장」은 금 20:00 본편 + 20:15 쇼츠, 10호 「사이다 응징 액션 소설 극장」은 토 22:00 + 22:15 쇼츠, 14호 「지도 지정학」은 토 09:00 + 09:15 쇼츠, 17호 「수요 스페셜 : 인체와 뇌의 비밀」은 수 20:30 + 20:45 쇼츠입니다. · 7호 「생명의 신비」와 18호 「제국의 몰락」은 아직 공개된 편이 없는 첫 화 준비 중(COMING SOON) 채널로, 편성은 첫 공개와 함께 시작됩니다.</p>
     </div>
   </section>
 
@@ -665,9 +679,9 @@ const CH = [
   {no:6,  id:"6ho",  c:"#56d6a0", url:YT+"@toyoSpecial_JD", name:{kr:"토요 스페셜 : 세계의 기록",en:"Records of the World"}, genre:{kr:"미지 탐사",en:"WORLD"}, tag:"WORLD",
    time:{kr:"토 10:00 · 10:15 쇼츠",en:"Sat 10:00 · 10:15 short"},
    desc:{kr:"지도·지정학·메가프로젝트와 잊혀진 역사 대사건을 따라가는 다큐.",en:"Maps, geopolitics and forgotten chapters of history."}},
-  {no:7,  id:"7ho",  c:"#35c9a5", url:YT+"@생명의신비자연다큐", name:{kr:"월요 스페셜 : 생명의 신비",en:"Mysteries of Life"}, genre:{kr:"자연 다큐",en:"NATURE"}, tag:"NATURE",
-   time:{kr:"월 19:30 · 19:45 쇼츠",en:"Mon 19:30 · 19:45 short"},
-   desc:{kr:"심해 11,000m부터 열대우림까지, 생명의 경이를 담은 자연 다큐.",en:"From 11,000 m deep to the rainforest — the wonder of life."}},
+  {no:7,  id:"7ho",  c:"#35c9a5", url:YT+"@생명의신비자연다큐", soon:true, name:{kr:"월요 스페셜 : 생명의 신비",en:"Mysteries of Life"}, genre:{kr:"자연 다큐",en:"NATURE"}, tag:"COMING SOON",
+   time:{kr:"월 19:30 예정 · 첫 화 준비 중",en:"Mon 19:30 (planned) · first episode soon"},
+   desc:{kr:"심해 11,000m부터 열대우림까지, 생명의 경이를 담은 자연 다큐. 아직 공개된 편이 없는 첫 화 준비 채널(COMING SOON)로, 편성은 첫 공개와 함께 시작됩니다.",en:"From 11,000 m deep to the rainforest — the wonder of life. No episode is public yet: a COMING SOON channel whose slot starts with its first release."}},
   {no:8,  id:"8ho",  c:"#c9a227", url:YT+"@수요스페셜역사의결정", name:{kr:"수요 스페셜 : 역사의 결정적 순간",en:"History's Decisive Moment"}, genre:{kr:"역사 다큐",en:"HISTORY"}, tag:"HISTORY",
    time:{kr:"수 19:30 · 19:45 쇼츠",en:"Wed 19:30 · 19:45 short"},
    desc:{kr:"세계를 바꾼 하루를 지도와 3D 그래픽으로 복원한 역사 다큐.",en:"The single day that changed the world, rebuilt in 3D."}},
@@ -698,9 +712,9 @@ const CH = [
   {no:17, id:"17ho", c:"#5fd6c8", url:YT+"@수요스페셜인체와뇌의", name:{kr:"수요 스페셜 : 인체와 뇌의 비밀",en:"Secrets of the Body and the Brain"}, genre:{kr:"인체 · 뇌과학",en:"BODY & BRAIN"}, tag:"BODY & BRAIN",
    time:{kr:"수 20:30 · 20:45 쇼츠",en:"Wed 20:30 · 20:45 short"},
    desc:{kr:"사흘 밤을 새우면 몸에서 가장 먼저 배신하는 장기는? 면역·뉴런·호르몬을 캐릭터로 세워 풀어내는 몸속 전쟁 드라마.",en:"Three nights awake — which organ betrays you first? Immunity, neurons and hormones as an inside war."}},
-  {no:18, id:"18ho", c:"#e2733f", url:YT+"@금요스페셜제국의몰락", name:{kr:"금요 스페셜 : 제국의 몰락",en:"The Fall of Empires"}, genre:{kr:"기업 흥망성쇠",en:"RISE & FALL"}, tag:"RISE & FALL",
-   time:{kr:"목 19:30 · 19:45 쇼츠",en:"Thu 19:30 · 19:45 short"},
-   desc:{kr:"주당 구십 달러가 이십육 센트가 된 날. 노키아·엔론·재벌의 운명을 가른 단 하나의 결정을 좇는 기업 몰락 다큐.",en:"From ninety dollars to twenty-six cents — the single decision behind Nokia, Enron and fallen empires."}},
+  {no:18, id:"18ho", c:"#e2733f", url:YT+"@금요스페셜제국의몰락", soon:true, name:{kr:"금요 스페셜 : 제국의 몰락",en:"The Fall of Empires"}, genre:{kr:"기업 흥망성쇠",en:"RISE & FALL"}, tag:"COMING SOON",
+   time:{kr:"목 19:30 예정 · 첫 화 준비 중",en:"Thu 19:30 (planned) · first episode soon"},
+   desc:{kr:"주당 구십 달러가 이십육 센트가 된 날. 노키아·엔론·재벌의 운명을 가른 단 하나의 결정을 좇는 기업 몰락 다큐. 아직 공개된 편이 없는 첫 화 준비 채널(COMING SOON)로, 편성은 첫 공개와 함께 시작됩니다.",en:"From ninety dollars to twenty-six cents — the single decision behind Nokia, Enron and fallen empires. No episode is public yet: a COMING SOON channel whose slot starts with its first release."}},
   {no:17, id:"lab",  bonus:true, c:"#4ff0e0", url:YT+"@JD10sLab", name:{kr:"JD 10s Lab",en:"JD 10s Lab"}, genre:{kr:"10s CHALLENGE",en:"10s CHALLENGE"}, tag:"10s LAB · EN",
    time:{kr:"Flexible · 10s English Shorts",en:"Flexible · 10-second shorts"},
    desc:{kr:"Spot the difference, illusions, color tests — a 10-second challenge with no language barrier.",en:"Spot the difference, illusions, color tests — a 10-second challenge with no language."}},
@@ -773,10 +787,11 @@ const hexA = (hex, a) => {
 function ttSlot(c, extra) {
   const nm = c.name[LANG].replace(" : ", " · ");
   const noLabel = c.id === "music" ? "JD-X" : typeof c.no === "number" ? "CH " + String(c.no).padStart(2,"0") : c.no;
-  return `<a class="tt-slot" href="${c.url}" target="_blank" rel="noopener" style="--c:${c.c};--cs:${hexA(c.c,.18)}" aria-label="${c.name[LANG]}">
-    <span class="tt-no">${noLabel}${extra ? " · "+extra : ""}</span>
+  const soon = !!c.soon;
+  return `<a class="tt-slot${soon ? " soon" : ""}" href="${c.url}" target="_blank" rel="noopener" style="--c:${c.c};--cs:${hexA(c.c,.18)}" aria-label="${c.name[LANG]}">
+    <span class="tt-no">${noLabel}${extra ? " · "+extra : ""}${soon ? " · SOON" : ""}</span>
     <span class="tt-name">${nm}</span>
-    <span class="tt-meta">${c.tag}</span>
+    <span class="tt-meta">${soon ? (LANG === "kr" ? "COMING SOON · 준비 중" : "COMING SOON") : c.tag}</span>
   </a>`;
 }
 
@@ -821,8 +836,9 @@ function renderWall() {
   document.getElementById("theaterwall").innerHTML = CH.map(c => {
     const num = c.bonus ? (c.id === "lab" ? "LAB" : "RACE") : (c.converted ? "JCU" : (c.global ? c.no : String(c.no).padStart(2,"0") + "호"));
     return `
-      <a class="novel-card" href="${c.url}" target="_blank" rel="noopener" title="${c.name[LANG]}">
+      <a class="novel-card${c.soon ? " soon" : ""}" href="${c.url}" target="_blank" rel="noopener" title="${c.name[LANG]}">
         <img src="posters/ch-${c.id}.jpg?v=20261211" alt="${c.name[LANG]}" loading="lazy" decoding="async">
+        ${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}
         <div class="novel-cap">${num} · ${c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"")}</div>
       </a>`;
   }).join("");
@@ -830,15 +846,16 @@ function renderWall() {
 
 function renderCards() {
   document.getElementById("chgrid").innerHTML = CH.map(c => `
-    <article class="ch-card" style="--c:${c.c}">
+    <article class="ch-card${c.soon ? " soon" : ""}" style="--c:${c.c}">
       <div class="ch-top">
         <span class="ch-no">${c.bonus ? "BONUS · " + c.tag : (c.converted ? "JCU · " + c.tag : (c.global ? "THEATER 2 · " + c.no : "CH " + String(c.no).padStart(2,"0")))}</span>
         <span class="ch-time">${c.time[LANG]}</span>
       </div>
       <div class="ch-title">${c.name[LANG]}</div>
+      ${c.soon ? `<span class="ch-soon">${LANG==="kr"?"COMING SOON · 준비 중":"COMING SOON"}</span>` : ""}
       <span class="ch-genre">${c.genre[LANG]}</span>
       <p class="ch-desc">${c.desc[LANG]}</p>
-      <a class="ch-link" href="${c.url}" target="_blank" rel="noopener">${LANG==="kr"?"채널 보러가기":"Watch on YouTube"} →</a>
+      <a class="ch-link" href="${c.url}" target="_blank" rel="noopener">${c.soon ? (LANG==="kr"?"준비 중인 채널 둘러보기":"Visit the channel") : (LANG==="kr"?"채널 보러가기":"Watch on YouTube")} →</a>
     </article>`).join("");
 }
 
