@@ -3,25 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>JD STUDIO — 26 Channels · One Studio</title>
-<meta name="description" content="JD STUDIO — 26 channels, one studio, 7 JCU novel worlds. Stocks, mystery, action, romance, wuxia, time-slip, body & brain, rise & fall and sleep cinema. 4-week sub-arcs in 3-month seasons, weekly schedule, EN/KR.">
+<title>JD STUDIO — 정예 15채널 · One Studio</title>
+<meta name="description" content="JD STUDIO — 2026년 12월 11일 정예 15채널 체제로 개편. JCU 세계관 7채널 · 다큐·에세이·정보 · 투자 1채널에 13호 메인 로비와 JD-X 콘서트관. 4주 소파트 · 3개월 시즌제 주간 편성표, EN/KR.">
 <meta name="theme-color" content="#08090d">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="JD STUDIO">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="JD STUDIO — 26 Channels · One Studio">
-<meta property="og:description" content="Stocks · Mystery · Action · Romance · Wuxia · Time-Slip · Body &amp; Brain · Rise &amp; Fall · Sleep · JD-X. 26 channels, 7 JCU novel worlds — 4-week sub-arcs inside 3-month seasons, on air every day.">
+<meta property="og:title" content="JD STUDIO — 정예 15채널 · One Studio">
+<meta property="og:description" content="정예 15채널, 하나의 방송국. JCU 세계관 7채널 · 다큐·에세이·정보 · 투자 1채널 — 4주 소파트 · 3개월 시즌제로 매일 방송, 주간 편성표.">
 <meta property="og:url" content="https://zzinga4311-cloud.github.io/jd-studio/">
 <meta property="og:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="JD STUDIO — 26 channels, 7 JCU stories">
+<meta property="og:image:alt" content="JD STUDIO — 정예 15채널, JCU 세계관 7채널">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="JD STUDIO — 26 Channels · 7 JCU Stories">
-<meta name="twitter:description" content="Stocks · Mystery · Action · Romance · Wuxia · Time-Slip · Body &amp; Brain · Rise &amp; Fall · Sleep · JD-X. 26 channels, 7 JCU novel worlds, every day.">
+<meta name="twitter:title" content="JD STUDIO — 정예 15채널">
+<meta name="twitter:description" content="JCU 세계관 7채널 · 다큐·에세이·정보 · 투자 1채널. 정예 라인업, 매일 방송.">
 <meta name="twitter:image" content="https://zzinga4311-cloud.github.io/jd-studio/og-cover.png">
 
 <link rel="icon" type="image/png" href="favicon.png">
@@ -143,8 +143,14 @@
     font-size:12.5px;font-weight:700;color:var(--text);border-top:1px solid var(--border)}
   .sched-cap span{font-size:10.5px;font-weight:800;letter-spacing:.08em;color:var(--gold)}
 
-  /* ── JD 스튜디오 (상영관) 25채널 메인사진 (한 줄 5칸 × 5줄 = 25칸) ── */
-  .novel-gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:16px}
+  /* ── JD 스튜디오 (상영관) 정예 라인업 포스터 월 ── */
+  .novel-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:0}
+  @media(min-width:700px){.novel-gallery{grid-template-columns:repeat(4,1fr)}}
+  .wall-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:22px 0 8px;
+    padding-bottom:6px;border-bottom:1px solid var(--border)}
+  .wall-head:first-child{margin-top:8px}
+  .wall-head b{font-size:14px;font-weight:800;letter-spacing:-.01em;color:var(--gold)}
+  .wall-head span{font-size:11.5px;color:var(--muted);line-height:1.5}
   .novel-card{position:relative;display:block;border-radius:8px;overflow:hidden;border:1px solid var(--border);
     background:var(--surface);text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
   .novel-card:hover{transform:translateY(-3px);border-color:rgba(214,178,101,.45);box-shadow:0 12px 24px rgba(0,0,0,.45)}
@@ -259,6 +265,20 @@
   .jcumap-lb-bar{position:fixed;left:0;right:0;bottom:12px;text-align:center;font-size:12px;color:var(--muted);
     padding:0 16px}
   .jcumap-lb-bar a{color:var(--gold);font-weight:800;text-decoration:none}
+
+  /* ── 정예 라인업 그룹 머리말(채널 카드) ── */
+  .ch-group-head{grid-column:1/-1;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+    margin:14px 0 0;padding-bottom:7px;border-bottom:1px solid var(--border)}
+  .ch-group-head:first-child{margin-top:0}
+  .ch-group-head b{font-size:15px;font-weight:800;letter-spacing:-.01em;color:var(--gold)}
+  .ch-group-head span{font-size:12px;color:var(--muted);line-height:1.5}
+
+  /* ── 창작 고지 ── */
+  .notice{margin-top:18px;border:1px solid rgba(214,178,101,.34);border-radius:16px;
+    background:linear-gradient(165deg,rgba(214,178,101,.10),rgba(8,9,13,.72) 52%);padding:18px 20px}
+  .notice-kicker{font-size:10.5px;font-weight:800;letter-spacing:.14em;color:var(--gold);margin-bottom:6px}
+  .notice p{font-size:13px;color:var(--muted);line-height:1.75}
+  .notice p.notice-lead{font-size:14.5px;font-weight:800;color:var(--text);margin-bottom:5px;line-height:1.55}
 </style>
 </head>
 <body>
@@ -271,7 +291,7 @@
       <nav class="nav-links">
         <a href="#schedule" data-kr="편성표" data-en="Schedule">편성표</a>
         <a href="#jcu" data-kr="JCU 세계관" data-en="JCU">JCU 세계관</a>
-        <a href="#channels" data-kr="26개 채널" data-en="26 Channels">26개 채널</a>
+        <a href="#channels" data-kr="정예 채널" data-en="Channels">정예 채널</a>
         <a href="#about" data-kr="스튜디오" data-en="Studio">스튜디오</a>
       </nav>
       <div class="lang-toggle" role="group" aria-label="Language">
@@ -285,11 +305,11 @@
 <main class="container">
   <section class="hero">
     <div class="eyebrow"><span class="live-dot"></span>
-      <span data-kr="2026년 12월 7일 그랜드 오픈 · JD STUDIO · 26 CHANNELS" data-en="GRAND OPEN DEC 7, 2026 · JD STUDIO · 26 CHANNELS">2026년 12월 7일 그랜드 오픈 · JD STUDIO · 26 CHANNELS</span>
+      <span data-kr="2026년 12월 11일 정예 15채널 체제 · JD STUDIO · 15 CHANNELS" data-en="ELITE RELAUNCH DEC 11, 2026 · JD STUDIO · 15 CHANNELS">2026년 12월 11일 정예 15채널 체제 · JD STUDIO · 15 CHANNELS</span>
     </div>
     <h1>
       <span data-kr="매일, 새로운 세계." data-en="Every day, a new world.">매일, 새로운 세계.</span>
-      <span class="sub-line" data-kr=" · 26개 채널 하나의 방송국" data-en=" · 26 channels, one studio"> · 26개 채널 하나의 방송국</span>
+      <span class="sub-line" data-kr=" · 정예 15채널, 하나의 방송국" data-en=" · Elite 15 channels, one studio"> · 정예 15채널, 하나의 방송국</span>
     </h1>
     <a class="hero-banner" href="#jdx" aria-label="JD-X 공식 공연복 무대 — 아래 JD-X 섹션으로 이동">
       <span class="hb-badge">JD-X · 2026 WORLD TOUR</span>
@@ -298,18 +318,18 @@
       <span class="hb-cap">
         <span class="hb-kicker" data-kr="JD ENTERTAINMENT · JD-X 공식 공연복" data-en="JD ENTERTAINMENT · JD-X OFFICIAL STAGE OUTFIT">JD ENTERTAINMENT · JD-X 공식 공연복</span>
         <span class="hb-title" data-kr="여 올화이트 · 남 올블랙 — 여섯 명이 서는 무대" data-en="All-white women, all-black men — the six on one stage">여 올화이트 · 남 올블랙 — 여섯 명이 서는 무대</span>
-        <span class="hb-meta" data-kr="18호 신곡 MV 수 20:00 · 월드투어 콘서트 영화 토 20:00 — 한국·미국·일본" data-en="Ch.18 new-song MV Wed 20:00 · world-tour concert film Sat 20:00 — KR · US · JP">18호 신곡 MV 수 20:00 · 월드투어 콘서트 영화 토 20:00 — 한국·미국·일본</span>
+        <span class="hb-meta" data-kr="18호 신곡 MV 수 20:00 · 월드투어 콘서트 영화 토 20:00 — 한국 @JDAnimeMusic 단독" data-en="Ch.18 new-song MV Wed 20:00 · world-tour concert film Sat 20:00 — Korea (@JDAnimeMusic) only">18호 신곡 MV 수 20:00 · 월드투어 콘서트 영화 토 20:00 — 한국 @JDAnimeMusic 단독</span>
       </span>
     </a>
   </section>
 
   <section id="novel-theaters" style="padding-top:6px">
     <div class="sec-head" style="margin-bottom:8px">
-      <h2 style="font-size:clamp(17px,3.2vw,24px);margin:0 0 2px" data-kr="JD 스튜디오 (상영관)" data-en="JD Studio (Theaters)">JD 스튜디오 (상영관)</h2>
-      <p class="sec-sub" style="margin:0;font-size:11.5px" data-kr="포스터를 누르면 해당 유튜브 채널로 바로 이동합니다."
-         data-en="Tap any poster to open that YouTube channel.">포스터를 누르면 해당 유튜브 채널로 바로 이동합니다.</p>
+      <h2 style="font-size:clamp(17px,3.2vw,24px);margin:0 0 2px" data-kr="지금 방송 중 — 정예 라인업" data-en="On air now — the elite lineup">지금 방송 중 — 정예 라인업</h2>
+      <p class="sec-sub" style="margin:0;font-size:11.5px" data-kr="포스터를 누르면 해당 유튜브 채널로 바로 이동합니다. JCU 세계관 → 다큐·에세이·정보 → 투자 → 메인 로비 순서입니다."
+         data-en="Tap any poster to open that YouTube channel. JCU universe → documentary · essay · info → investing → main lobby.">포스터를 누르면 해당 유튜브 채널로 바로 이동합니다. JCU 세계관 → 다큐·에세이·정보 → 투자 → 메인 로비 순서입니다.</p>
     </div>
-    <div class="novel-gallery" id="theaterwall" style="margin-top:6px"></div>
+    <div id="theaterwall" style="margin-top:6px"></div>
   </section>
 
   <section id="jcu">
@@ -461,8 +481,8 @@
       </div>
       <div class="tt-legend" id="legend"></div>
       <p class="tt-note"
-         data-kr="· 1호 「입담 터진 월가의 여신」은 매주 월·수·금 밤 21:30 본편 + 21:35 쇼츠, 화·목·토·일은 휴방입니다. · 2호 「뒤집힌 밤 : 지워진 기억」은 매주 금요일 22:00 본편 + 22:15 쇼츠, 3호 「최후의 순간」은 매주 수요일 18:30 본편 + 18:45 쇼츠입니다. · JD-X는 18호 「JD-X 뮤직 : 앨범 · MV」(@JDXMusic_KR)에서 매주 수요일 20:00 신곡 1곡 MV, 매주 일요일 20:00 미니앨범(첫 주 5곡 → 매주 1곡씩 추가, 12곡이면 정규 1집)을 올리고, 토요일 20:00에는 월드투어 콘서트 영화를 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 동시 공개합니다(한국어 원음 + 현지 자막). · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 연결하는 1상영관 메인 로비입니다. · 15호 「Sleep Cinema」는 매일 22:00 잠자리 앰비언스로 편성 예정입니다. · 16호 「먼치킨 타임슬립 소설 극장」은 금 20:00 본편 + 20:15 쇼츠, 10호 「사이다 응징 액션 소설 극장」은 토 22:00 + 22:15 쇼츠, 14호 「지도 지정학」은 토 09:00 + 09:15 쇼츠, 17호 「수요 스페셜 : 인체와 뇌의 비밀」은 수 20:30 + 20:45 쇼츠입니다. · 7호 「생명의 신비」· 8호 「역사의 결정적 순간」· 11호 「JD-X : 밤의 주파수」· 15호 「Sleep Cinema」는 아직 첫 본편이 공개되지 않은 준비 중(COMING SOON) 채널로, 편성은 첫 공개와 함께 시작됩니다(8호 12/16 수 19:30 · 11호 일 17:00 · 15호 매일 22:00 · 7호 월 19:30)."
-         data-en="· Ch.1 Wall Street Goddess: Mon·Wed·Fri 21:30 main episode · 21:35 short, off Tue·Thu·Sat·Sun. · Ch.2 Flipped Night: Fri 22:00 main · 22:15 short; Ch.3 The Last Moment: Wed 18:30 main · 18:45 short. · JD-X: Ch.18 JD-X Music (@JDXMusic_KR) posts a one-song MV every Wednesday 20:00 and a mini-album every Sunday 20:00 (five tracks in week one, one new track a week up to 12); the world-tour concert film goes out on Saturday 20:00 across @JDAnimeMusic (KR), @JDXDramaUS and @JDXDramaJP in Korean original with local subtitles. · Ch.13 JD Cinema publishes the daily 18:00 lineup short. · Ch.15 Sleep Cinema is planned as a daily 22:00 sleep ambience. · Ch.16 Munchkin Time-Slip: Fri 20:00 main · 20:15 short; Ch.10 Cider Action: Sat 22:00 main · 22:15 short; Ch.14 Map Geopolitics: Sat 09:00 main · 09:15 short; Ch.17 Secrets of the Body and the Brain: Wed 20:30 main · 20:45 short. · Ch.7 Mysteries of Life, Ch.8 History's Decisive Moment, Ch.11 JD-X: Night Frequency and Ch.15 Sleep Cinema are COMING SOON — no episode is public yet, so their slots begin with the first release (Ch.8 Wed 16 Dec 19:30 · Ch.11 Sun 17:00 · Ch.15 daily 22:00 · Ch.7 Mon 19:30).">· 1호 「입담 터진 월가의 여신」은 매주 월·수·금 밤 21:30 본편 + 21:35 쇼츠, 화·목·토·일은 휴방입니다. · 2호 「뒤집힌 밤 : 지워진 기억」은 매주 금요일 22:00 본편 + 22:15 쇼츠, 3호 「최후의 순간」은 매주 수요일 18:30 본편 + 18:45 쇼츠입니다. · JD-X는 18호 「JD-X 뮤직 : 앨범 · MV」(@JDXMusic_KR)에서 매주 수요일 20:00 신곡 1곡 MV, 매주 일요일 20:00 미니앨범(첫 주 5곡 → 매주 1곡씩 추가, 12곡이면 정규 1집)을 올리고, 토요일 20:00에는 월드투어 콘서트 영화를 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 동시 공개합니다(한국어 원음 + 현지 자막). · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 연결하는 1상영관 메인 로비입니다. · 15호 「Sleep Cinema」는 매일 22:00 잠자리 앰비언스로 편성 예정입니다. · 16호 「먼치킨 타임슬립 소설 극장」은 금 20:00 본편 + 20:15 쇼츠, 10호 「사이다 응징 액션 소설 극장」은 토 22:00 + 22:15 쇼츠, 14호 「지도 지정학」은 토 09:00 + 09:15 쇼츠, 17호 「수요 스페셜 : 인체와 뇌의 비밀」은 수 20:30 + 20:45 쇼츠입니다. · 7호 「생명의 신비」· 8호 「역사의 결정적 순간」· 11호 「JD-X : 밤의 주파수」· 15호 「Sleep Cinema」는 아직 첫 본편이 공개되지 않은 준비 중(COMING SOON) 채널로, 편성은 첫 공개와 함께 시작됩니다(8호 12/16 수 19:30 · 11호 일 17:00 · 15호 매일 22:00 · 7호 월 19:30).</p>
+         data-kr="· 1호 「입담 터진 월가의 여신」은 매주 월·수·금 밤 21:30 본편 + 21:35 쇼츠, 화·목·토·일은 휴방입니다. · 2호 「뒤집힌 밤」은 금 22:00 본편 + 22:15 쇼츠, 3호 「최후의 순간」은 수 18:30 본편 + 18:45 쇼츠입니다. · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 잇는 메인 로비입니다. · JD-X는 18호 「JD-X 뮤직 : 앨범 · MV」(@JDXMusic_KR)에서 수 20:00 신곡 MV, 일 20:00 미니앨범을 올리고, 토 20:00에는 월드투어 콘서트 영화를 한국 @JDAnimeMusic 단독으로 공개합니다. · 나머지 정규 편성 — 16호 금 20:00 · 10호 토 22:00 · 14호 토 09:00 · 17호 수 20:30 · 9호 일 21:00 · 12호 목 21:00 · 4호 화 19:30 · 5호 일 10:00 · 6호 토 10:00. · 아직 첫 편이 없는 준비 중(COMING SOON) 채널은 8호(12/16 수 19:30 첫 공개)와 11호(일 17:00 첫 공개 예정)이고, 편성은 첫 공개와 함께 시작됩니다."
+         data-en="· Ch.1 Wall Street Goddess: Mon·Wed·Fri 21:30 main · 21:35 short, off Tue·Thu·Sat·Sun. · Ch.2 Flipped Night: Fri 22:00 main · 22:15 short; Ch.3 The Last Moment: Wed 18:30 main · 18:45 short. · Ch.13 JD Cinema is the main lobby whose daily 18:00 lineup short ties every channel together. · JD-X: Ch.18 JD-X Music (@JDXMusic_KR) posts a one-song MV every Wed 20:00 and a mini-album every Sun 20:00; the world-tour concert film goes out Sat 20:00 on @JDAnimeMusic only. · The rest of the regular grid — Ch.16 Fri 20:00 · Ch.10 Sat 22:00 · Ch.14 Sat 09:00 · Ch.17 Wed 20:30 · Ch.9 Sun 21:00 · Ch.12 Thu 21:00 · Ch.4 Tue 19:30 · Ch.5 Sun 10:00 · Ch.6 Sat 10:00. · Still COMING SOON: Ch.8 (first release Wed 16 Dec 19:30) and Ch.11 (Sun 17:00).">· 1호 「입담 터진 월가의 여신」은 매주 월·수·금 밤 21:30 본편 + 21:35 쇼츠, 화·목·토·일은 휴방입니다. · 2호 「뒤집힌 밤」은 금 22:00 본편 + 22:15 쇼츠, 3호 「최후의 순간」은 수 18:30 본편 + 18:45 쇼츠입니다. · 13호 「JD 시네마」는 매일 18:00 오늘의 편성표 쇼츠로 전 채널을 잇는 메인 로비입니다. · JD-X는 18호 「JD-X 뮤직 : 앨범 · MV」(@JDXMusic_KR)에서 수 20:00 신곡 MV, 일 20:00 미니앨범을 올리고, 토 20:00에는 월드투어 콘서트 영화를 한국 @JDAnimeMusic 단독으로 공개합니다. · 나머지 정규 편성 — 16호 금 20:00 · 10호 토 22:00 · 14호 토 09:00 · 17호 수 20:30 · 9호 일 21:00 · 12호 목 21:00 · 4호 화 19:30 · 5호 일 10:00 · 6호 토 10:00. · 아직 첫 편이 없는 준비 중(COMING SOON) 채널은 8호(12/16 수 19:30 첫 공개)와 11호(일 17:00 첫 공개 예정)이고, 편성은 첫 공개와 함께 시작됩니다.</p>
     </div>
   </section>
 
@@ -488,10 +508,10 @@
 
   <section id="channels">
     <div class="sec-head">
-      <div class="sec-kicker">ORIGINAL CHANNELS · 01—18 + BONUS</div>
-      <h2 data-kr="JD 스튜디오가 제작하는 26개 채널" data-en="All 26 channels by JD Studio">JD 스튜디오가 제작하는 26개 채널</h2>
-      <p class="sec-sub" data-kr="1상영관(한국 18개 + 10초 부캐 2개) + 2상영관(글로벌 미국·일본·독일) + JCU 2대 신작 대문(배달 히어로·천재 닥터, 12/24 오픈) + 스페셜 뮤직관(JD-X 월드투어 콘서트 · 18호 앨범/MV) = 총 26개 채널. 카드를 누르면 유튜브 채널로 이동합니다."
-         data-en="Theater 1 (18 Korean + 2 10-sec bonus) + Theater 2 (US · Japan · Germany) + two JCU gateway channels (Delivery Hero · Genius Doctor, opening 12/24) + Special Music (JD-X world tour concert · Ch.18 album/MV) = 26 channels. Tap a card to open YouTube.">1상영관(한국 18개 + 10초 부캐 2개) + 2상영관(글로벌 미국·일본·독일) + JCU 2대 신작 대문(배달 히어로·천재 닥터, 12/24 오픈) + 스페셜 뮤직관(JD-X 월드투어 콘서트 · 18호 앨범/MV) = 총 26개 채널. 카드를 누르면 유튜브 채널로 이동합니다.</p>
+      <div class="sec-kicker">ELITE LINEUP · 2026.12.11</div>
+      <h2 data-kr="지금 달리는 정예 라인업" data-en="The elite lineup, on air now">지금 달리는 정예 라인업</h2>
+      <p class="sec-sub" data-kr="JCU 세계관 · 다큐·에세이·정보 · 투자 세 라인으로 정리한 라인업에 13호 「JD 시네마」 메인 로비와 JD-X 월드투어 콘서트관을 더했습니다. 2026년 12월 11일 위험 채널을 스톱하고 살아남은 채널만 남긴 정예 체제입니다. 카드를 누르면 유튜브 채널로 이동합니다."
+         data-en="Three lines — the JCU universe, documentary · essay · info, and investing — plus the Ch.13 JD Cinema main lobby and the JD-X world-tour concert hall. The elite slate that survived the Dec 11, 2026 reset, with the risky channels stopped. Tap a card to open YouTube.">JCU 세계관 · 다큐·에세이·정보 · 투자 세 라인으로 정리한 라인업에 13호 「JD 시네마」 메인 로비와 JD-X 월드투어 콘서트관을 더했습니다. 2026년 12월 11일 위험 채널을 스톱하고 살아남은 채널만 남긴 정예 체제입니다. 카드를 누르면 유튜브 채널로 이동합니다.</p>
     </div>
     <div class="ch-grid" id="chgrid"></div>
   </section>
@@ -500,8 +520,8 @@
     <div class="sec-head">
       <div class="sec-kicker">JD ENTERTAINMENT · JD-X</div>
       <h2 data-kr="JD-X — JD 엔터테인먼트 1호 아티스트" data-en="JD-X — JD Entertainment's first artist">JD-X — JD 엔터테인먼트 1호 아티스트</h2>
-      <p class="sec-sub" data-kr="3:3 혼성 6인조 버추얼 K-POP 밴드. 신곡 MV·미니앨범은 18호 「JD-X 뮤직 : 앨범 · MV」(@JDXMusic_KR)에서 — 매주 수요일 20:00(KST) 신곡 1곡 MV, 일요일 20:00(KST) 미니앨범(첫 주 5곡 → 12곡). 월드투어 콘서트 영화는 매주 토요일 20:00(KST) 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 한국어 원음 + 현지 자막으로 동시 공개합니다. 작사·작곡 겸둥이 · 노래 JD-X."
-         data-en="A six-piece 3:3 virtual K-POP band. New-song MVs and mini-albums live on Ch.18 JD-X Music (@JDXMusic_KR) — a one-song MV every Wednesday 20:00 KST and a mini-album every Sunday 20:00 KST (5 tracks to 12). The world-tour concert film goes out every Saturday 20:00 KST on @JDAnimeMusic (KR), @JDXDramaUS and @JDXDramaJP — Korean original audio with local subtitles. Lyrics &amp; music by Gyeomdung-i, sung by JD-X.">3:3 혼성 6인조 버추얼 K-POP 밴드. 신곡 MV·미니앨범은 18호 「JD-X 뮤직 : 앨범 · MV」(@JDXMusic_KR)에서 — 매주 수요일 20:00(KST) 신곡 1곡 MV, 일요일 20:00(KST) 미니앨범(첫 주 5곡 → 12곡). 월드투어 콘서트 영화는 매주 토요일 20:00(KST) 한국 @JDAnimeMusic · 미국 @JDXDramaUS · 일본 @JDXDramaJP 3개 채널에 한국어 원음 + 현지 자막으로 동시 공개합니다. 작사·작곡 겸둥이 · 노래 JD-X.</p>
+      <p class="sec-sub" data-kr="3:3 혼성 6인조 버추얼 K-POP 밴드. 신곡 MV·미니앨범은 18호 「JD-X 뮤직 : 앨범 · MV」(@JDXMusic_KR)에서 — 매주 수요일 20:00(KST) 신곡 1곡 MV, 일요일 20:00(KST) 미니앨범(첫 주 5곡 → 12곡). 월드투어 콘서트 영화는 매주 토요일 20:00(KST) 한국 @JDAnimeMusic 단독으로, 한국어 원음으로 공개합니다. 작사·작곡 겸둥이 · 노래 JD-X."
+         data-en="A six-piece 3:3 virtual K-POP band. New-song MVs and mini-albums live on Ch.18 JD-X Music (@JDXMusic_KR) — a one-song MV every Wednesday 20:00 KST and a mini-album every Sunday 20:00 KST (5 tracks to 12). The world-tour concert film goes out every Saturday 20:00 KST on @JDAnimeMusic only, in Korean original audio. Lyrics &amp; music by Gyeomdung-i, sung by JD-X.">3:3 혼성 6인조 버추얼 K-POP 밴드. 신곡 MV·미니앨범은 18호 「JD-X 뮤직 : 앨범 · MV」(@JDXMusic_KR)에서 — 매주 수요일 20:00(KST) 신곡 1곡 MV, 일요일 20:00(KST) 미니앨범(첫 주 5곡 → 12곡). 월드투어 콘서트 영화는 매주 토요일 20:00(KST) 한국 @JDAnimeMusic 단독으로, 한국어 원음으로 공개합니다. 작사·작곡 겸둥이 · 노래 JD-X.</p>
     </div>
     <div style="border-radius:16px;overflow:hidden;border:1px solid rgba(214,178,101,.4);box-shadow:0 16px 36px rgba(0,0,0,.5)">
       <img src="posters/jdx-six.jpg?v=20261211" width="1600" height="900" alt="JD-X 6인조 — 공식 공연복(여 올화이트·남 올블랙)으로 5만 석 스타디움 무대에 선 여섯 명의 뒷모습" loading="lazy" decoding="async" style="display:block;width:100%;height:auto">
@@ -547,15 +567,13 @@
       <a class="btn btn-gold" href="https://www.instagram.com/jdx.offcial/" target="_blank" rel="noopener" data-kr="📸 Instagram @jdx.offcial" data-en="📸 Instagram @jdx.offcial">📸 Instagram @jdx.offcial</a>
       <a class="btn btn-ghost" href="https://www.youtube.com/@JDXMusic_KR" target="_blank" rel="noopener" data-kr="🎵 @JDXMusic_KR · 앨범/MV" data-en="🎵 @JDXMusic_KR · Album/MV">🎵 @JDXMusic_KR · 앨범/MV</a>
       <a class="btn btn-ghost" href="https://www.youtube.com/@JDAnimeMusic" target="_blank" rel="noopener">🇰🇷 @JDAnimeMusic</a>
-      <a class="btn btn-ghost" href="https://www.youtube.com/@JDXDramaUS" target="_blank" rel="noopener">🇺🇸 @JDXDramaUS</a>
-      <a class="btn btn-ghost" href="https://www.youtube.com/@JDXDramaJP" target="_blank" rel="noopener">🇯🇵 @JDXDramaJP</a>
     </div>
   </section>
 
   <section id="about">
     <div class="sec-head">
       <div class="sec-kicker">THE STUDIO</div>
-      <h2 data-kr="하나의 스튜디오, 26개 채널 · 7개 JCU 세계관" data-en="One studio, 26 channels, seven JCU worlds">하나의 스튜디오, 26개 채널 · 7개 JCU 세계관</h2>
+      <h2 data-kr="하나의 스튜디오, 정예 15채널 · 7개 JCU 세계관" data-en="One studio, 15 elite channels, seven JCU worlds">하나의 스튜디오, 정예 15채널 · 7개 JCU 세계관</h2>
     </div>
     <div class="principles">
       <div class="principle">
@@ -567,8 +585,8 @@
       <div class="principle">
         <div class="principle-num">02 · CINEMA</div>
         <div class="principle-title" data-kr="채널별 전담 성우 · 시네마 연출" data-en="Dedicated voices, cinematic craft">채널별 전담 성우 · 시네마 연출</div>
-        <div class="principle-desc" data-kr="채널마다 전담 성우를 고정하고, 20컷 안팎의 실사·그래픽과 방송국급 사운드로 영화 같은 화면을 만듭니다. 13호·15호·부캐는 무성우로 승부합니다."
-             data-en="Each channel keeps its own voice, with 20-cut visuals and broadcast-grade sound. Ch.13, Ch.15 and the bonus channels are voice-free.">채널마다 전담 성우를 고정하고, 20컷 안팎의 실사·그래픽과 방송국급 사운드로 영화 같은 화면을 만듭니다. 13호·15호·부캐는 무성우로 승부합니다.</div>
+        <div class="principle-desc" data-kr="채널마다 전담 성우를 고정하고, 20컷 안팎의 실사·그래픽과 방송국급 사운드로 영화 같은 화면을 만듭니다. 13호 「JD 시네마」는 성우 없이 매일 18:00 편성표 숏폼으로 승부합니다."
+             data-en="Each channel keeps its own voice, with 20-cut visuals and broadcast-grade sound. Ch.13 JD Cinema goes voice-free with its daily 18:00 lineup short.">채널마다 전담 성우를 고정하고, 20컷 안팎의 실사·그래픽과 방송국급 사운드로 영화 같은 화면을 만듭니다. 13호 「JD 시네마」는 성우 없이 매일 18:00 편성표 숏폼으로 승부합니다.</div>
       </div>
       <div class="principle">
         <div class="principle-num">03 · ON TIME</div>
@@ -637,12 +655,19 @@
              data-en="Lead Lukas Weber · Sound &amp; Localization Hannah Müller">총괄 루카스 베버(Lukas Weber) · 사운드·로컬라이징 한나 뮐러(Hannah Müller)</div>
       </div>
     </div>
+    <div class="notice">
+      <div class="notice-kicker">ORIGINAL CREATION NOTICE · 창작 고지</div>
+      <p class="notice-lead" data-kr="기획·각본·연출·편집은 JD 스튜디오 사람이 직접 수행합니다."
+         data-en="Planning, screenwriting, directing and editing are all done by the people of JD Studio.">기획·각본·연출·편집은 JD 스튜디오 사람이 직접 수행합니다.</p>
+      <p data-kr="모든 채널의 이야기와 대본은 JD 스튜디오가 직접 쓰고, 연출·편집·사운드까지 스튜디오 제작진이 손으로 마무리합니다. 외부 음원·영상 소스를 쓰는 경우에는 권리와 출처를 확인해 표기하며, 무단 도용한 소재는 쓰지 않습니다."
+         data-en="Every story and script is written in-house, and the studio's own crew finishes the direction, edit and sound. Third-party music and footage are credited with verified rights; nothing is used without permission.">모든 채널의 이야기와 대본은 JD 스튜디오가 직접 쓰고, 연출·편집·사운드까지 스튜디오 제작진이 손으로 마무리합니다. 외부 음원·영상 소스를 쓰는 경우에는 권리와 출처를 확인해 표기하며, 무단 도용한 소재는 쓰지 않습니다.</p>
+    </div>
   </section>
 
   <section id="contact">
     <div class="contact">
-      <p data-kr="26개 채널의 광고·협찬 제안, 다뤄 주길 바라는 제보·주제가 있다면 공식 메일로 보내 주세요."
-         data-en="For sponsorships across the 26 channels, or a story you want us to cover, write to the studio.">26개 채널의 광고·협찬 제안, 다뤄 주길 바라는 제보·주제가 있다면 공식 메일로 보내 주세요.</p>
+      <p data-kr="정예 15채널의 광고·협찬 제안, 다뤄 주길 바라는 제보·주제가 있다면 공식 메일로 보내 주세요."
+         data-en="For sponsorships across the elite 15 channels, or a story you want us to cover, write to the studio.">정예 15채널의 광고·협찬 제안, 다뤄 주길 바라는 제보·주제가 있다면 공식 메일로 보내 주세요.</p>
       <p style="margin-top:8px"><a class="mail" href="mailto:jjjdlove@naver.com">jjjdlove@naver.com</a></p>
       <p style="margin-top:6px"><a class="mail" href="https://www.instagram.com/jdx.offcial/" target="_blank" rel="noopener">Instagram @jdx.offcial</a></p>
     </div>
@@ -650,7 +675,7 @@
 
   <footer>
     <span>© 2026 JD STUDIO · Original Digital Film Studio</span>
-    <span data-kr="26채널 · 글로벌 3개국 + JCU 2대 대문 · EN/KR" data-en="26 channels · Global 3 + JCU ×2 · EN/KR">26채널 · 글로벌 3개국 + JCU 2대 대문 · EN/KR</span>
+    <span data-kr="정예 15채널 + 메인 로비 + JD-X 콘서트관 · EN/KR" data-en="15 elite channels + main lobby + JD-X concert hall · EN/KR">정예 15채널 + 메인 로비 + JD-X 콘서트관 · EN/KR</span>
   </footer>
 </main>
 
@@ -662,86 +687,93 @@
 
 <script>
 const YT = "https://www.youtube.com/";
+
+/* 2026-12-11 정예 15채널 체제 — 위험 채널 스톱, 살아남은 라인업만.
+   g: jcu(JCU 세계관 7) / doc(다큐·에세이·정보) / invest(투자) / lobby(메인 로비) */
 const CH = [
-  {no:1,  id:"1ho",  c:"#d6b265", url:YT+"@입담터진월가의여신", name:{kr:"입담 터진 월가의 여신",en:"Wall Street Goddess"}, genre:{kr:"미국주식 · 실계좌",en:"STOCKS"}, tag:"STOCKS",
-   time:{kr:"월·수·금 21:30 · 21:35 쇼츠",en:"Mon·Wed·Fri 21:30 · 21:35 short"},
-   desc:{kr:"1억으로 시작해 7억 원대. 미국 3배 레버리지 실계좌를 매주 월·수·금 밤 9시 30분에 공개하는 경제 인포테인먼트.",en:"From $10K to $700K — a live 3x leveraged US account, opened every Mon·Wed·Fri at 21:30."}},
-  {no:2,  id:"2ho",  c:"#e0443e", url:YT+"@미스터리지워진기억", name:{kr:"뒤집힌 밤 : 지워진 기억",en:"Flipped Night"}, genre:{kr:"미스터리 실화",en:"MYSTERY"}, tag:"MYSTERY",
-   time:{kr:"매주 금 22:00 · 22:15 쇼츠",en:"Fri 22:00 · 22:15 short"},
-   desc:{kr:"한국·미국 실화 미스터리를 세 번 뒤집는 꼬리물기 반전으로 풀어내는 다큐.",en:"True-crime mystery documentaries with three nested twists."}},
-  {no:3,  id:"3ho",  c:"#ff7a3d", url:YT+"@최후의순간재난실화", name:{kr:"최후의 순간 재난 실화",en:"The Last Moment"}, genre:{kr:"재난 실화",en:"DISASTER"}, tag:"DISASTER",
-   time:{kr:"수 18:30 · 18:45 쇼츠",en:"Wed 18:30 · 18:45 short"},
-   desc:{kr:"거대 재난과 극한 생존 실화를 기록과 증언으로 복원한 다큐.",en:"Survival documentaries rebuilt from real disasters and testimony."}},
-  {no:4,  id:"4ho",  c:"#a98bff", url:YT+"@JD10sPlay", name:{kr:"화요 스페셜 : 어른의 서재",en:"The Adult's Library"}, genre:{kr:"심리 · 인문",en:"LIFE ESSAY"}, tag:"LIFE ESSAY",
-   time:{kr:"화 19:30 · 19:45 쇼츠",en:"Tue 19:30 · 19:45 short"},
-   desc:{kr:"4050을 위한 심리·인간관계·철학 에세이. 매주 화요일 한 주제로 완결되는 12~14분 에세이.",en:"Psychology, philosophy and life essays for grown-ups — one complete theme every Tuesday."}},
-  {no:5,  id:"5ho",  c:"#6fa8ff", url:YT+"@JD10sScale", name:{kr:"일요 스페셜 : 우주 스페이스",en:"Deep Space"}, genre:{kr:"우주 다큐",en:"SPACE"}, tag:"SPACE",
-   time:{kr:"일 10:00 · 10:15 쇼츠",en:"Sun 10:00 · 10:15 short"},
-   desc:{kr:"블랙홀·은하·심해까지, 우주의 스케일을 푸는 장편 과학 다큐.",en:"Long-form space science — black holes, galaxies, deep sea."}},
-  {no:6,  id:"6ho",  c:"#56d6a0", url:YT+"@toyoSpecial_JD", name:{kr:"토요 스페셜 : 세계의 기록",en:"Records of the World"}, genre:{kr:"미지 탐사",en:"WORLD"}, tag:"WORLD",
-   time:{kr:"토 10:00 · 10:15 쇼츠",en:"Sat 10:00 · 10:15 short"},
-   desc:{kr:"지도·지정학·메가프로젝트와 잊혀진 역사 대사건을 따라가는 다큐.",en:"Maps, geopolitics and forgotten chapters of history."}},
-  {no:7,  id:"7ho",  c:"#35c9a5", url:YT+"@생명의신비자연다큐", soon:true, name:{kr:"월요 스페셜 : 생명의 신비",en:"Mysteries of Life"}, genre:{kr:"자연 다큐",en:"NATURE"}, tag:"COMING SOON",
-   time:{kr:"월 19:30 예정 · 첫 화 준비 중",en:"Mon 19:30 (planned) · first episode soon"},
-   desc:{kr:"심해 11,000m부터 열대우림까지, 생명의 경이를 담은 자연 다큐. 아직 공개된 편이 없는 첫 화 준비 채널(COMING SOON)로, 편성은 첫 공개와 함께 시작됩니다.",en:"From 11,000 m deep to the rainforest — the wonder of life. No episode is public yet: a COMING SOON channel whose slot starts with its first release."}},
-  {no:8,  id:"8ho",  c:"#c9a227", url:YT+"@수요스페셜역사의결정", soon:true, name:{kr:"수요 스페셜 : 역사의 결정적 순간",en:"History's Decisive Moment"}, genre:{kr:"역사 다큐",en:"HISTORY"}, tag:"COMING SOON",
-   time:{kr:"12/16(수) 19:30 첫 공개 예정",en:"Wed 19:30 · first release 16 Dec"},
-   desc:{kr:"세계를 바꾼 하루를 지도와 3D 그래픽으로 복원한 역사 다큐. 아직 공개된 편이 없는 첫 화 준비 채널(COMING SOON)로, 12월 16일 수요일 19:30 첫 공개와 함께 편성이 시작됩니다.",en:"The single day that changed the world, rebuilt in 3D. No episode is public yet: a COMING SOON channel whose slot starts with its first release, Wed 16 Dec 19:30."}},
-  {no:9,  id:"9ho",  c:"#ff6fae", url:YT+"@일요로맨스극장", name:{kr:"달콤한 로맨스 소설 극장",en:"Sweet Romance Audio Novel"}, genre:{kr:"JCU · 학원 액션 로코",en:"JCU · SCHOOL ROM-COM"}, tag:"ROMANCE NOVEL",
+  /* ── JCU 세계관 7채널 ── */
+  {no:9,  g:"jcu", id:"9ho",  c:"#ff6fae", url:YT+"@일요로맨스극장", name:{kr:"달콤한 로맨스 소설 극장",en:"Sweet Romance Audio Novel"}, genre:{kr:"JCU · 학원 액션 로코",en:"JCU · SCHOOL ROM-COM"}, tag:"ROMANCE NOVEL",
    time:{kr:"일 21:00 · 21:15 쇼츠",en:"Sun 21:00 · 21:15 short"},
    desc:{kr:"같은 동네 학교 앞 분식집을 무대로 한 청춘 학원 액션 로코. JD-X 찐광팬 세희의 덕질, 그리고 음악실에서 새어 나온 세계관의 비밀이 엉뚱한 열애설로 번집니다. 4주 소파트 완결(1~3화 + 4주차 몰아보기 합본).",en:"Youth school action rom-com at the snack bar by the school in the same neighbourhood — a JD-X superfan's fandom and a music-room secret become a wild dating rumour. 4-week sub-arc, week 4 binge cut."}},
-  {no:10, id:"10ho", c:"#ff4d4d", url:YT+"@토요액션극장", name:{kr:"사이다 응징 액션 소설 극장",en:"Cider Action Audio Novel"}, genre:{kr:"JCU · 사이다 액션",en:"JCU · CIDER ACTION"}, tag:"ACTION NOVEL",
+  {no:10, g:"jcu", id:"10ho", c:"#ff4d4d", url:YT+"@토요액션극장", name:{kr:"사이다 응징 액션 소설 극장",en:"Cider Action Audio Novel"}, genre:{kr:"JCU · 사이다 액션",en:"JCU · CIDER ACTION"}, tag:"ACTION NOVEL",
    time:{kr:"토 22:00 · 22:15 쇼츠",en:"Sat 22:00 · 22:15 short"},
    desc:{kr:"같은 동네의 건달 보스와 열혈 여검사가 결계 균열로 돈을 버는 지하세력과 거대 흑막 태강그룹을 주먹과 법으로 응징하는 사이다 액션. 4주 소파트 완결(1~3화 + 4주차 몰아보기 합본).",en:"A neighbourhood boss and a hot-blooded swordswoman punish the underworld and the Taegang Group cashing in on the crack — 9·16 neighbours. 4-week sub-arc, week 4 binge cut."}},
-  {no:11, id:"11ho", c:"#ffb056", url:YT+"@jdx-night", soon:true, name:{kr:"JD-X : 밤의 주파수",en:"JD-X : Night Frequency"}, genre:{kr:"JCU · JD-X 사운드 가디언",en:"JCU · JD-X SOUND GUARDIAN"}, tag:"COMING SOON",
+  {no:11, g:"jcu", id:"11ho", c:"#ffb056", url:YT+"@jdx-night", soon:true, name:{kr:"JD-X : 밤의 주파수",en:"JD-X : Night Frequency"}, genre:{kr:"JCU · JD-X 사운드 가디언",en:"JCU · JD-X SOUND GUARDIAN"}, tag:"COMING SOON",
    time:{kr:"일 17:00 예정 · 첫 화 준비 중",en:"Sun 17:00 (planned) · first episode soon"},
    desc:{kr:"낮에는 고척돔 톱 아이돌(공식 공연복 · 여 올화이트·남 올블랙), 밤에는 결계 현장으로 순간이동해 전용 결계 전투복으로 변신 — 카이×미아가 노래 주파수로 도시의 결계를 봉인하는 JCU 7대 세계관의 결계 수호 허브. 4주 소파트 · 3개월(분기) 시즌제. 아직 공개된 편이 없는 첫 화 준비 채널(COMING SOON)로, 편성은 첫 공개와 함께 시작됩니다.",en:"Top idols at Gocheok Dome by day in the official stage outfits; at night they teleport to a barrier site in a dedicated combat suit — Kai × Mia seal the city with song frequencies, the guardian hub of the JCU's seven worlds. 4-week sub-arcs, 3-month seasons. No episode is public yet: a COMING SOON channel whose slot starts with its first release."}},
-  {no:12, id:"12ho", c:"#7ee081", url:YT+"@목요판타지극장", name:{kr:"먼치킨 무협 판타지소설",en:"Munchkin Wuxia Fantasy Novel"}, genre:{kr:"JCU · 먼치킨 무협",en:"JCU · MUNCHKIN WUXIA"}, tag:"WUXIA NOVEL",
+  {no:12, g:"jcu", id:"12ho", c:"#7ee081", url:YT+"@목요판타지극장", name:{kr:"먼치킨 무협 판타지소설",en:"Munchkin Wuxia Fantasy Novel"}, genre:{kr:"JCU · 먼치킨 무협",en:"JCU · MUNCHKIN WUXIA"}, tag:"WUXIA NOVEL",
    time:{kr:"목 21:00 · 21:15 쇼츠",en:"Thu 21:00 · 21:15 short"},
    desc:{kr:"불로의 영물 열매를 먹은 절대고수가 지게꾼 행세로 망해 가던 무림맹을 되살리는 먼치킨 사이다 무협 — 천 년 전 음공으로 세운 고대 결계의 기원. 4주 소파트 완결(1~3화 + 4주차 몰아보기 합본).",en:"An ageless master hides as a porter to rebuild a crumbling clan — munchkin cider wuxia and the origin of the ancient barrier. 4-week sub-arc, week 4 binge cut."}},
-  {no:13, id:"13ho", c:"#c8a5ff", url:YT+"@JD시네마", name:{kr:"JD 시네마",en:"JD Cinema"}, genre:{kr:"1상영관 메인 로비",en:"MAIN LOBBY"}, tag:"GLOBAL",
-   time:{kr:"매일 18:00 · 오늘의 편성표",en:"Daily 18:00 · Lineup"},
-   desc:{kr:"26개 채널의 공식 예고편과 매일 18:00 편성표 쇼츠로 시청자를 모으는 스튜디오의 얼굴.",en:"The official trailer house for all 26 channels — daily 18:00 lineup hub."}},
-  {no:14, id:"14ho", c:"#3fc8b0", url:YT+"@지도지정학", name:{kr:"지도 지정학",en:"Map Geopolitics"}, genre:{kr:"탐사 · 국경 다큐",en:"GEOPOLITICS"}, tag:"GEOPOLITICS",
-   time:{kr:"토 09:00 · 09:15 쇼츠",en:"Sat 09:00 · 09:15 short"},
-   desc:{kr:"국경과 지도가 숨긴 지정학 — 위성과 지도로 읽는 세계의 판.",en:"The geopolitics hidden in borders and maps, read by satellite."}},
-  {no:15, id:"15ho", c:"#8f9bff", url:YT+"@수면시네마", soon:true, name:{kr:"Sleep Cinema",en:"Sleep Cinema"}, genre:{kr:"ENGLISH SLEEP ASMR",en:"ENGLISH SLEEP ASMR"}, tag:"COMING SOON",
-   time:{kr:"매일 22:00 예정 · 첫 본편 준비 중",en:"Daily 22:00 (planned) · first episode soon"},
-   desc:{kr:"Lights off, three minutes, asleep — English ambient sleep cinema. 아직 공개된 본편이 없는 첫 본편 준비 채널(COMING SOON)로, 첫 본편과 함께 매일 22:00 편성이 시작됩니다.",en:"Lights off, three minutes, asleep — English ambient sleep cinema. No full episode is public yet: a COMING SOON channel whose daily 22:00 slot starts with the first release."}},
-  {no:16, id:"16ho", c:"#f0c460", url:YT+"@금요타임슬립극장", name:{kr:"먼치킨 타임슬립 소설 극장",en:"Munchkin Time-Slip Novel"}, genre:{kr:"JCU · 타임슬립",en:"JCU · TIME-SLIP"}, tag:"TIME-SLIP NOVEL",
+  {no:16, g:"jcu", id:"16ho", c:"#f0c460", url:YT+"@금요타임슬립극장", name:{kr:"먼치킨 타임슬립 소설 극장",en:"Munchkin Time-Slip Novel"}, genre:{kr:"JCU · 타임슬립",en:"JCU · TIME-SLIP"}, tag:"TIME-SLIP NOVEL",
    time:{kr:"금 20:00 · 20:15 쇼츠",en:"Fri 20:00 · 20:15 short"},
    desc:{kr:"오늘 아침 7시 서울에서 터진 결계 균열이 매일 되감기는 타임루프의 최전선. 재벌 한량 남주(9호 한준의 친형) × 열혈 여기자가 그날을 다시 삽니다. 4주 소파트 완결(1~3화 + 4주차 몰아보기 합본).",en:"The crack over Seoul at 7 a.m. becomes a daily time loop — a chaebol heir (Ch.9's brother) and a reporter live it again. 4-week sub-arc, week 4 binge cut."}},
-  {no:17, id:"17ho", c:"#5fd6c8", url:YT+"@수요스페셜인체와뇌의", name:{kr:"수요 스페셜 : 인체와 뇌의 비밀",en:"Secrets of the Body and the Brain"}, genre:{kr:"인체 · 뇌과학",en:"BODY & BRAIN"}, tag:"BODY & BRAIN",
-   time:{kr:"수 20:30 · 20:45 쇼츠",en:"Wed 20:30 · 20:45 short"},
-   desc:{kr:"사흘 밤을 새우면 몸에서 가장 먼저 배신하는 장기는? 면역·뉴런·호르몬을 캐릭터로 세워 풀어내는 몸속 전쟁 드라마.",en:"Three nights awake — which organ betrays you first? Immunity, neurons and hormones as an inside war."}},
-  {no:18, id:"18ho", c:"#b46bff", url:YT+"@JDXMusic_KR", name:{kr:"JD-X 뮤직 : 앨범 · MV",en:"JD-X Music : Album · MV"}, genre:{kr:"JD-X 앨범 · 신곡 MV",en:"JD-X ALBUM &amp; MV"}, tag:"JD-X MUSIC · KST",
+  {no:18, g:"jcu", id:"18ho", c:"#b46bff", url:YT+"@JDXMusic_KR", name:{kr:"JD-X 뮤직 : 앨범 · MV",en:"JD-X Music : Album · MV"}, genre:{kr:"JD-X 앨범 · 신곡 MV",en:"JD-X ALBUM &amp; MV"}, tag:"JD-X MUSIC · KST",
    time:{kr:"수 20:00 신곡 MV · 일 20:00 미니앨범",en:"Wed 20:00 new MV · Sun 20:00 mini-album"},
    desc:{kr:"JD-X 공식 앨범 · 뮤직비디오 전용 채널. 매주 수요일 20:00 신곡 1곡 MV를, 매주 일요일 20:00에는 미니앨범 플레이리스트(첫 주 5곡 → 매주 신곡 1곡씩 추가, 12곡이면 정규 1집 완성)를 올립니다. JCU 세계관 공식 사운드트랙.",en:"JD-X's official album and music-video channel — a one-song MV every Wednesday 20:00 and a mini-album playlist every Sunday 20:00 (five tracks in week one, one new song added weekly until the 12-track first album is complete). The official JCU soundtrack."}},
-  {no:17, id:"lab",  bonus:true, c:"#4ff0e0", url:YT+"@JD10sLab", name:{kr:"JD 10s Lab",en:"JD 10s Lab"}, genre:{kr:"10s CHALLENGE",en:"10s CHALLENGE"}, tag:"10s LAB · EN",
-   time:{kr:"Flexible · 10s English Shorts",en:"Flexible · 10-second shorts"},
-   desc:{kr:"Spot the difference, illusions, color tests — a 10-second challenge with no language barrier.",en:"Spot the difference, illusions, color tests — a 10-second challenge with no language."}},
-  {no:18, id:"race", bonus:true, c:"#ff9d4d", url:YT+"@JD10sRace", name:{kr:"JD 10s Race",en:"JD 10s Race"}, genre:{kr:"10s MARBLE RACE",en:"10s MARBLE RACE"}, tag:"10s RACE · EN",
-   time:{kr:"Flexible · 10s English Shorts",en:"Flexible · EN 10s shorts"},
-   desc:{kr:"Pick a color, call the winner — English 10-second marble races.",en:"Pick a color, call the winner — English 10-second marble races."}},
-  {no:"G1", id:"us1", global:true, c:"#ffd166", url:YT+"@JDXDramaUS", name:{kr:"🇺🇸 JD-X 월드투어 콘서트 US",en:"🇺🇸 JD-X World Tour Concert US"}, genre:{kr:"US · 월드투어 콘서트",en:"US · WORLD TOUR CONCERT"}, tag:"GLOBAL · WORLD TOUR · EN",
-   time:{kr:"일·목 09:00 KST (미국 토·수 19:00 EST)",en:"Sun·Thu 09:00 KST (Sat·Wed 19:00 EST)"},
-   desc:{kr:"JD-X 월드투어 콘서트 전용(미국). 매주 8분 풀 스타디움 콘서트 영화를 한국어 원음 + 영어 자막으로 — 35mm 느와르 다큐 인터뷰와 5만 석 스타디움 라이브 3곡. 신곡 MV·미니앨범은 18호 「JD-X 뮤직」(@JDXMusic_KR)에서.",en:"The US channel of the JD-X world tour — the 8-minute full-stadium concert film every week, Korean original with English subtitles: 35mm noir interviews and a three-song stadium live. New MVs and mini-albums on Ch.18 JD-X Music (@JDXMusic_KR)."}},
-  {no:"G2", id:"in2", global:true, converted:true, c:"#ffc63c", url:YT+"@jcu-hero", name:{kr:"⚡ JCU : 배달 히어로",en:"⚡ JCU : Delivery Hero"}, genre:{kr:"JCU · 차기 히어로 대문 (구 인도 2호)",en:"JCU · NEXT HERO GATEWAY (ex-India Ch.2)"}, tag:"COMING SOON · 12/24",
-   time:{kr:"12/24 오픈 예정 · KST",en:"Opens 12/24 · KST"},
-   desc:{kr:"구 인도 2호를 전환한 차기 히어로 대문. 변신 전에는 능력이 전혀 없는 완전 평범한 분식집 배달부이고, 변신해야만 S급 히어로 능력이 생기는 JCU 코믹 히어로 — 12/24 오픈 예정입니다.",en:"The next-hero gateway (ex-India Ch.2): an ordinary snack-bar delivery rider with zero powers before the transformation — only the transformation unlocks S-Class abilities. Opens 12/24."}},
-  {no:"G3", id:"es3", global:true, converted:true, c:"#5fd3ff", url:YT+"@jcu-doctor", name:{kr:"🩺 JCU : 천재 닥터",en:"🩺 JCU : Genius Doctor"}, genre:{kr:"JCU · 차기 의학 사이다 대문 (구 스페인어 3호)",en:"JCU · NEXT MEDICAL CIDER GATEWAY (ex-Spanish Ch.3)"}, tag:"COMING SOON · 12/24",
-   time:{kr:"12/24 오픈 예정 · KST",en:"Opens 12/24 · KST"},
-   desc:{kr:"매 편 새로운 환자와 인물이 절절한 사연으로 이야기를 끌고 가다가, 마지막에 천재 닥터의 압도적 의학 실력과 팩트 폭행으로 통쾌한 사이다를 날리고 완결되는 옴니버스. 구 스페인어 3호 자리의 차기 의학 사이다 대문으로 12/24 오픈 예정입니다.",en:"Every episode a new patient and a desperate story build the pull, then the genius doctor lands an overwhelming fact-check cider — an omnibus on the medical-cider gateway (ex-Spanish Ch.3). Opens 12/24."}},
-  {no:"G4", id:"jp4", global:true, c:"#ff6b81", url:YT+"@JDXDramaJP", name:{kr:"🇯🇵 JD-X 월드투어 콘서트 JP",en:"🇯🇵 JD-X World Tour Concert JP"}, genre:{kr:"JAPAN · 월드투어 콘서트",en:"JAPAN · WORLD TOUR CONCERT"}, tag:"GLOBAL · WORLD TOUR · JP",
+  {no:"SP", g:"jcu", id:"music", c:"#ff4fd8", url:YT+"@JDAnimeMusic", name:{kr:"🎤 JD-X 월드투어 콘서트",en:"🎤 JD-X World Tour Concert"}, genre:{kr:"KR · JD-X 콘서트 영화",en:"KR · JD-X CONCERT FILM"}, tag:"JD-X · WORLD TOUR",
    time:{kr:"토 20:00 콘서트 영화 (KST)",en:"Sat 20:00 concert film (KST)"},
-   desc:{kr:"JD-X ワールドツアーコンサート専用チャンネル（日本）。毎週土曜20:00、フルライブ劇場版を韓国語オリジナル音声＋日本語字幕で。新曲MV・ミニアルバムは18号「JD-X ミュージック」(@JDXMusic_KR)で。",en:"The Japan channel of the JD-X world tour — a full stadium concert film every Saturday 20:00 KST, Korean original audio with Japanese subtitles. New MVs and mini-albums on Ch.18 JD-X Music (@JDXMusic_KR)."}},
-  {no:"G5", id:"de5", global:true, c:"#7bed9f", url:YT+"@JD시네마", name:{kr:"🇩🇪 Nacht & Regen · Schlafmusik",en:"🇩🇪 Nacht & Regen · Schlafmusik"}, genre:{kr:"SCHLAF · KAMINFEUER",en:"GERMANY · SLEEP & RAIN"}, tag:"GLOBAL · DE",
-   time:{kr:"Täglich 22:00 CET",en:"Daily 22:00 CET"},
-   desc:{kr:"Knistern des Kaminfeuers und sanfter Regen in der Winterhütte — für tiefen Schlaf und Ruhe.",en:"Crackling fireplace & soft winter rain in an Alpine cabin — deep sleep & relaxation."}},
-  {no:"SP", id:"music", bonus:false, c:"#ff4fd8", url:YT+"@JDAnimeMusic", name:{kr:"🎤 JD-X 월드투어 콘서트",en:"🎤 JD-X World Tour Concert"}, genre:{kr:"KR · JD-X 콘서트 영화",en:"KR · JD-X CONCERT FILM"}, tag:"JD-X · WORLD TOUR",
-   time:{kr:"토 20:00 콘서트 영화 (KST)",en:"Sat 20:00 concert film (KST)"},
-   desc:{kr:"JD-X 공식 월드투어 콘서트 전용 채널. 매주 토요일 밤 8시, 파리·도쿄돔·서울·뉴욕으로 이어지는 5만 석 스타디움 풀 라이브 콘서트 영화를 한국어 원음으로 공개합니다. 신곡 MV·미니앨범은 18호 「JD-X 뮤직」(@JDXMusic_KR)에서.",en:"JD-X's official world-tour concert channel — every Saturday 20:00 KST a 50,000-seat stadium concert film from Paris, Tokyo Dome, Seoul and New York, Korean original audio. New MVs and mini-albums live on Ch.18 JD-X Music (@JDXMusic_KR)."}},
+   desc:{kr:"JD-X 공식 월드투어 콘서트 전용 채널 — 한국 단독 집중. 매주 토요일 밤 8시, 파리·도쿄돔·서울·뉴욕으로 이어지는 5만 석 스타디움 풀 라이브 콘서트 영화를 한국어 원음으로 공개합니다. 신곡 MV·미니앨범은 18호 「JD-X 뮤직」(@JDXMusic_KR)에서.",en:"JD-X's official world-tour concert channel, focused on Korea — every Saturday 20:00 KST a 50,000-seat stadium concert film from Paris, Tokyo Dome, Seoul and New York, Korean original audio. New MVs and mini-albums live on Ch.18 JD-X Music (@JDXMusic_KR)."}},
+
+  /* ── 다큐 · 에세이 · 정보 ── */
+  {no:2,  g:"doc", id:"2ho",  c:"#e0443e", url:YT+"@미스터리지워진기억", name:{kr:"뒤집힌 밤 : 지워진 기억",en:"Flipped Night"}, genre:{kr:"실화 정보 다큐",en:"TRUE-STORY INFO DOC"}, tag:"TRUE INFO DOC",
+   time:{kr:"매주 금 22:00 · 22:15 쇼츠",en:"Fri 22:00 · 22:15 short"},
+   desc:{kr:"한국·미국 실화 사건을 기록·증언·공개 자료로 되짚는 정보 다큐. 세 번 뒤집는 꼬리물기 구성으로 사실과 해석을 나눠 보여주고, 확인되지 않은 것은 확인되지 않았다고 밝힙니다.",en:"A true-story info doc that retraces Korean and US cases through records, testimony and public documents — three nested turns that keep fact and interpretation apart, and say plainly what is unconfirmed."}},
+  {no:3,  g:"doc", id:"3ho",  c:"#ff7a3d", url:YT+"@최후의순간재난실화", name:{kr:"최후의 순간 재난 실화",en:"The Last Moment"}, genre:{kr:"재난 실화",en:"DISASTER"}, tag:"DISASTER",
+   time:{kr:"수 18:30 · 18:45 쇼츠",en:"Wed 18:30 · 18:45 short"},
+   desc:{kr:"거대 재난과 극한 생존 실화를 기록과 증언으로 복원한 다큐.",en:"Survival documentaries rebuilt from real disasters and testimony."}},
+  {no:4,  g:"doc", id:"4ho",  c:"#a98bff", url:YT+"@JD10sPlay", name:{kr:"화요 스페셜 : 어른의 서재",en:"The Adult's Library"}, genre:{kr:"심리 · 인문",en:"LIFE ESSAY"}, tag:"LIFE ESSAY",
+   time:{kr:"화 19:30 · 19:45 쇼츠",en:"Tue 19:30 · 19:45 short"},
+   desc:{kr:"4050을 위한 심리·인간관계·철학 에세이. 매주 화요일 한 주제로 완결되는 12~14분 에세이.",en:"Psychology, philosophy and life essays for grown-ups — one complete theme every Tuesday."}},
+  {no:5,  g:"doc", id:"5ho",  c:"#6fa8ff", url:YT+"@JD10sScale", name:{kr:"일요 스페셜 : 우주 스페이스",en:"Deep Space"}, genre:{kr:"우주 다큐",en:"SPACE"}, tag:"SPACE",
+   time:{kr:"일 10:00 · 10:15 쇼츠",en:"Sun 10:00 · 10:15 short"},
+   desc:{kr:"블랙홀·은하·심해까지, 우주의 스케일을 푸는 장편 과학 다큐.",en:"Long-form space science — black holes, galaxies, deep sea."}},
+  {no:6,  g:"doc", id:"6ho",  c:"#56d6a0", url:YT+"@toyoSpecial_JD", name:{kr:"토요 스페셜 : 세계의 기록",en:"Records of the World"}, genre:{kr:"미지 탐사",en:"WORLD"}, tag:"WORLD",
+   time:{kr:"토 10:00 · 10:15 쇼츠",en:"Sat 10:00 · 10:15 short"},
+   desc:{kr:"지도·지정학·메가프로젝트와 잊혀진 역사 대사건을 따라가는 다큐.",en:"Maps, geopolitics and forgotten chapters of history."}},
+  {no:8,  g:"doc", id:"8ho",  c:"#c9a227", url:YT+"@수요스페셜역사의결정", soon:true, name:{kr:"수요 스페셜 : 역사의 결정적 순간",en:"History's Decisive Moment"}, genre:{kr:"역사 다큐",en:"HISTORY"}, tag:"COMING SOON",
+   time:{kr:"12/16(수) 19:30 첫 공개 예정",en:"Wed 19:30 · first release 16 Dec"},
+   desc:{kr:"세계를 바꾼 하루를 지도와 3D 그래픽으로 복원한 역사 다큐. 아직 공개된 편이 없는 첫 화 준비 채널(COMING SOON)로, 12월 16일 수요일 19:30 첫 공개와 함께 편성이 시작됩니다.",en:"The single day that changed the world, rebuilt in 3D. No episode is public yet: a COMING SOON channel whose slot starts with its first release, Wed 16 Dec 19:30."}},
+  {no:14, g:"doc", id:"14ho", c:"#3fc8b0", url:YT+"@지도지정학", name:{kr:"지도 지정학",en:"Map Geopolitics"}, genre:{kr:"탐사 · 국경 다큐",en:"GEOPOLITICS"}, tag:"GEOPOLITICS",
+   time:{kr:"토 09:00 · 09:15 쇼츠",en:"Sat 09:00 · 09:15 short"},
+   desc:{kr:"국경과 지도가 숨긴 지정학 — 위성과 지도로 읽는 세계의 판.",en:"The geopolitics hidden in borders and maps, read by satellite."}},
+  {no:17, g:"doc", id:"17ho", c:"#5fd6c8", url:YT+"@수요스페셜인체와뇌의", name:{kr:"수요 스페셜 : 인체와 뇌의 비밀",en:"Secrets of the Body and the Brain"}, genre:{kr:"인체 · 뇌과학",en:"BODY & BRAIN"}, tag:"BODY & BRAIN",
+   time:{kr:"수 20:30 · 20:45 쇼츠",en:"Wed 20:30 · 20:45 short"},
+   desc:{kr:"사흘 밤을 새우면 몸에서 가장 먼저 배신하는 장기는? 면역·뉴런·호르몬을 캐릭터로 세워 풀어내는 몸속 전쟁 드라마.",en:"Three nights awake — which organ betrays you first? Immunity, neurons and hormones as an inside war."}},
+
+  /* ── 투자 ── */
+  {no:1,  g:"invest", id:"1ho", c:"#d6b265", url:YT+"@입담터진월가의여신", name:{kr:"입담 터진 월가의 여신",en:"Wall Street Goddess"}, genre:{kr:"미국주식 · 실계좌",en:"STOCKS"}, tag:"STOCKS",
+   time:{kr:"월·수·금 21:30 · 21:35 쇼츠",en:"Mon·Wed·Fri 21:30 · 21:35 short"},
+   desc:{kr:"1억으로 시작해 7억 원대. 미국 3배 레버리지 실계좌를 매주 월·수·금 밤 9시 30분에 공개하는 경제 인포테인먼트.",en:"From $10K to $700K — a live 3x leveraged US account, opened every Mon·Wed·Fri at 21:30."}},
+
+  /* ── 메인 로비 ── */
+  {no:13, g:"lobby", id:"13ho", c:"#c8a5ff", url:YT+"@JD시네마", name:{kr:"JD 시네마",en:"JD Cinema"}, genre:{kr:"메인 로비 · 편성 허브",en:"MAIN LOBBY · LINEUP HUB"}, tag:"LOBBY",
+   time:{kr:"매일 18:00 · 오늘의 편성표",en:"Daily 18:00 · Lineup"},
+   desc:{kr:"정예 라인업 전체의 공식 예고편과 매일 18:00 편성표 쇼츠로 시청자를 모으는 스튜디오의 얼굴.",en:"The official trailer house for the whole elite slate — daily 18:00 lineup hub."}}
 ];
+
+const GROUPS = [
+  {id:"jcu", kicker:"JCU · 7 CHANNELS",
+   title:{kr:"JCU 세계관 7채널",en:"JCU universe · 7 channels"},
+   sub:{kr:"하나의 결계에서 갈라진 일곱 이야기 — 소설 5채널 + 18호 JD-X 뮤직 + 월드투어 콘서트관",
+        en:"Seven stories from one barrier — five novel channels + Ch.18 JD-X Music + the world-tour concert hall"}},
+  {id:"doc", kicker:"DOCUMENTARY · ESSAY · INFO",
+   title:{kr:"다큐 · 에세이 · 정보",en:"Documentary · Essay · Info"},
+   sub:{kr:"실화·역사·과학·지정학·인체 — 정해진 요일과 시간에 한 편씩 완결되는 정보 채널",
+        en:"True stories, history, science, geopolitics, the body — one complete episode in its own slot"}},
+  {id:"invest", kicker:"INVESTING · 1 CHANNEL",
+   title:{kr:"투자 · 1채널",en:"Investing · 1 channel"},
+   sub:{kr:"미국주식 3배 레버리지 실계좌 — 매주 월·수·금 밤 9시 30분",
+        en:"A live 3x leveraged US account — Mon·Wed·Fri at 21:30"}},
+  {id:"lobby", kicker:"MAIN LOBBY",
+   title:{kr:"메인 로비",en:"Main lobby"},
+   sub:{kr:"매일 18:00 편성표 쇼츠로 전 채널을 잇는 13호 「JD 시네마」",
+        en:"Ch.13 JD Cinema — the daily 18:00 lineup that ties every channel together"}}
+];
+
+const RESTING = {
+  kr:"※ 2026-12-11 정예 개편으로 지금은 쉬는 채널 — 7호 「생명의 신비」 · 15호 「Sleep Cinema」 · 🇺🇸 @JDXDramaUS · 🇯🇵 @JDXDramaJP · 🇯🇵 深夜の東京 · 🇩🇪 Nacht & Regen · 10초 부캐 2개(JD 10s Lab · JD 10s Race) · 인도 2호 · 스페인 3호. 재개하면 편성표와 이 자리에 다시 올립니다.",
+  en:"※ Resting since the Dec 11, 2026 elite reset — Ch.7, Ch.15 Sleep Cinema, @JDXDramaUS, @JDXDramaJP, 深夜の東京, Nacht & Regen, both 10-second channels (JD 10s Lab · JD 10s Race), India Ch.2 and Spain Ch.3. They return here and to the schedule when they resume."
+};
 
 const DAYS = [
   {k:"MON", kr:"월", en:"MON"},
@@ -762,7 +794,7 @@ const ROWS = [
     MON:[13], TUE:[13], WED:[13], THU:[13], FRI:[13], SAT:[13], SUN:[13]}},
   {t:"18:30", note:{kr:"재난 실화",en:"Disaster"}, cells:{ WED:[3] }},
   {t:"19:30", note:{kr:"스페셜 다큐",en:"Special docs"}, cells:{
-    MON:[7], TUE:[4], WED:[8]}},
+    TUE:[4], WED:[8]}},
   {t:"20:00", note:{kr:"JD-X 뮤직 · 타임슬립 극장",en:"JD-X music · Time-slip"}, cells:{
     WED:[18], FRI:[16], SAT:["SP"], SUN:[18]}},
   {t:"20:30", note:{kr:"인체·뇌 다큐",en:"Body & brain"}, cells:{ WED:[17] }},
@@ -770,26 +802,28 @@ const ROWS = [
     THU:[12], SUN:[9]}},
   {t:"21:30", note:{kr:"미국주식 · 21:35 쇼츠",en:"US stocks · 21:35 short"}, cells:{
     MON:[1], WED:[1], FRI:[1]}},
-  {t:"22:00", note:{kr:"미스터리 · 액션 · 수면 · 22:15 쇼츠",en:"Mystery · Action · Sleep · 22:15 short"}, cells:{
-    MON:[15], TUE:[15], WED:[15], THU:[15], FRI:[2,15], SAT:[10,15], SUN:[15]}},
-  {t:"GLOBAL", note:{kr:"현지 시간 기준",en:"Local Prime Time"}, cells:{
-    MON:["G5"], TUE:["G5"], WED:["G5"], THU:["G1","G5"], FRI:["G5"], SAT:["G4","G5"], SUN:["G1","G5"]}}
+  {t:"22:00", note:{kr:"미스터리 · 액션 · 22:15 쇼츠",en:"Mystery · Action · 22:15 short"}, cells:{
+    FRI:[2], SAT:[10]}}
 ];
 
 let LANG = "kr";
-const byNo = Object.fromEntries(CH.filter(c => !c.bonus).map(c => [c.no, c]));
+const byNo = Object.fromEntries(CH.map(c => [c.no, c]));
 const hexA = (hex, a) => {
   const h = hex.replace("#","");
   const n = parseInt(h,16);
   return `rgba(${(n>>16)&255},${(n>>8)&255},${n&255},${a})`;
 };
 
+function chNo(c) {
+  if (c.id === "music") return "JD-X";
+  return typeof c.no === "number" ? "CH " + String(c.no).padStart(2,"0") : String(c.no);
+}
+
 function ttSlot(c, extra) {
   const nm = c.name[LANG].replace(" : ", " · ");
-  const noLabel = c.id === "music" ? "JD-X" : typeof c.no === "number" ? "CH " + String(c.no).padStart(2,"0") : c.no;
   const soon = !!c.soon;
   return `<a class="tt-slot${soon ? " soon" : ""}" href="${c.url}" target="_blank" rel="noopener" style="--c:${c.c};--cs:${hexA(c.c,.18)}" aria-label="${c.name[LANG]}">
-    <span class="tt-no">${noLabel}${extra ? " · "+extra : ""}${soon ? " · SOON" : ""}</span>
+    <span class="tt-no">${chNo(c)}${extra ? " · "+extra : ""}${soon ? " · SOON" : ""}</span>
     <span class="tt-name">${nm}</span>
     <span class="tt-meta">${soon ? (LANG === "kr" ? "COMING SOON · 준비 중" : "COMING SOON") : c.tag}</span>
   </a>`;
@@ -811,9 +845,6 @@ function renderTable() {
       nos.forEach(n => {
         if (r.t==="21:30" && n===1) inner += ttSlot(byNo[1], LANG==="kr"?"본편":"MAIN");
         else if (r.t==="18:00" && n===13) inner += ttSlot(byNo[13], LANG==="kr"?"편성표":"LINEUP");
-        else if (n==="G1") inner += ttSlot(byNo["G1"], LANG==="kr"?"09:00 KST":"09:00 KST");
-        else if (n==="G4") inner += ttSlot(byNo["G4"], "20:00 KST · JP");
-        else if (n==="G5") inner += ttSlot(byNo["G5"], "22:00 CET");
         else if (n===18 && r.t==="20:00") inner += ttSlot(byNo[18], d.k==="WED" ? (LANG==="kr"?"신곡 MV":"NEW MV") : (LANG==="kr"?"미니앨범":"ALBUM"));
         else if (n==="SP") inner += ttSlot(byNo["SP"], LANG==="kr"?"콘서트 영화":"CONCERT");
         else inner += ttSlot(byNo[n], "");
@@ -825,30 +856,36 @@ function renderTable() {
 }
 
 function renderLegend() {
-  const used = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,"G1","G2","G3","G4","G5"];
-  document.getElementById("legend").innerHTML = used.map(n => {
-    const c = byNo[n];
-    const lbl = typeof n === "number" ? "CH "+n : n;
+  document.getElementById("legend").innerHTML = CH.map(c => {
+    const lbl = c.id === "music" ? "JD-X" : (typeof c.no === "number" ? "CH "+c.no : String(c.no));
     return `<span><i style="background:${c.c}"></i>${lbl} ${c.tag}</span>`;
   }).join("");
 }
 
-function renderWall() {
-  document.getElementById("theaterwall").innerHTML = CH.map(c => {
-    const num = c.bonus ? (c.id === "lab" ? "LAB" : "RACE") : (c.converted ? "JCU" : (c.global ? c.no : String(c.no).padStart(2,"0") + "호"));
-    return `
-      <a class="novel-card${c.soon ? " soon" : ""}" href="${c.url}" target="_blank" rel="noopener" title="${c.name[LANG]}">
-        <span class="novel-poster"><img src="posters/ch-${c.id}.jpg?v=20261211g" alt="${c.name[LANG]}" loading="lazy" decoding="async">${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}</span>
-        <div class="novel-cap">${num} · ${c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"")}</div>
+function posterCard(c) {
+  const num = c.id === "music" ? "JD-X" : (typeof c.no === "number" ? String(c.no).padStart(2,"0") + "호" : String(c.no));
+  const nm = c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"");
+  return `
+      <a class="novel-card${c.soon ? " soon" : ""}" href="${c.url}" target="_blank" rel="noopener" title="${nm}">
+        <span class="novel-poster"><img src="posters/ch-${c.id}.jpg?v=20261211h" alt="${nm}" loading="lazy" decoding="async">${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}</span>
+        <div class="novel-cap">${num} · ${nm}</div>
       </a>`;
-  }).join("");
+}
+
+function renderWall() {
+  document.getElementById("theaterwall").innerHTML = GROUPS.map(g => `
+    <div class="wall-head"><b>${g.title[LANG]}</b><span>${g.sub[LANG]}</span></div>
+    <div class="novel-gallery">${CH.filter(c => c.g === g.id).map(posterCard).join("")}</div>`).join("")
+    + `<p class="tt-note"><span data-kr="${RESTING.kr}" data-en="${RESTING.en}">${RESTING[LANG]}</span></p>`;
 }
 
 function renderCards() {
-  document.getElementById("chgrid").innerHTML = CH.map(c => `
+  document.getElementById("chgrid").innerHTML = GROUPS.map(g => {
+    const head = `<div class="ch-group-head"><b>${g.title[LANG]}</b><span>${g.sub[LANG]}</span></div>`;
+    const cards = CH.filter(c => c.g === g.id).map(c => `
     <article class="ch-card${c.soon ? " soon" : ""}" style="--c:${c.c}">
       <div class="ch-top">
-        <span class="ch-no">${c.bonus ? "BONUS · " + c.tag : (c.converted ? "JCU · " + c.tag : (c.global ? "THEATER 2 · " + c.no : "CH " + String(c.no).padStart(2,"0")))}</span>
+        <span class="ch-no">${c.g === "lobby" ? "MAIN LOBBY · CH 13" : (c.id === "music" ? "JD-X · CONCERT HALL" : chNo(c))}</span>
         <span class="ch-time">${c.time[LANG]}</span>
       </div>
       <div class="ch-title">${c.name[LANG]}</div>
@@ -857,6 +894,8 @@ function renderCards() {
       <p class="ch-desc">${c.desc[LANG]}</p>
       <a class="ch-link" href="${c.url}" target="_blank" rel="noopener">${c.soon ? (LANG==="kr"?"준비 중인 채널 둘러보기":"Visit the channel") : (LANG==="kr"?"채널 보러가기":"Watch on YouTube")} →</a>
     </article>`).join("");
+    return head + cards;
+  }).join("");
 }
 
 function applyLang(lang, save) {
