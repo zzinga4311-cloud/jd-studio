@@ -154,10 +154,11 @@
   /* ── COMING SOON (첫 화 준비 중) 포스터·카드·편성 표시 ── */
   .novel-card.soon{border-color:rgba(214,178,101,.42)}
   .novel-card.soon img{filter:saturate(.42) brightness(.7)}
-  .novel-ribbon{position:absolute;left:0;right:0;top:50%;transform:translateY(-64%);z-index:2;padding:4px 0;
-    text-align:center;font-size:9px;font-weight:900;letter-spacing:.16em;color:#f6e6bd;
-    background:linear-gradient(90deg,rgba(10,11,16,.05),rgba(10,11,16,.9) 18%,rgba(10,11,16,.9) 82%,rgba(10,11,16,.05));
-    text-shadow:0 1px 8px rgba(0,0,0,.85);pointer-events:none}
+  .novel-poster{position:relative;display:block;line-height:0}
+  .novel-ribbon{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:4px 0;
+    text-align:center;font-size:8.5px;font-weight:900;letter-spacing:.16em;color:#f6e6bd;
+    background:linear-gradient(90deg,rgba(10,11,16,.45),rgba(10,11,16,.92) 12%,rgba(10,11,16,.92) 88%,rgba(10,11,16,.45));
+    border-top:1px solid rgba(214,178,101,.4);text-shadow:0 1px 8px rgba(0,0,0,.85);pointer-events:none}
 
   /* ── 채널 카드 ── */
   .ch-grid{display:grid;grid-template-columns:1fr;gap:14px}
@@ -837,8 +838,7 @@ function renderWall() {
     const num = c.bonus ? (c.id === "lab" ? "LAB" : "RACE") : (c.converted ? "JCU" : (c.global ? c.no : String(c.no).padStart(2,"0") + "호"));
     return `
       <a class="novel-card${c.soon ? " soon" : ""}" href="${c.url}" target="_blank" rel="noopener" title="${c.name[LANG]}">
-        <img src="posters/ch-${c.id}.jpg?v=20261211" alt="${c.name[LANG]}" loading="lazy" decoding="async">
-        ${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}
+        <span class="novel-poster"><img src="posters/ch-${c.id}.jpg?v=20261211" alt="${c.name[LANG]}" loading="lazy" decoding="async">${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}</span>
         <div class="novel-cap">${num} · ${c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"")}</div>
       </a>`;
   }).join("");
