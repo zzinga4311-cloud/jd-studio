@@ -1086,7 +1086,7 @@ function posterCard(c) {
   const nm = c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"");
   const cls = `novel-card${c.soon ? " soon" : ""}`;
   const inner = `
-        <span class="novel-poster"><img src="posters/ch-${c.id}.jpg?v=20261212pm" alt="${nm}" loading="lazy" decoding="async">${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}</span>
+        <span class="novel-poster"><img src="posters/ch-${c.id}.jpg?v=20261212posters" alt="${nm}" loading="lazy" decoding="async">${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}</span>
         <div class="novel-cap">${num} · ${nm}</div>`;
   if (!c.url) return `
       <div class="${cls}" title="${nm}">${inner}
