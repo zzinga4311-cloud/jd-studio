@@ -1126,7 +1126,7 @@ function renderTable() {
         if (r.t==="21:30" && n===1) inner += ttSlot(byNo[1], LANG==="kr"?"본편":"MAIN");
         else if (r.t==="18:00" && n===13) inner += ttSlot(byNo[13], LANG==="kr"?"편성표":"LINEUP");
         else if (n===18 && r.t==="20:00") inner += ttSlot(byNo[18], d.k==="WED" ? (LANG==="kr"?"신곡 MV":"NEW MV") : (LANG==="kr"?"미니앨범":"ALBUM"));
-        else if (n==="SP") inner += ttSlot(byNo["SP"], LANG==="kr"?"콘서트 영화":"CONCERT");
+        else if (n==="SP") inner += ttSlot(byNo["SP"], LANG==="kr"?"야경 콘서트":"NIGHT CITY");
         else inner += ttSlot(byNo[n], "");
       });
       html += `<div class="tt-cell">${inner}</div>`;
