@@ -160,6 +160,8 @@
   /* ── COMING SOON (첫 화 준비 중) 포스터·카드·편성 표시 ── */
   .novel-card.soon{border-color:rgba(214,178,101,.42)}
   .novel-card.soon img{filter:saturate(.42) brightness(.7)}
+  /* 맑은 현대 웹툰 화풍 포스터(11호)는 준비 중이어도 색을 살려 조금만 눌러 둠 */
+  .novel-card.soon.bright img{filter:saturate(.82) brightness(.92)}
   .novel-poster{position:relative;display:block;line-height:0}
   .novel-ribbon{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:4px 0;
     text-align:center;font-size:8.5px;font-weight:900;letter-spacing:.16em;color:#f6e6bd;
@@ -1084,7 +1086,7 @@ function renderLegend() {
 function posterCard(c) {
   const num = c.disp ? c.disp : (c.id === "music" ? "JD-X" : (typeof c.no === "number" ? String(c.no).padStart(2,"0") + "호" : String(c.no)));
   const nm = c.name[LANG].replace(/^🇺🇸 |^🇮🇳 |^🇲🇽🇪🇸 |^🇯🇵 |^🇩🇪 /,"");
-  const cls = `novel-card${c.soon ? " soon" : ""}`;
+  const cls = `novel-card${c.soon ? " soon" : ""}${c.cv ? " bright" : ""}`;
   const inner = `
         <span class="novel-poster"><img src="posters/ch-${c.id}.jpg?v=${c.cv||"20261212posters2"}" alt="${nm}" loading="lazy" decoding="async">${c.soon ? `<span class="novel-ribbon">COMING SOON</span>` : ""}</span>
         <div class="novel-cap">${num} · ${nm}</div>`;
