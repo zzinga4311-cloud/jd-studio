@@ -326,6 +326,37 @@
     .alley-grid-head{margin:16px 0 8px}
   }
 
+  /* ── JCU 시즌 1 스토리 로드맵 (2026-12-13) ── */
+  .rm-stages{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
+  @media(min-width:640px){.rm-stages{grid-template-columns:1fr 1fr}}
+  @media(min-width:1060px){.rm-stages{grid-template-columns:repeat(4,1fr)}}
+  .rm-stage{background:linear-gradient(170deg,rgba(255,255,255,.045),rgba(8,9,13,.6));
+    border:1px solid var(--border);border-top:2px solid var(--c,var(--gold));border-radius:14px;padding:14px 16px 15px}
+  .rm-stage-ep{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+  .rm-stage-ep b{font-size:12.5px;font-weight:900;letter-spacing:.05em;color:var(--c,var(--gold))}
+  .rm-stage-ep span{font-size:9.5px;font-weight:800;letter-spacing:.1em;color:var(--muted);white-space:nowrap}
+  .rm-stage-name{font-size:23px;font-weight:800;letter-spacing:-.02em;margin:9px 0 1px;line-height:1.2}
+  .rm-stage-title{font-size:14px;font-weight:800;color:var(--c,var(--gold));letter-spacing:-.01em;line-height:1.35}
+  .rm-stage-desc{font-size:12.2px;color:var(--muted);line-height:1.7;margin-top:10px}
+  .rm-stage-tag{display:inline-flex;margin-top:11px;font-size:11px;font-weight:800;line-height:1.4;
+    color:var(--c,var(--gold));background:color-mix(in srgb,var(--c,var(--gold)) 12%,transparent);
+    border:1px solid color-mix(in srgb,var(--c,var(--gold)) 34%,transparent);border-radius:999px;padding:4px 10px}
+  .rm-heroes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(min-width:700px){.rm-heroes{grid-template-columns:repeat(4,1fr)}}
+  @media(min-width:1060px){.rm-heroes{grid-template-columns:repeat(8,1fr)}}
+  .rm-hero{background:linear-gradient(170deg,rgba(255,255,255,.045),rgba(8,9,13,.6));
+    border:1px solid var(--border);border-top:2px solid var(--c,var(--gold));border-radius:14px;padding:11px 12px 13px}
+  .rm-hero-no{font-size:9.5px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
+  .rm-hero-name{font-size:14.5px;font-weight:800;letter-spacing:-.02em;margin:3px 0 7px;line-height:1.25}
+  .rm-hero-role{display:inline-flex;font-size:10.5px;font-weight:800;letter-spacing:.02em;padding:2px 8px;border-radius:7px;
+    color:var(--c,var(--gold));background:color-mix(in srgb,var(--c,var(--gold)) 14%,transparent);
+    border:1px solid color-mix(in srgb,var(--c,var(--gold)) 38%,transparent)}
+  .rm-hero-genre{display:block;margin-top:8px;font-size:11px;color:var(--muted);line-height:1.4}
+  .rm-hero-task{display:block;margin-top:9px;padding-top:8px;border-top:1px solid var(--border);
+    font-size:11px;font-weight:800;color:#e8edf6;line-height:1.45}
+  .rm-hero-task i{display:block;font-style:normal;font-size:9px;letter-spacing:.1em;color:var(--gold);margin-bottom:2px}
+  .rm-note{font-size:12px;color:var(--muted);margin-top:14px;line-height:1.7}
+
   /* ── 정예 라인업 그룹 머리말(채널 카드) ── */
   .ch-group-head{grid-column:1/-1;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
     margin:14px 0 0;padding-bottom:7px;border-bottom:1px solid var(--border)}
@@ -351,6 +382,7 @@
       <nav class="nav-links">
         <a href="#schedule" data-kr="편성표" data-en="Schedule">편성표</a>
         <a href="#jcu" data-kr="JCU 세계관" data-en="JCU">JCU 세계관</a>
+        <a href="#jcu-roadmap" data-kr="시즌1 로드맵" data-en="Roadmap">시즌1 로드맵</a>
         <a href="#channels" data-kr="정예 채널" data-en="Channels">정예 채널</a>
         <a href="#about" data-kr="스튜디오" data-en="Studio">스튜디오</a>
       </nav>
@@ -732,6 +764,121 @@
       <span class="jcumap-chip" data-kr="🎬 시그니처 행동 — 8대 주인공 전원, 1초만 봐도 알아보는 대표 동작" data-en="🎬 SIGNATURE MOVES — one recognisable move for each of the eight leads">🎬 시그니처 행동 — 8대 주인공 전원, 1초만 봐도 알아보는 대표 동작</span>
     </div>
     <a class="jcumap-link" href="assets/jcu-seoul-alley-map.jpg?v=20261212" target="_blank" rel="noopener" data-kr="골목 지도 원본 크기로 새 탭에서 열기 ↗" data-en="Open the alley map full size in a new tab ↗">골목 지도 원본 크기로 새 탭에서 열기 ↗</a>
+  </section>
+
+  <section id="jcu-roadmap">
+    <div class="sec-head">
+      <div class="sec-kicker">JCU · SEASON 1 · STORY ROADMAP</div>
+      <h2 data-kr="🗺️ 시즌 1 로드맵 — 4단계 아크 · 8인의 히어로 · 9화 피날레" data-en="🗺️ Season 1 roadmap — four arcs, eight heroes, one finale at Ep 09">🗺️ 시즌 1 로드맵 — 4단계 아크 · 8인의 히어로 · 9화 피날레</h2>
+      <p class="sec-sub" data-kr="여덟 채널이 한 세계관에서 12주를 달리는 시즌 1의 전체 지도입니다. 스포일러는 빼고 판의 모양만 — 결말은 9화에서 확인하세요." data-en="The whole map of Season 1 — eight channels, one universe, twelve weeks. No spoilers, only the shape of the board: the ending stays in Episode 09.">여덟 채널이 한 세계관에서 12주를 달리는 시즌 1의 전체 지도입니다. 스포일러는 빼고 판의 모양만 — 결말은 9화에서 확인하세요.</p>
+    </div>
+
+    <a class="jcumap-frame" href="assets/jcu-season1-roadmap.jpg?v=20261213roadmap" data-map="assets/jcu-season1-roadmap.jpg?v=20261213roadmap"
+       target="_blank" rel="noopener" aria-label="JCU 시즌 1 로드맵 포스터 크게 보기">
+      <img src="assets/jcu-season1-roadmap.jpg?v=20261213roadmap" width="2560" height="1440" loading="lazy" decoding="async"
+           alt="JCU 시즌 1 로드맵 포스터 — 발단(EP 01~03 각개격파) · 심화(EP 04~06 위기와 공조) · 전조(EP 07~08 스모킹 건 집결) · 대단원(EP 09 어벤져스 피날레) 네 단계 아크와 천재 닥터·배달 히어로·일진 참교육·밤의 주파수·피의 결재판·헌터 각성·무협·타임슬립 여덟 히어로 포지션">
+      <span class="jcumap-zoom" data-kr="🔍 눌러서 크게 보기" data-en="🔍 Tap to enlarge">🔍 눌러서 크게 보기</span>
+    </a>
+
+    <div class="alley-grid-head">
+      <b data-kr="🎬 4단계 스토리 아크 — 12주 · 9화" data-en="🎬 Four story arcs — 12 weeks · 9 episodes">🎬 4단계 스토리 아크 — 12주 · 9화</b>
+      <span data-kr="매 화는 100% 단독 사이다로 끝나고, 큰 줄기는 이 네 단계로만 움직입니다." data-en="Every episode still ends as a 100% standalone cider — only the big line moves through these four stages.">매 화는 100% 단독 사이다로 끝나고, 큰 줄기는 이 네 단계로만 움직입니다.</span>
+    </div>
+    <div class="rm-stages">
+      <div class="rm-stage" style="--c:#5fd6c8">
+        <div class="rm-stage-ep"><b>EP 01–03</b><span data-kr="STAGE 01 · 발단" data-en="STAGE 01">STAGE 01 · 발단</span></div>
+        <div class="rm-stage-name" data-kr="각개격파" data-en="Standalone takedowns">각개격파</div>
+        <div class="rm-stage-title" data-kr="여덟 채널, 각자의 첫 사건" data-en="Eight channels, eight first cases">여덟 채널, 각자의 첫 사건</div>
+        <div class="rm-stage-desc" data-kr="여덟 채널이 각자의 무대에서 첫 사건을 단독으로 해결한다. 사건이 끝날 때마다 붉은 인장 하나 — 거대 배후의 꼬리가 처음 드러난다." data-en="Each channel closes its own first case on its own stage, and every episode leaves one red seal behind — the first tail of the great shadow.">여덟 채널이 각자의 무대에서 첫 사건을 단독으로 해결한다. 사건이 끝날 때마다 붉은 인장 하나 — 거대 배후의 꼬리가 처음 드러난다.</div>
+        <span class="rm-stage-tag" data-kr="8채널 독립 사이다 · 붉은 인장 첫 포착" data-en="Eight standalone ciders · first sight of the red seal">8채널 독립 사이다 · 붉은 인장 첫 포착</span>
+      </div>
+      <div class="rm-stage" style="--c:#e8a13a">
+        <div class="rm-stage-ep"><b>EP 04–06</b><span data-kr="STAGE 02 · 심화" data-en="STAGE 02">STAGE 02 · 심화</span></div>
+        <div class="rm-stage-name" data-kr="위기와 공조" data-en="Crisis and teamwork">위기와 공조</div>
+        <div class="rm-stage-title" data-kr="흑막의 반격, 그리고 각성" data-en="The shadow strikes back, the heroes awaken">흑막의 반격, 그리고 각성</div>
+        <div class="rm-stage-desc" data-kr="거대 흑막의 정면 반격이 시작된다. 각 히어로가 위기에서 각성하고, 《천재 닥터》를 정보 허브로 2인 콤비 크로스오버가 가동된다." data-en="The great shadow answers head-on. Each hero awakens through the crisis, and Genius Doctor becomes the hub that runs the two-hero crossovers.">거대 흑막의 정면 반격이 시작된다. 각 히어로가 위기에서 각성하고, 《천재 닥터》를 정보 허브로 2인 콤비 크로스오버가 가동된다.</div>
+        <span class="rm-stage-tag" data-kr="2인 콤비 크로스오버 · 위기 → 각성" data-en="Two-hero crossovers · crisis into awakening">2인 콤비 크로스오버 · 위기 → 각성</span>
+      </div>
+      <div class="rm-stage" style="--c:#a985e0">
+        <div class="rm-stage-ep"><b>EP 07–08</b><span data-kr="STAGE 03 · 전조" data-en="STAGE 03">STAGE 03 · 전조</span></div>
+        <div class="rm-stage-name" data-kr="스모킹 건 집결" data-en="Smoking guns gathered">스모킹 건 집결</div>
+        <div class="rm-stage-title" data-kr="증거 여덟 조각, 하나의 음모" data-en="Eight pieces of proof, one conspiracy">증거 여덟 조각, 하나의 음모</div>
+        <div class="rm-stage-desc" data-kr="여덟 채널이 각자 쥔 결정적 증거 조각이 하나의 거대한 음모로 수렴한다. 판이 통째로 뒤집히는 두 화." data-en="The decisive evidence each channel holds converges into one enormous conspiracy — two episodes that flip the whole board.">여덟 채널이 각자 쥔 결정적 증거 조각이 하나의 거대한 음모로 수렴한다. 판이 통째로 뒤집히는 두 화.</div>
+        <span class="rm-stage-tag" data-kr="증거 8조각 통합 · 판 뒤집기" data-en="Eight pieces unified · the board flips">증거 8조각 통합 · 판 뒤집기</span>
+      </div>
+      <div class="rm-stage" style="--c:#e0443e">
+        <div class="rm-stage-ep"><b>EP 09</b><span data-kr="STAGE 04 · 대단원" data-en="STAGE 04">STAGE 04 · 대단원</span></div>
+        <div class="rm-stage-name" data-kr="어벤져스 피날레" data-en="Avengers finale">어벤져스 피날레</div>
+        <div class="rm-stage-title" data-kr="8대 히어로 총출동" data-en="All eight heroes, one operation">8대 히어로 총출동</div>
+        <div class="rm-stage-desc" data-kr="8대 히어로가 총출동하는 합동 작전. 시즌 1의 거악을 완전 처단하고, 새벽 한강에서 시즌 2의 문이 열린다." data-en="A joint operation with all eight heroes on deck. Season 1's great evil is taken down for good — and Season 2 opens on the Han river at dawn.">8대 히어로가 총출동하는 합동 작전. 시즌 1의 거악을 완전 처단하고, 새벽 한강에서 시즌 2의 문이 열린다.</div>
+        <span class="rm-stage-tag" data-kr="8인 합동 작전 · 거악 완전 처단" data-en="Eight-hero operation · the great evil falls">8인 합동 작전 · 거악 완전 처단</span>
+      </div>
+    </div>
+
+    <div class="alley-grid-head" style="margin-top:22px">
+      <b data-kr="🦸 8채널 히어로 포지션 — 누가 어디서 싸우는가" data-en="🦸 Eight hero positions — who fights, and where">🦸 8채널 히어로 포지션 — 누가 어디서 싸우는가</b>
+      <span data-kr="각 채널의 장르가 곧 포지션입니다. 9화에서는 이 여덟이 한 자리에 모입니다." data-en="Each channel's genre is its position — and in Episode 09 all eight stand in one place.">각 채널의 장르가 곧 포지션입니다. 9화에서는 이 여덟이 한 자리에 모입니다.</span>
+    </div>
+    <div class="rm-heroes">
+      <div class="rm-hero" style="--c:#5fd6c8">
+        <div class="rm-hero-no">JCU 01</div>
+        <div class="rm-hero-name" data-kr="천재 닥터" data-en="Genius Doctor">천재 닥터</div>
+        <span class="rm-hero-role" data-kr="허브" data-en="HUB">허브</span>
+        <span class="rm-hero-genre" data-kr="의학통쾌극" data-en="Medical cider">의학통쾌극</span>
+        <span class="rm-hero-task"><i data-kr="피날레 임무" data-en="FINALE MISSION">피날레 임무</i><b data-kr="생명 사수 · 정보 허브" data-en="Keep lives · information hub">생명 사수 · 정보 허브</b></span>
+      </div>
+      <div class="rm-hero" style="--c:#e8a13a">
+        <div class="rm-hero-no">JCU 02</div>
+        <div class="rm-hero-name" data-kr="배달 히어로" data-en="Delivery Hero">배달 히어로</div>
+        <span class="rm-hero-role" data-kr="현장" data-en="FIELD">현장</span>
+        <span class="rm-hero-genre" data-kr="코믹액션극" data-en="Comic action">코믹액션극</span>
+        <span class="rm-hero-task"><i data-kr="피날레 임무" data-en="FINALE MISSION">피날레 임무</i><b data-kr="현장 돌파 · 1선 돌격" data-en="Front line · first to breach">현장 돌파 · 1선 돌격</b></span>
+      </div>
+      <div class="rm-hero" style="--c:#4fa8ff">
+        <div class="rm-hero-no">JCU 03</div>
+        <div class="rm-hero-name" data-kr="일진 참교육" data-en="Bully Takedown">일진 참교육</div>
+        <span class="rm-hero-role" data-kr="학원" data-en="SCHOOL">학원</span>
+        <span class="rm-hero-genre" data-kr="학원액션극" data-en="School action">학원액션극</span>
+        <span class="rm-hero-task"><i data-kr="피날레 임무" data-en="FINALE MISSION">피날레 임무</i><b data-kr="현장 돌파 · 학원 라인" data-en="Front line · school line">현장 돌파 · 학원 라인</b></span>
+      </div>
+      <div class="rm-hero" style="--c:#ffb056">
+        <div class="rm-hero-no">JCU 04</div>
+        <div class="rm-hero-name" data-kr="밤의 주파수" data-en="Night Frequency">밤의 주파수</div>
+        <span class="rm-hero-role" data-kr="폭로" data-en="ON AIR">폭로</span>
+        <span class="rm-hero-genre" data-kr="코믹추리극" data-en="Comic mystery">코믹추리극</span>
+        <span class="rm-hero-task"><i data-kr="피날레 임무" data-en="FINALE MISSION">피날레 임무</i><b data-kr="생중계 처단 · 폭로" data-en="Live takedown · exposure">생중계 처단 · 폭로</b></span>
+      </div>
+      <div class="rm-hero" style="--c:#e0443e">
+        <div class="rm-hero-no">JCU 05</div>
+        <div class="rm-hero-name" data-kr="피의 결재판" data-en="Verdict in Blood">피의 결재판</div>
+        <span class="rm-hero-role" data-kr="법무" data-en="LAW">법무</span>
+        <span class="rm-hero-genre" data-kr="법정 응징극" data-en="Courtroom cider">법정 응징극</span>
+        <span class="rm-hero-task"><i data-kr="피날레 임무" data-en="FINALE MISSION">피날레 임무</i><b data-kr="법정 처단 · 증거" data-en="Courtroom takedown · evidence">법정 처단 · 증거</b></span>
+      </div>
+      <div class="rm-hero" style="--c:#a985e0">
+        <div class="rm-hero-no">JCU 06</div>
+        <div class="rm-hero-name" data-kr="헌터 각성" data-en="Hunter Awakening">헌터 각성</div>
+        <span class="rm-hero-role" data-kr="초자연" data-en="AWAKENED">초자연</span>
+        <span class="rm-hero-genre" data-kr="스릴 먼치킨" data-en="Thrill munchkin">스릴 먼치킨</span>
+        <span class="rm-hero-task"><i data-kr="피날레 임무" data-en="FINALE MISSION">피날레 임무</i><b data-kr="현장 돌파 · 전력" data-en="Front line · raw power">현장 돌파 · 전력</b></span>
+      </div>
+      <div class="rm-hero" style="--c:#7ee081">
+        <div class="rm-hero-no">JCU 07</div>
+        <div class="rm-hero-name" data-kr="무협" data-en="Wuxia">무협</div>
+        <span class="rm-hero-role" data-kr="암흑" data-en="MARTIAL">암흑</span>
+        <span class="rm-hero-genre" data-kr="먼치킨 무협" data-en="Munchkin wuxia">먼치킨 무협</span>
+        <span class="rm-hero-task"><i data-kr="피날레 임무" data-en="FINALE MISSION">피날레 임무</i><b data-kr="현장 돌파 · 결계 봉인" data-en="Front line · seal the barrier">현장 돌파 · 결계 봉인</b></span>
+      </div>
+      <div class="rm-hero" style="--c:#f0c460">
+        <div class="rm-hero-no">JCU 08</div>
+        <div class="rm-hero-name" data-kr="타임슬립" data-en="Time-Slip">타임슬립</div>
+        <span class="rm-hero-role" data-kr="시간" data-en="TIME">시간</span>
+        <span class="rm-hero-genre" data-kr="타임루프물" data-en="Time loop">타임루프물</span>
+        <span class="rm-hero-task"><i data-kr="피날레 임무" data-en="FINALE MISSION">피날레 임무</i><b data-kr="생명·시간 사수 · 마지막 1분" data-en="Keep lives &amp; time · the last minute">생명·시간 사수 · 마지막 1분</b></span>
+      </div>
+    </div>
+
+    <p class="rm-note" data-kr="※ 로드맵은 시즌 1(12주 · 9화) 기준입니다. 매 회차는 지금 편성표 그대로 각 채널에서 단독으로 완결되고, 시즌 2는 새 메인 빌런만 추가되어 이어집니다." data-en="※ This roadmap covers Season 1 (12 weeks · 9 episodes). Every episode still closes on its own channel as the schedule stands, and Season 2 continues with a new main villain added on top.">※ 로드맵은 시즌 1(12주 · 9화) 기준입니다. 매 회차는 지금 편성표 그대로 각 채널에서 단독으로 완결되고, 시즌 2는 새 메인 빌런만 추가되어 이어집니다.</p>
   </section>
 
   <section id="schedule">
