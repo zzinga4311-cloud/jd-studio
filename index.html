@@ -978,7 +978,7 @@
     </div>
     <div class="hero-actions" style="margin-top:16px">
       <a class="btn btn-gold" href="https://www.instagram.com/jdx.offcial/" target="_blank" rel="noopener" data-kr="📸 Instagram @jdx.offcial" data-en="📸 Instagram @jdx.offcial">📸 Instagram @jdx.offcial</a>
-      <a class="btn btn-ghost" href="https://www.youtube.com/@JDXMusic_KR" target="_blank" rel="noopener" data-kr="🎵 @JDXMusic_KR · 앨범/MV" data-en="🎵 @JDXMusic_KR · Album/MV">🎵 @JDXMusic_KR · 앨범/MV</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@JDXMusic_KR" target="_blank" rel="noopener" data-kr="🎵 @JDXMusic_KR · Live Clip/AMV" data-en="🎵 @JDXMusic_KR · Album/MV">🎵 @JDXMusic_KR · Live Clip/AMV</a>
       <a class="btn btn-ghost" href="https://www.youtube.com/@JDAnimeMusic" target="_blank" rel="noopener">🇰🇷 @JDAnimeMusic</a>
     </div>
   </section>
@@ -1088,7 +1088,7 @@
 
   <footer>
     <span>© 2026 JD STUDIO · Original Digital Film Studio</span>
-    <span data-kr="정예 18채널 + JD-X 뮤직·콘서트관 · EN/KR" data-en="18 elite channels + JD-X music &amp; concert hall · EN/KR">정예 18채널 + JD-X 뮤직·콘서트관 · EN/KR</span>
+    <span data-kr="정예 18채널 + JD-X 뮤직·월드투어 · EN/KR" data-en="18 elite channels + JD-X music &amp; world tour · EN/KR">정예 18채널 + JD-X 뮤직·콘서트관 · EN/KR</span>
   </footer>
 </main>
 
@@ -1134,6 +1134,7 @@ const CH = [
    time:{kr:"수 20:00 Live Clip 90초 · 일 20:00 AMV 8분",en:"Wed 20:00 Live Clip 90 s · Sun 20:00 AMV 8 min"},
    desc:{kr:"JD-X 공식 음악 채널. 매주 수요일 20:00에는 콘서트에서 한 곡을 그대로 떼어낸 90초 Live Clip(0원 · 립싱크 0%)을, 매주 일요일 20:00에는 평일 JCU 8채널의 변신·사이다 장면을 0원으로 다시 붙인 8분 JCU 주간 AMV를 올립니다. JCU 세계관 공식 사운드트랙.",en:"JD-X's official music channel — a 90-second Live Clip every Wednesday 20:00 (one concert song lifted as-is, zero reshoots, zero lip-sync) and an eight-minute JCU Weekly AMV every Sunday 20:00, recut from the weekday JCU channels' transformation and cider beats at zero cost. The official JCU soundtrack."}},
   {no:"SP", g:"jcu", id:"music", cv:"20261213night", c:"#ff4fd8", url:YT+"@JDAnimeMusic", name:{kr:"🌃 JD-X 월드투어 : 세계 도시 야경과 밤문화, 그리고 콘서트",en:"🌃 JD-X World Tour : World City Nights & Concerts"}, genre:{kr:"KR · 월드투어 시네마틱",en:"KR · WORLD TOUR CINEMA"}, tag:"WORLD TOUR · SAT 20:00",
+   tn:{kr:"🌃 JD-X 월드투어 : 야경 & 라이브",en:"🌃 JD-X World Tour : Nights & Live"},
    bi:"A",
    time:{kr:"토 20:00 · 격주 A · 15분 다큐 + 2곡",en:"Sat 20:00 · biweekly A · 15-min doc + 2 songs"},
    desc:{kr:"JD 스튜디오의 간판 월드투어 — 격주 토요일 밤 8시, 15분 시네마틱 다큐 완전판입니다. 10~11분은 그 주 도시의 야경·밤문화·예술을 따라 걷는 시네마틱 여행(콜로세움 보라 레이저부터 네온 거리까지), 이어서 기존 콘서트 공식 라이브 2곡을 얹습니다. 립싱크 0% · 한국 @JDAnimeMusic 단독 공개. B주 토요일에는 6호 「세계의 기록」이 이 자리에 들어갑니다. 수 20:00 Live Clip과 일 20:00 JCU 주간 AMV는 18호 「JD-X 뮤직」(@JDXMusic_KR)에서.",en:"The studio's flagship world tour — every other Saturday at 20:00 KST, a 15-minute cinematic documentary in full: ten to eleven minutes walking the week's city, its night culture and art (violet lasers on the Colosseum to neon streets), then two official live concert songs. Zero lip-sync, Korea-only on @JDAnimeMusic. On B weeks Ch.6 Records of the World takes the slot. The Wednesday Live Clip and Sunday JCU Weekly AMV live on Ch.18 JD-X Music (@JDXMusic_KR)."}},
@@ -1247,7 +1248,7 @@ function chNo(c) {
 }
 
 function ttSlot(c, extra) {
-  const nm = c.name[LANG].replace(" : ", " · ");
+  const nm = (c.tn ? c.tn[LANG] : c.name[LANG]).replace(" : ", " · ");
   const soon = !!c.soon;
   const cls = `tt-slot${soon ? " soon" : ""}`;
   const style = `--c:${c.c};--cs:${hexA(c.c,.18)}`;
